@@ -1,0 +1,53 @@
+[09:22:35.173] Executing payload...
+[09:22:35.188] ==============================
+[09:22:35.190] Solver probe: construction and one shot at the floor aim
+[09:22:35.190] ==============================
+[09:22:35.190] Scope: one descending sweep per boot; the copy writes 0x13 bytes into the array on a hit.
+[09:22:35.192] setup: reader session and packet 0x708e412000
+[09:22:35.193] arrival free=0x94d80 c4=0x9 c7=0x8
+[09:22:35.195] oracle a: 0x14eb000 0x0 0x0 0x0 0x9 0x94d80 0x572a10 0x8 0x0 0x1f00000 0x255e0 0x0 0x0 0x0 0x0 0x0
+[09:22:35.195] arrival regime: c7=0x8 shallow-likely
+[09:22:35.199] threads: count=15 cores=0:2,1:4,2:5,3:1,4:1,5:2 self=0x179a SetThreadPriority=ok GetThreadId=ok SetThreadActivity=ok
+[09:22:35.200] threads[0]: 0x3381ac/p43/c2 0x3301b1/p43/c2 0x3281b2/p43/c1 0x3181ae/p43/c1 0x2d81b0/p44/c1 0x2a81b6/p59/c5 0x2a01b7/p28/c5 0x2981b8/p28/c4 0x1f81c4/p44/c0 0x1381db/p44/c2 0x1301dc/p44/c1 0x1281dd/p36/c2
+[09:22:35.201] threads[12]: 0x901ee/p44/c0 0x801f0/p59/c3 0x481f7/p28/c2
+[09:22:35.201] trough gate disabled: the operator's settle timing is the protocol; the drain is the level oracle
+[09:22:35.204] entry free=0x3a8470 expected page charge=0x1000
+[09:22:35.204] settled state: c4=0x0 c7=0x0
+[09:22:35.204] oracle s: 0x16ec000 0x0 0x0 0x13a4000 0x0 0x3a8470 0x5afa10 0x0 0x0 0x1f48000 0x0 0x0 0x0 0x0 0x0 0x0
+[09:22:35.207] class baseline: 16ec000,0,0,13a4000,0,3a8470,5afa10,0,0,1f48000,0,0,0,0,0,0
+[09:22:35.208] 0 recount free=0x3a8470 arena root=0x8c
+[09:22:35.214] pause: threads=15 paused=14 failures=1 self=0x179a
+[09:22:35.215] pause-fail: handle=0x2a81b6 stage=pause rc=0xfa01 prio=59 core=5
+[09:22:41.279] PIPELINE: 0b mix stopped at the free floor, free=0x94b30 floor=0x94000
+[09:22:41.361] resume (deep retry 1): the threads come back; the poll waits for the landing
+[09:22:41.879] 0b retry: the recycled budget landed at 0x3a81f0 after 500 ms of poll
+[09:22:44.895] 0b retry: the storm ate the landed stock for 3 s
+[09:22:44.900] pause (deep retry 1): threads=15 paused=14 failures=1
+[09:22:50.957] PIPELINE: 0b retry mix stopped at the free floor, free=0x94b30 floor=0x94000
+[09:22:51.036] resume (deep retry 2): the threads come back; the poll waits for the landing
+[09:22:51.546] 0b retry: the recycled budget landed at 0x3a81f0 after 500 ms of poll
+[09:22:54.561] 0b retry: the storm ate the landed stock for 3 s
+[09:22:54.567] pause (deep retry 2): threads=15 paused=14 failures=1
+[09:22:59.385] 0b retry mix 354: delta=0x5f90 front
+[09:22:59.394] 0b retry anchor: opened, the boundary's slab survives its close
+[09:22:59.396] 0b drain free=0x12baf0 delta=0x0 lights=354 crossing=yes
+[09:22:59.396] ADMISSION: the entry drain crossed at 354 lights, past the rule's 180 -- refusal off (recalibration run): the boot continues, this crossing rides with its mix outcome.
+[09:22:59.505] wave armed: guards=2 drainers=4 signal=0x708d759000 mountObjId=137 armCommit=0x0/2ms scheduling=28,28,28/core5 blocks=0
+[09:22:59.517] 4e plan: free=0x131bc0 keep=0x1e1000 hold=0x0 bulk=0 fine=0
+[09:22:59.521] 4e hold free=0x131bc0 delta=0x60d0 bulk=0/0 fine=0/0 keep=0x1e1000 classes=c3-13a4000,c5-2768b0,c6-2ca00,c9-4c000
+[09:22:59.545] 5e apparatus held free=0x130be0 delta=0x50f0 objects=128 classes=c5-1000
+[09:22:59.567] 5e page P free=0x130bc0 delta=0x50d0 retired=127/127 permanent=0x231 classes=c5+fe0
+[09:22:59.572] 5e0 single free=0x131ba0 delta=0x60b0 cost=0x-fe0 classes=c5-20
+[09:22:59.596] 5e page filled free=0x130bc0 delta=0x50d0 children=127 expected=0xfe0 exact classes=c5-fe0
+[09:23:00.011] e1 start free=0x130ba0
+[09:23:01.388] PIPELINE: e1 mix stopped at the free floor, free=0x7e660 floor=0x7e000
+[09:23:01.390] resume-guard: threads=14 failures=0
+[09:23:01.404] Cleanup complete.
+[09:23:01.478] PAYLOAD ERROR: floorStopsInARow is not defined
+[09:23:01.510] ReferenceError: floorStopsInARow is not defined
+[09:23:01.510]     at zs (eval at remote_js_loader (eval at <anonymous> (eval at onerror (unknown source))), <anonymous>:1:122638)
+[09:23:01.510]     at async Xs (eval at remote_js_loader (eval at <anonymous> (eval at onerror (unknown source))), <anonymous>:1:128491)
+[09:23:01.510]     at async Object.ns (eval at remote_js_loader (eval at <anonymous> (eval at onerror (unknown source))), <anonymous>:1:85480)
+[09:23:01.510]     at async eval (eval at remote_js_loader (eval at <anonymous> (eval at onerror (unknown source))), <anonymous>:1:136303)
+[09:23:01.510]     at async remote_js_loader (eval at <anonymous> (eval at onerror (unknown source)), <anonymous>:1:25439)
+[09:23:01.528] Executed successfully

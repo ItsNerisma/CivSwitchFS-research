@@ -1,0 +1,60 @@
+[20:46:23.726] Executing payload...
+[20:46:23.754] ==============================
+[20:46:23.755] Solver probe: construction and one shot at the floor aim
+[20:46:23.755] ==============================
+[20:46:23.755] Scope: one descending sweep per boot; the copy writes 0x13 bytes into the array on a hit.
+[20:46:23.757] setup: reader session and packet 0x35f1c50000
+[20:46:23.759] arrival free=0x94d80 c4=0x0 c7=0xf
+[20:46:23.761] oracle a: 0x166c000 0x0 0x0 0x0 0x0 0x94d80 0x578610 0xf 0x0 0x1f24000 0x0 0x0 0x0 0x0 0x0 0x0
+[20:46:23.761] arrival regime: c7=0xf noisy band
+[20:46:23.764] threads: count=15 cores=0:2,1:4,2:5,3:1,4:1,5:2 self=0x57c SetThreadPriority=ok GetThreadId=ok SetThreadActivity=ok
+[20:46:23.766] threads[0]: 0x3381ac/p43/c2 0x3301ad/p43/c2 0x3281ae/p43/c1 0x3181b0/p43/c1 0x2d81b2/p44/c1 0x2a81b6/p59/c5 0x2a01b7/p28/c5 0x2981b8/p28/c4 0x1f81c4/p44/c0 0x1381db/p44/c2 0x1301dc/p44/c1 0x1281dd/p36/c2
+[20:46:23.766] threads[12]: 0x901ee/p44/c0 0x801f0/p59/c3 0x481f7/p28/c2
+[20:46:23.768] trough gate disabled: the operator's settle timing is the protocol; the drain is the level oracle
+[20:46:23.768] entry free=0x3a15c0 expected page charge=0x1000
+[20:46:23.768] settled state: c4=0x0 c7=0x0
+[20:46:23.768] oracle s: 0x16ec000 0x0 0x0 0x1b68000 0x0 0x3a15c0 0x5afa10 0x0 0x0 0x1f48000 0x0 0x0 0x0 0x0 0x0 0x0
+[20:46:23.772] class baseline: 16ec000,0,0,1b68000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[20:46:23.776] 0 recount free=0x3a15c0 arena root=0x2e7
+[20:46:23.779] pause: threads=15 paused=14 failures=1 self=0x57c
+[20:46:23.781] pause-fail: handle=0x2a81b6 stage=pause rc=0xfa01 prio=59 core=5
+[20:46:30.125] PIPELINE: 0b mix stopped at the free floor, free=0x94d80 floor=0x94000
+[20:46:30.126] resume (deep retry 1): the threads come back; the poll waits for the landing
+[20:46:30.433] 0b retry: the recycled budget landed at 0x3a1340 after 500 ms of poll
+[20:46:33.505] 0b retry: the storm ate the landed stock for 3 s
+[20:46:33.507] pause (deep retry 1): threads=15 paused=14 failures=1
+[20:46:39.547] PIPELINE: 0b retry mix stopped at the free floor, free=0x94d80 floor=0x94000
+[20:46:39.551] resume (deep retry 2): the threads come back; the poll waits for the landing
+[20:46:40.062] 0b retry: the recycled budget landed at 0x3a1340 after 500 ms of poll
+[20:46:43.130] 0b retry: the storm ate the landed stock for 3 s
+[20:46:43.133] pause (deep retry 2): threads=15 paused=14 failures=1
+[20:46:44.769] 0b retry mix 117: delta=0x1e90 between
+[20:46:45.076] 0b retry mix 144: delta=0x9b00 front
+[20:46:45.078] 0b retry anchor: opened, the boundary's slab survives its close
+[20:46:45.078] 0b drain free=0x2978c0 delta=0x0 lights=144 crossing=yes
+[20:46:45.172] wave armed: guards=2 drainers=4 signal=0x35f0f9d000 mountObjId=124 armCommit=0x0/1ms scheduling=28,28,28/core5 blocks=0
+[20:46:45.174] 4e plan: free=0x29d990 keep=0x1e1000 hold=0xbc990 bulk=110 fine=128
+[20:46:46.718] 4e hold free=0x1da630 delta=0x-bd290 bulk=110/110 fine=128/128 keep=0x1e1000 classes=c3-16f4000,c5-1c6fb0,c6-20200,c9-4c000
+[20:46:46.719] 5e apparatus held free=0x1d9630 delta=0x-be290 objects=128 classes=c5-1000
+[20:46:46.719] 5e page P free=0x1d9610 delta=0x-be2b0 retired=127/127 permanent=0x2c7 classes=c5+fe0
+[20:46:46.719] 5e0 single free=0x1da5f0 delta=0x-bd2d0 cost=0x-fe0 classes=c5-20
+[20:46:46.741] 5e page filled free=0x1d9610 delta=0x-be2b0 children=127 expected=0xfe0 exact classes=c5-fe0
+[20:46:47.842] e1 start free=0x1d95f0
+[20:46:50.506] PIPELINE: e1 mix stopped at the free floor, free=0x7f4f0 floor=0x7e000
+[20:46:50.510] e1 window: the fine phase spent 196 lights without a front; the lights go back, settle and re-mini
+[20:46:51.527] e2 start free=0x7f4f0
+[20:46:54.148] PIPELINE: e2 mix stopped at the free floor, free=0x7f4f0 floor=0x7e000
+[20:46:54.165] e2 window: the fine phase spent 196 lights without a front; the lights go back, settle and re-mini
+[20:46:55.214] e3 start free=0x7f4f0
+[20:46:57.860] PIPELINE: e3 mix stopped at the free floor, free=0x7f4f0 floor=0x7e000
+[20:46:57.865] e3 window: the fine phase spent 196 lights without a front; the lights go back, settle and re-mini
+[20:46:59.004] e4 start free=0x7f4f0
+[20:47:01.573] PIPELINE: e4 mix stopped at the free floor, free=0x7f4f0 floor=0x7e000
+[20:47:01.574] e4 window: the fine phase spent 196 lights without a front; the lights go back, settle and re-mini
+[20:47:01.641] 6b pin free=0x1d8610 delta=0x159120 anchors=128 expected=0x1000 MISMATCH classes=c3+dec000,c5-1000
+[20:47:01.643] PIPELINE: the early window produced no victim, the aim would hit dead space, the wave is skipped
+[20:47:01.644] resume: threads=14 failures=0
+[20:47:01.644] PIPELINE summary: entry=0x1d8610 targets=0 permanent=0x2c7
+[20:47:01.972] PIPELINE cleanup: free=0x3a1500 entry=0x3a15c0 recovered=yes/1 curve=0x1d85f0 drift=0x-c0
+[20:47:01.974] Cleanup complete.
+[20:47:01.974] Executed successfully

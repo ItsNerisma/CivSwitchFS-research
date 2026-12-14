@@ -1,0 +1,48 @@
+[17:04:23.764] Waiting 2 seconds for the game to stabilize...
+[17:04:24.742] Patience is a vertue
+[17:04:25.775] Verbose logging is on (controller Y toggles the mode).
+[17:04:25.823] Tick frequency: measured 31.66 MHz over 10 ms, within 2% of the built-in 31.25 MHz; timing keeps the built-in.
+[17:04:25.828] Run: pre-pin conditioning: 2 reservation groups (118 × 0xD0) held before pin, measuring alias rate vs production baseline
+[17:04:25.843] Settings: mode=direct alias · stops after=PID 1 promotion · offset=0x2340 · alias=0x1400000 · warmup=0 · trigger=0µs · pin=wave · guards=150µs,300µs · groom=0
+[17:04:25.859] Using the built-in race timing schedule.
+[17:04:25.874] ======== ATTEMPT 1 ========
+[17:04:25.892] Cache floors: window=0x600 · field=0x600
+[17:04:25.910] Trigger delay: 0µs after the guard signal.
+[17:04:25.925] Preparing file-system access and save data...
+[17:04:25.953] Heap baseline: counter5=0x37e260 · state=0x64000 · c4=0x0 · c9=0x1f48000
+[17:04:25.958] Heap baseline counters: 16ec000,0,0,64000,0,37e260,5afa10,0,0,1f48000,0,0,0,0,0,0
+[17:04:26.180] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x58000→0x58000
+[17:04:26.190] File-system access and save data are ready.
+[17:04:26.194] Preparing workers...
+[17:04:26.251] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x58000→0x58000
+[17:04:26.274] Workers are ready.
+[17:04:26.282] Creating the pin before the candidate storage...
+[17:04:26.428] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x58000→0x58000
+[17:04:26.474] WAVE STATE: step=pin wave=1 gate=shape,margin>=300,no-abort pre=0x1b30 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x58000,h0x58000,p0x40000,a0x40000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x37aa40,h0x377a50,p0x375f20,a0x378f10 c9=b0x1f38000,h0x1f38000,p0x1f48000,a0x1f48000
+[17:04:26.649] WAVE STATE: step=pin wave=2 gate=accepted pre=0x2260 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x40000,h0x40000,p0x40000,a0x40000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x37aa40,h0x377a50,p0x3757f0,a0x378f10 c9=b0x1f38000,h0x1f38000,p0x1f44000,a0x1f48000
+[17:04:26.676] Pin: waves=2 · warmup=0 · qualified=yes · marker=0x2340 (derived) · cost=6960B (expected 6960B) · window: canary=contained (start+701µs, slack+617µs) · bottleneck=not-contained (start+1407µs, slack+-5126µs) · state=0x40000 · c9=0x1f48000
+[17:04:26.691] Pin qualified before the candidate storage.
+[17:04:26.708] Preparing candidate storage...
+[17:04:26.768] CANDIDATE STORAGE IS READY
+[17:04:26.779] Candidate storage: verified · allocation=+0x1b30
+[17:04:26.791] OPEN: label=candidate · c3=-0x18000 · c5=-0x1b30 · pages=-24p · state=0x38000→0x20000
+[17:04:26.808] OPEN: label=readback-baselines · c3=-0x20000 · c5=+0x0 · pages=-32p · state=0x20000→0x0
+[17:04:26.825] ======== ATTEMPT 1 DIRECT ALIAS ========
+[17:04:26.842] Heap before memory alias: counter5=0x3775a0; delta-vs-attempt-start=-0x6cc0; state=0x0; c4=0x0; c9=0x1f48000
+[17:04:26.857] Installing the memory alias...
+[17:04:27.029] OPEN: label=copy-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x0→0x0
+[17:04:27.078] WAVE STATE: step=1/7 wave=1 gate=shape,no-abort,pre-release pre=0x90 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x0,h0x0,p0x0,a0x4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x3773e0,h0x3743f0,p0x374360,a0x3773e0 c9=b0x1f38000,h0x1f38000,p0x1f38000,a0x1f48000
+[17:05:23.076] Memory alias step 1/7 rejected after 2 waves: window=1, cache=0, changed-path=0 · gate rejects: shape=1, no-abort=1, pre-release=1 · overlap missing: canary=1 · margin=1521..1521µs · state=0x4000.
+[17:05:23.081] Memory alias could not be installed.
+[17:05:23.096] Cache alias rejected · 0/7 steps · 1 total copy waves · workers=unsafe · most frequent rejection=window not qualified · frequent failures=window not qualified 1, worker join failed 1 · failed steps=1 (worker join failed, 2 tries). (elapsed 56.2s)
+[17:05:23.109] Cleaning up...
+[17:05:23.124] Stopping reason: Cache alias installation was incomplete; skipping memory search and address qualification.
+[17:05:23.143] Endpoint retirement or close failed (reason=candidate-close-skipped-unsafe-state; close=n/a).
+[17:05:23.158] Cleanup skipped (worker state unsafe; reason=worker state unsafe; handlesClosed=0/0).
+[17:05:23.174] Candidate cache retirement is unverified. Skipped /hole cleanup; hard reboot required.
+[17:05:23.190] HOLE FALLBACK: skipped before filesystem IPC; the fallback save handle is left untouched until reboot.
+[17:05:23.208] STATE IS UNKNOWN - hard reboot now (hold Power for 15 seconds).
+[17:05:23.225] ATTEMPT STATE: attempt=1 warmup=0 marker=0x2340 trigger=0µs start=0x64000 before-alias=0x0 end=0x4000 alias=none miss=- canary=0/1 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=0 waves=3
+[17:05:23.245] IPC PROTOCOL: attempts=12 · replies=12 · sfco=12 · missing=0 · transport=0
+[17:05:23.274] [relay] end of run
+[17:05:43.107] [receiver] 47 datagrams, 4359 bytes, 0 lost, last sender <lan-ip>

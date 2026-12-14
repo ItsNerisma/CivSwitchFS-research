@@ -1,0 +1,59 @@
+[16:53:57.982] Executing payload...
+[16:53:57.986] ==========================
+[16:53:57.986] CivSwitchFS (no RPC) by Nerisma
+[16:53:57.986] Thanks to Slapah, Pepsipu, Kurumuz and Alula
+[16:53:57.986] ==========================
+[16:53:57.986] Normal logging is on (controller Y enables verbose summaries).
+[16:53:58.010] Tick frequency: measured 31.65 MHz over 10 ms, within 2% of the built-in 31.25 MHz; timing keeps the built-in.
+[16:53:58.015] Run: direct alias
+[16:53:58.029] Settings: mode=direct alias · stops after=PID 1 promotion · offset=0x2340 · alias=0x1400000 · trigger=0µs · guards=150µs,300µs
+[16:53:58.046] Timing: schedule from config; each attempt follows it.
+[16:53:58.062] ================ ATTEMPT 1/5 ================
+[16:53:58.079] Cache floors: window=0x600 · field=0x600
+[16:53:58.097] Trigger delay: 0µs after the guard signal.
+[16:53:58.113] [1/8] FS access ... opening fsp-srv and the save tree
+[16:53:58.140] Heap baseline: counter5=0x3a15c0 · state=0x14000 · c4=0x0 · c9=0x1f48000
+[16:53:58.392] [1/8] FS access OK | 0.3s
+[16:53:58.394] [2/8] Workers ... preparing buffers and wave infrastructure
+[16:53:58.427] [2/8] Workers OK | 11 roles | 0.1s
+[16:53:58.435] [3/8] Pin ... creating the pin before the candidate storage
+[16:53:58.765] Pin: waves=2 · qualified=yes · marker=0x2340 (derived) · cost=6960B (expected 6960B) · state=0x4000
+[16:53:58.779] [3/8] Pin OK | 2 waves | cost=6960B | canary contained | 0.3s
+[16:53:58.796] [4/8] Candidate ... opening the candidate storage and priming its slots
+[16:53:58.856] [4/8] Candidate OK | 0.1s
+[16:53:58.863] Heap before memory alias: counter5=0x39a900; delta-vs-attempt-start=-0x6cc0; state=0x0; c4=0x0; c9=0x1f48000
+[16:53:58.879] [5/8] Alias ... installing the memory alias
+[16:53:59.047] [5/8] Alias | copy 1/7 accepted on wave 1
+[16:53:59.313] [5/8] Alias | copy 2/7 accepted on wave 1
+[16:53:59.374] [5/8] Alias | copy 3/7 accepted on wave 1
+[16:53:59.620] [5/8] Alias | copy 4/7 accepted on wave 1
+[16:53:59.705] [5/8] Alias | copy 5/7 accepted on wave 1
+[16:53:59.928] [5/8] Alias | copy 6/7 accepted on wave 1
+[16:54:00.132] [5/8] Alias | copy 7/7 accepted on wave 1
+[16:54:00.135] [5/8] Alias | copy waves done, reading the alias back
+[16:54:00.135] [5/8] Alias OK | 7/7 steps | 7 waves | readback=aliased | 1.2s
+[16:54:00.135] [6/8] Search ... preparing neighbors and the heap snapshot
+[16:54:00.441] [6/8] Search WARN | neighbors 6/8 (storage open failed at 7)
+[16:54:00.443] [6/8] Search | capturing the heap snapshot
+[16:54:00.443] [6/8] Search | snapshot captured
+[16:54:00.443] [6/8] Search | alias probe aliased
+[16:54:00.443] [6/8] Search | scanning for pointer candidates
+[16:54:00.952] [6/8] Search | alias probe aliased after the sweep
+[16:54:00.954] [6/8] Search OK | 14 candidates | 6 rounds | 0.8s
+[16:54:00.954] [7/8] Address ... verifying the plan and the root identity
+[16:54:01.464] [7/8] Address | read passed for metadata candidate 1/5; scanning metadata
+[16:54:01.466] [7/8] Address | metadata candidate 1/5: 1 anchor(s) from 7 link checks
+[16:54:01.873] [7/8] Address | metadata page passed; checking FSP root identity
+[16:54:02.488] [7/8] Address | root capture 16/31 chunks; wrappers=0; cache arrays/owners=1/5.
+[16:54:03.126] [7/8] Address OK | PID read | root identity verified | 2.2s
+[16:54:03.135] [8/8] Promotion ... checking User storage access
+[16:54:03.411] [8/8] Promotion OK | PID 1 promoted | root listed (2 entries) | 0.3s
+[16:54:03.416] Cleaning up...
+[16:54:03.435] Cleanup OK | handles=17/17 | /hole absent | 0.0s
+[16:54:03.443] Temporary handles closed.
+[16:54:03.443] fspSrv and candidate storage remain open.
+[16:54:03.463] ATTEMPT STATE: attempt=1 marker=0x2340 trigger=0µs start=0x14000 before-alias=0x0 end=0x4000 alias=aliased miss=hit canary=0/7 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=7 waves=9
+[16:54:03.479] Attempt 1 OK | 8/8 stages | 9 waves | 5.4s
+[16:54:03.512] You just Civ Sevened your machine, congrats
+[16:54:03.528] Cleanup verified: the god fsp-srv handle and its storage remain.
+[16:54:03.562] Executed successfully

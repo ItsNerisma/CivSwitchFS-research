@@ -1,0 +1,50 @@
+[10:22:30.401] Executing payload...
+[10:22:30.436] ==============================
+[10:22:30.464] Solver probe: construction and one shot at the floor aim
+[10:22:30.485] ==============================
+[10:22:30.509] Scope: one descending sweep per boot; the copy writes 0x13 bytes into the array on a hit.
+[10:22:30.538] setup: reader session and packet 0x58b0a07000
+[10:22:30.539] arrival free=0x3997a0 c4=0x0 c7=0x4
+[10:22:30.539] oracle a: 0x166c000 0x0 0x0 0x1a88000 0x0 0x3997a0 0x5afa10 0x4 0x0 0x1f1c000 0x0 0x0 0x0 0x0 0x0 0x0
+[10:22:30.539] arrival regime: c7=0x4 shallow-likely
+[10:22:30.545] threads: count=15 cores=0:2,1:4,2:5,3:1,4:1,5:2 self=0x3a1 SetThreadPriority=ok GetThreadId=ok SetThreadActivity=ok
+[10:22:30.547] threads[0]: 0x3381aa/p43/c2 0x3301ab/p43/c2 0x3281ac/p43/c1 0x3181ae/p43/c1 0x2d81b0/p44/c1 0x2a81b6/p59/c5 0x2a01b7/p28/c5 0x2981b8/p28/c4 0x1f81c4/p44/c0 0x1381db/p44/c2 0x1301dc/p44/c1 0x1281dd/p36/c2
+[10:22:30.548] threads[12]: 0x901ee/p44/c0 0x801f0/p59/c3 0x481f7/p28/c2
+[10:22:30.548] trough gate disabled: the operator's settle timing is the protocol; the drain is the level oracle
+[10:22:30.549] entry free=0x3a15c0 expected page charge=0x1000
+[10:22:30.551] settled state: c4=0x0 c7=0x0
+[10:22:30.552] oracle s: 0x16ec000 0x0 0x0 0x1a88000 0x0 0x3a15c0 0x5afa10 0x0 0x0 0x1f48000 0x0 0x0 0x0 0x0 0x0 0x0
+[10:22:30.555] class baseline: 16ec000,0,0,1a88000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[10:22:30.558] Recounting the entry heap: free=0x3a15c0 arena root=0x321
+[10:22:30.566] Pausing the game: threads=15 paused=14 failures=1 self=0x3a1
+[10:22:30.571] Pausing the game: handle=0x2a81b6 stage=pause rc=0xfa01 prio=59 core=5
+[10:22:36.711] Draining the span arena: stopping at the free floor, free=0x94d80 floor=0x94000
+[10:22:36.714] Retrying the drain (cycle 1): the threads come back, the poll waits for the landing
+[10:22:37.223] Retrying the drain (cycle 1): the recycled budget landed at 0x3a1340 after 500 ms of poll
+[10:22:40.218] Retrying the drain (cycle 1): the game's catch-up storm ate the landed stock for 3 s
+[10:22:40.225] Retrying the drain (cycle 1): freezing the game again, threads=15 paused=14 failures=1
+[10:22:41.960] Retrying the drain (cycle 1): open 126 delta=0x1f20 -- more than a chunk, less than a page
+[10:22:41.978] Retrying the drain (cycle 1): open 127 delta=0x5570 -- carved a fresh page
+[10:22:41.994] Retrying the drain (cycle 1): the anchor is open, the boundary's slab survives its close
+[10:22:41.996] Draining the span arena: free=0x2b5900 delta=0x0 lights=127 crossing=yes
+[10:22:42.143] Arming the solver wave: guards=2 drainers=4 signal=0x58b04ab000 mountObjId=137 armCommit=0x0/1ms scheduling=28,28,28/core5 blocks=0
+[10:22:42.146] Holding below the keep: planning free=0x2bb9d0 keep=0x1e1000 hold=0xda9d0 bulk=128 fine=46
+[10:22:43.854] Holding below the keep: free=0x1d9430 delta=0x-dc4d0 bulk=128/128 fine=46/46 keep=0x1e1000 classes=c3-165c000,c5-1c81b0,c6-20400,c9-4c000
+[10:22:43.919] Carving page P: free=0x1d8430 delta=0x-dd4d0 objects=128 classes=c5-1000
+[10:22:43.976] Retiring page P's temporaries: free=0x1d8410 delta=0x-dd4f0 retired=127/127 permanent=0x286 classes=c5+fe0
+[10:22:44.013] Probing page P's free slots: free=0x1d93f0 delta=0x-dc510 cost=0x-fe0 classes=c5-20
+[10:22:44.078] Filling page P: free=0x1d8410 delta=0x-dd4f0 children=127 expected=0xfe0 exact classes=c5-fe0
+[10:22:44.518] Hunting the boundary (pass 1): starting from free=0x1d83f0
+[10:22:47.218] Hunting the boundary (pass 1): stopping at the free floor, free=0x7e2f0 floor=0x7e000
+[10:22:47.221] Hunting the boundary (pass 1): spent 196 lights without a front; the lights go back, settle and re-mini
+[10:22:47.669] Hunting the boundary (pass 2): the batch pass has not landed yet, no attempt spent
+[10:22:48.085] Hunting the boundary (pass 3): starting from free=0x1d83f0
+[10:22:50.762] Hunting the boundary (pass 3): stopping at the free floor, free=0x7e2f0 floor=0x7e000
+[10:22:50.763] Hunting the boundary (pass 3): two floor passes without a front -- the supply outlasts the drill; bailing to keep the next entry's poison under its cap
+[10:22:50.794] Pinning the class-2 page: free=0x7d310 delta=0x-fe0 anchors=128 expected=0x1000 MISMATCH classes=c3-42c000,c5-15b100,c6-18800
+[10:22:50.832] PIPELINE: the early window produced no victim, the aim would hit dead space, the wave is skipped
+[10:22:50.836] Resuming the game: threads=14 failures=0
+[10:22:50.836] Summarizing the run: entry=0x7d310 targets=0 permanent=0x286
+[10:22:50.990] Recovering the heap: free=0x3a15c0 entry=0x3a15c0 recovered=yes/1 curve=0x77100 drift=0x0
+[10:22:51.033] Cleanup complete.
+[10:22:51.068] Executed successfully

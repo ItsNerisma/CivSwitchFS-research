@@ -1,0 +1,196 @@
+diff --git a/.oxlintrc.json b/.oxlintrc.json
+index ab80549..691f0de 100644
+--- a/.oxlintrc.json
++++ b/.oxlintrc.json
+@@ -100,6 +100,7 @@
+         "ipcDeleteDirectoryRecursively": "writable",
+         "ipcDeleteDirectoryRecursivelyChecked": "writable",
+         "ipcDeleteFileChecked": "writable",
++        "ipcFileInvalidate": "writable",
+         "ipcFreeSpace": "writable",
+         "ipcGetEntryType": "writable",
+         "ipcGetFileSizeChecked": "writable",
+diff --git a/src/core.js b/src/core.js
+index 62808eb..6d50611 100644
+--- a/src/core.js
++++ b/src/core.js
+@@ -1036,7 +1036,9 @@ async function promotePidOne(ctx) {
+         storageHandle: handles.storageHandle,
+         temporaryHandle: 0,
+         triggerHandle: handles.triggerHandle,
+-        workerStateSafe: promotion.workerStateSafe
++        workerStateSafe: promotion.workerStateSafe,
++        dirtyFileSize: config.DIRTY_FILE_SIZE,
++        dirtyFilePath: ctx.scratch.dirtyFilePath
+     });
+ 
+     attemptState.promotionRetained = true;
+@@ -1066,7 +1068,7 @@ async function promotePidOne(ctx) {
+ 
+ /** S21 and S22: retire the candidate cache, close every remaining handle, and record the final verdict. */
+ async function retireAndRunFinalCleanup(ctx) {
+-    const {attemptState, handles, helpers} = ctx;
++    const {attemptState, config, handles, helpers} = ctx;
+     const promotion = ctx.promotion;
+ 
+     await beginCleanupLog(attemptState);
+@@ -1115,7 +1117,9 @@ async function retireAndRunFinalCleanup(ctx) {
+         storageHandle: handles.storageHandle,
+         temporaryHandle: 0,
+         triggerHandle: handles.triggerHandle,
+-        workerStateSafe: retired.workerStateSafe
++        workerStateSafe: retired.workerStateSafe,
++        dirtyFileSize: config.DIRTY_FILE_SIZE,
++        dirtyFilePath: ctx.scratch.dirtyFilePath
+     });
+ 
+     await verboseLog(formatCleanupResult(cleanup, retired.workerStateSafe));
+@@ -1138,7 +1142,7 @@ async function stopWithCleanup(ctx, {
+     workerStateSafe = true,
+     domainSession = null
+ }) {
+-    const {attemptState, helpers, handles, scratch} = ctx;
++    const {attemptState, config, helpers, handles, scratch} = ctx;
+ 
+     ctx.cleanupAttempted = true;
+     await beginCleanupLog(attemptState);
+@@ -1198,7 +1202,9 @@ async function stopWithCleanup(ctx, {
+         storageHandle: handles?.storageHandle || 0,
+         temporaryHandle: getTemporaryHandleForCleanup(handles),
+         triggerHandle: handles?.triggerHandle || 0,
+-        workerStateSafe: finalWorkerStateSafe
++        workerStateSafe: finalWorkerStateSafe,
++        dirtyFileSize: config.DIRTY_FILE_SIZE,
++        dirtyFilePath: scratch?.dirtyFilePath || ""
+     });
+ 
+     await verboseLog(formatCleanupResult(cleanup, finalWorkerStateSafe));
+diff --git a/src/core/ipc/filesystem.js b/src/core/ipc/filesystem.js
+index 2cb5df5..44be7fe 100644
+--- a/src/core/ipc/filesystem.js
++++ b/src/core/ipc/filesystem.js
+@@ -314,6 +314,36 @@ function ipcOpenFile(handle, path, mode) {
+     return (reply.result === 0 && reply.moves.length) ? reply.moves[0] : 0;
+ }
+ 
++/*
++ * IFile::OperateRange (cmd 5), operation 2, over [0, size). The save-file
++ * implementation path is statically disputed; keep the call result visible.
++ */
++function ipcFileInvalidate(fsHandle, path, size) {
++    const fileHandle = ipcOpenFile(fsHandle, path, 1);
++
++    if (!fileHandle) {
++        return -1;
++    }
++
++    const pkt = allocPage(0x2000);
++    prepPacket(pkt, 4, 0x0E, []);
++    write32(pkt + 0x10n, 0x49434653n);
++    write32(pkt + 0x18n, 5n);
++    write32(pkt + 0x20n, 2n);
++    write64(pkt + 0x28n, 0n);
++    write64(pkt + 0x30n, BigInt(size));
++
++    const transport = Number(sendIPC(fileHandle, pkt)) >>> 0;
++    let result = 0xFFFFFFFF;
++
++    if (transport === 0) {
++        result = cmifReply(pkt).result;
++    }
++
++    closeHandle(fileHandle);
++    return result;
++}
++
+ function ipcCreateDirectoryChecked(handle, path) {
+     var pathBuf = allocPage(0x1000);
+     var pkt = allocPage(0x2000);
+diff --git a/src/core/steps/cleanup.mjs b/src/core/steps/cleanup.mjs
+index b1c2712..bd546ef 100644
+--- a/src/core/steps/cleanup.mjs
++++ b/src/core/steps/cleanup.mjs
+@@ -11,6 +11,7 @@ const {
+     hex32,
+     ipcCommitChecked,
+     ipcDeleteDirectoryRecursivelyChecked,
++    ipcFileInvalidate,
+     ipcStorageInvalidate,
+     ipcStorageGetSize,
+     ipcStorageRead,
+@@ -178,8 +179,8 @@ export async function retireCandidateCacheAndClose({
+ }
+ 
+ /**
+- * S22: delete save:/hole, then close every handle the attempt still owns. A
+- * skipped or failed cleanup reports unsafe to retry.
++ * S22: invalidate the dirty file, delete save:/hole, then close every handle the
++ * attempt still owns. A skipped or failed cleanup reports unsafe to retry.
+  *
+  * The legacy `ok` field is always true; `cleanupVerified` carries the real verdict.
+  */
+@@ -201,7 +202,9 @@ export async function cleanupScratchAndHandles({
+     temporaryHandle,
+     triggerHandle,
+     workerStateSafe,
+-    keepDomainSessionOpen = false
++    keepDomainSessionOpen = false,
++    dirtyFileSize = 0,
++    dirtyFilePath = ""
+ }) {
+     let cleanupAttempted = false;
+     let cleanupDeleteTransport = null;
+@@ -260,6 +263,25 @@ export async function cleanupScratchAndHandles({
+         cleanupExpectedHandles = closeTargets.length;
+         cleanupAttempted = true;
+ 
++        if (dirtyFileSize > 0 && dirtyFilePath) {
++            let cacheInvalidateResult = null;
++
++            try {
++                cacheInvalidateResult = ipcFileInvalidate(savedHandle, dirtyFilePath, dirtyFileSize);
++            } catch (error) {
++                cacheInvalidateResult = "throw:" + String(error);
++            }
++
++            let resultText = cacheInvalidateResult;
++
++            if (typeof cacheInvalidateResult === "number") {
++                resultText = hex32(cacheInvalidateResult);
++            }
++
++            await verboseLog("CLEANUP: cache invalidate " + dirtyFilePath +
++                " result=" + resultText);
++        }
++
+         try {
+             const deleteStatus = ipcDeleteDirectoryRecursivelyChecked(savedHandle, SCRATCH_DIR);
+             cleanupDeleteTransport = deleteStatus.transport;
+@@ -330,8 +352,9 @@ export async function cleanupScratchAndHandles({
+ }
+ 
+ /**
+- * Verify or remove /hole through the independent save handle. Skip fallback
+- * filesystem IPC when cache retirement or the primary Commit is unverified.
++ * Verify or remove /hole through the independent save handle, then close that
++ * handle whatever happened. The fallback is skipped when cache retirement is
++ * uncertain or workers are still active.
+  */
+ export async function runHoleCleanupHandler(attemptState) {
+     const cacheRetirementUnverified =
+@@ -348,15 +371,6 @@ export async function runHoleCleanupHandler(attemptState) {
+         return false;
+     }
+ 
+-    if (attemptState.primaryCleanupAttempted && !attemptState.primaryCommitVerified) {
+-        attemptState.holeAbsentVerified = false;
+-        attemptState.holeCleanupVerified = false;
+-        attemptState.safeToRetry = false;
+-        await log("Primary cleanup Commit was not confirmed. Skipped /hole fallback filesystem IPC.");
+-        await verboseLog("HOLE FALLBACK: primary Commit unverified; fallback save handle is left untouched.");
+-        return false;
+-    }
+-
+     const handle = attemptState.holeCleanupHandle;
+ 
+     if (!handle) {

@@ -1,0 +1,34 @@
+[13:08:30.090] Executing payload...
+[13:08:30.093] ORACLE array=0x35edb67000 · k=0 · slab=0x35edb67000 · reading that slab only
+[13:08:30.093] ORACLE class-51 slab=0x35edb67000 k=0 live=1/8 fingerprints=1 free-list=4>1>5>6>7>3>2 (stride=0x600)
+[13:08:30.093] ORACLE chunk 0 @0x35edb67000 <- array: live-array offset=0x0 length=0x4000 flags=1/1
+[13:08:30.093] ORACLE chunk 1 @0x35edb67600: free-node next=0x35edb68e00 raw=008eb6ed35000000000000000000000000000000000000000000000000000000
+[13:08:30.099] ORACLE chunk 2 @0x35edb67c00: free next=0x0 raw=0000000000000000000000000000000000000000000000000000000000000000
+[13:08:30.115] ORACLE chunk 3 @0x35edb68200: free-node next=0x35edb67c00 raw=007cb6ed35000000000000000000000000000000000000000000000000000000
+[13:08:30.132] ORACLE chunk 4 @0x35edb68800: free-node next=0x35edb67600 raw=0076b6ed35000000000000000000000000000000000000000000000000000000
+[13:08:30.149] ORACLE chunk 5 @0x35edb68e00: free-node next=0x35edb69400 raw=0094b6ed35000000000000000000000000000000000000000000000000000000
+[13:08:30.166] ORACLE chunk 6 @0x35edb69400: free-node next=0x35edb69a00 raw=009ab6ed35000000000000000000000000000000000000000000000000000000
+[13:08:30.182] ORACLE chunk 7 @0x35edb69a00: free-node next=0x35edb68200 raw=0082b6ed35000000000000000000000000000000000000000000000000000000
+[13:08:30.199] ORACLE verdict: 1 live array from chunk 0 · 0 other chunks carry a 0x4000 cache descriptor (read then released) · free list of 7 chunks · s needs a before/after pair around one open.
+[13:08:30.234] ORACLE chain 4>? 1>? 5>? 6>? 7>? 3>? 2>null · ended=null · slab-local=true · window=[0x35edb67000, 0x35edb69fff]
+[13:08:30.300] ORACLE counters control (40 ms, no operation): no counter moved · raw 16ec000 0 0 1f4000 0 39f810
+[13:08:30.346] ORACLE session #1 opened at step 1 (0 storage(s) still held).
+[13:08:30.499] ORACLE step open 3: · live +0 · fingerprints +0 · free-list 4>1>5>6>7>3>2 => 1>5>6>7>3>2 · chunks 4 free-node->free · popped 1 · head-first=yes
+[13:08:30.510] ORACLE step open 4: · live +0 · fingerprints +0 · free-list 1>5>6>7>3>2 => 5>6>7>3>2 · chunks 1 free-node->free · popped 1 · head-first=yes
+[13:08:30.528] ORACLE session #2 opened at step 5 (4 storage(s) still held).
+[13:08:30.574] ORACLE step open 5: · live +0 · fingerprints +0 · free-list 5>6>7>3>2 => 6>7>3>2 · chunks 5 free-node->free · popped 1 · head-first=yes
+[13:08:30.620] ORACLE step open 6: · live +0 · fingerprints +0 · free-list 6>7>3>2 => 7>3>2 · chunks 6 free-node->free · popped 1 · head-first=yes
+[13:08:30.666] ORACLE step open 7: · live +0 · fingerprints +0 · free-list 7>3>2 => 3>2 · chunks 7 free-node->free · popped 1 · head-first=yes
+[13:08:30.712] ORACLE step open 8: · live +0 · fingerprints +0 · free-list 3>2 =>  · chunks 3 free-node->free · popped 2 · head-first=yes
+[13:08:30.723] ORACLE slab is full after 8 held opens: every chunk is out of the free list.
+[13:08:30.763] ORACLE close one: · live +0 · fingerprints +0 · free-list  => 3>2 · chunks 3 free->free-node
+[13:08:30.809] ORACLE reopen one: · live +0 · fingerprints +0 · free-list 3>2 =>  · chunks 3 free-node->free
+[13:08:30.822] ORACLE session #3 opened at step 9 (8 storage(s) still held).
+[13:08:30.867] ORACLE beyond-full open 9: the slab did not move · free list 0 chunks
+[13:08:30.881] ORACLE drain: first pop at open 3 · upstream=2 · poppedHere=7 · f_51=9 chunks · slabFull=true · sessions=3 · head-first=6/6 · beyond-full=held · free list left 0 · M1 needs 9 auxiliaries, then the candidate carves a fresh slab at k=0.
+[13:08:30.894] ORACLE counters drain (9 held opens): no counter moved
+[13:08:30.935] ORACLE post-close restore: · live +0 · fingerprints +0 · free-list 4>1>5>6>7>3>2 => 4>1>5>6>7>3>2 · no chunk changed
+[13:08:30.950] ORACLE restore: chain identical (4>1>5>6>7>3>2 -> 4>1>5>6>7>3>2) · live identical · fingerprints 1->1 (same)
+[13:08:30.966] ORACLE map rootVptr=0x35ed0b1420 low=0x420 aligned=0x35ed0b1000 · manager=0x35eded90e8 · object=0x35edb1ca40 · domain=0x35edf0f658 · table=0x35edf0fba8 · array-manager=0x?
+[13:08:30.983] ORACLE descriptor parked at 0x35edb67000.
+[13:08:31.005] Executed successfully

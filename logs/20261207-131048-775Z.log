@@ -1,0 +1,25 @@
+[14:10:49.253] Executing payload...
+[14:10:49.282] ARTIFACT array=0x5e2235e000 · k=0 · slab=0x5e2235e000 · module=0x5e215fc000 · pool=[0x5e220d5000, 0x5e226d5000) · reads start at 0x5e220e5000 · descending at most 6 pages, each logged before its read
+[14:10:49.303] ARTIFACT reading d=1 @0x5e2235d000
+[14:10:49.311] ARTIFACT d=1 @0x5e2235d000 · kind=buffer · run=0xd8 from +0xf28 · chunk=4 (chunk relocated: reuse crossed the chunk) · head=rewritten after the copy · heads=B B B B B
+[14:10:49.322] ARTIFACT measurement: buffer=0x5e2235dcc0 · c=4 · d=0x340 · array=0x5e2235e000 · copy head rewritten, chunk read from the fringe
+[14:10:49.338] ARTIFACT measurement: m=1 pages between the slab bases
+[14:10:49.356] ARTIFACT model: 1 guards · dose 2 chunks · carves 0 page(s) · c=2 · run 1 pages · aim 0x9a0
+[14:10:49.371] ARTIFACT model: 2 guards · dose 4 chunks · carves 0 page(s) · c=4 · run 1 pages · aim 0x340 <- matches the measured chunk
+[14:10:49.387] ARTIFACT model: 3 guards · dose 6 chunks · carves 1 page(s) · c=1 · run 2 pages · aim 0xcd0
+[14:10:49.404] ARTIFACT model: 4 guards · dose 8 chunks · carves 1 page(s) · c=3 · run 2 pages · aim 0x670
+[14:10:49.421] ARTIFACT model: 5 guards · dose 10 chunks · carves 2 page(s) · c=0 · run 3 pages · aim 0x1000
+[14:10:49.437] ARTIFACT model: 6 guards · dose 12 chunks · carves 2 page(s) · c=2 · run 3 pages · aim 0x9a0
+[14:10:49.454] ARTIFACT verdict: c=4 matches 2 guards, so the shot that left this run fired aim 0x340 on a 1-page run
+[14:10:49.503] ORACLE class-51 slab=0x5e2235e000 k=0 live=1/8 fingerprints=5 free-list=1>6>7>5>4>3>2 (stride=0x600)
+[14:10:49.512] ORACLE chunk 0 @0x5e2235e000 <- array: live-array offset=0x0 length=0x4000 flags=1/1
+[14:10:49.521] ORACLE chunk 1 @0x5e2235e600: free-node next=0x5e22360400 raw=000436225e000000000000000000000000000000000000000000000000000000
+[14:10:49.538] ORACLE chunk 2 @0x5e2235ec00: linked-array next=0x0 raw=000000000000000000400000000000000000010000000000c59b050000000000
+[14:10:49.554] ORACLE chunk 3 @0x5e2235f200: linked-array next=0x5e2235ec00 raw=00ec35225e00000000400000000000000000010000000000e99b050000000000
+[14:10:49.571] ORACLE chunk 4 @0x5e2235f800: linked-array next=0x5e2235f200 raw=00f235225e000000004000000000000000000100000000000d9c050000000000
+[14:10:49.587] ORACLE chunk 5 @0x5e2235fe00: linked-array next=0x5e2235f800 raw=00f835225e00000000400000000000000000010000000000319c050000000000
+[14:10:49.605] ORACLE chunk 6 @0x5e22360400: other next=0x5e22360a00 raw=000a36225e0000006e6172790041414141414141414141414141414141414141
+[14:10:49.621] ORACLE chunk 7 @0x5e22360a00: other next=0x5e2235fe00 raw=00fe35225e0000006e6172792f41414141414141414141414141414141414141
+[14:10:49.641] ARTIFACT array head: 000000000000000000400000000000000101010000000000000000000000000000e035225e0000000040000000000000
+[14:10:49.655] ARTIFACT descriptor parked at 0x5e2235e000.
+[14:10:49.674] Executed successfully

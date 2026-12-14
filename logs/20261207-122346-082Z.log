@@ -1,0 +1,106 @@
+[13:23:47.504] Executing payload...
+[13:23:47.506] ==========================
+[13:23:47.506] CivSwitchFS (reworked) by Nerisma
+[13:23:47.506] Thanks to Slapah, Pepsipu, Kurumuz and Alula
+[13:23:47.506] ==========================
+[13:23:47.506] Waiting 1 second for the game to stabilize...
+[13:23:48.532] Verbose logging is on (controller Y toggles the mode).
+[13:23:48.534] Tick frequency: measured 31.69 MHz over 10 ms, within 2% of the built-in 31.25 MHz; timing keeps the built-in.
+[13:23:48.540] Run: production: mini pin, dynamic path roles, ladder aim, promotion
+[13:23:48.552] Settings: mode=direct alias · stops after=PID 1 promotion · offset=0x2340 · alias=0x1400000 · warmup=0 · trigger=0µs · drains=0,9,0,9 · drain=held · pin=wave · pin-arm=mini · path-spares=dynamic · shot=ladder · confirm-shorts=2 · rung climbs on a proven short · guards=100µs,200µs,300µs · groom=0
+[13:23:48.568] Using the built-in race timing schedule.
+[13:23:48.584] ======== ATTEMPT 1 ========
+[13:23:48.601] Cache floors: window=0x600 · field=0x600
+[13:23:48.621] Safe shot 1/2: run 3 · 4 guards (slots 7,8,10,11) · aim 0x1670 · payload 0x1800 · 2 path pieces
+[13:23:48.635] Trigger delay: 0µs after the guard signal.
+[13:23:48.652] Preparing file-system access and save data...
+[13:23:48.680] Heap baseline: counter5=0x3a8470 · state=0x1c0000 · c4=0x0 · c9=0x1f48000
+[13:23:48.690] Heap baseline counters: 16ec000,0,0,1c0000,0,3a8470,5afa10,0,0,1f48000,0,0,0,0,0,0
+[13:23:49.040] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x1c0000→0x1c0000
+[13:23:49.042] File-system access and save data are ready.
+[13:23:49.042] Preparing workers...
+[13:23:49.042] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x1c0000→0x1c0000
+[13:23:49.057] Workers are ready.
+[13:23:49.070] Creating the pin before the candidate storage...
+[13:23:49.246] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x1a4000→0x1a4000
+[13:23:49.247] WAVE STATE: step=pin wave=1 gate=accepted pre=0x21e0 changed=filler0,filler1,guard0,guard1 canary=1/0x0 trigger=0x3fffff · pin-window=contained(start+702µs, slack+3978µs) · w9=6010/204/30µs dose=0/4(0ch) nospan=filler0,filler1,guard0,guard1 c3=b0x1a4000,h0x1a4000,p0x19c000,a0x198000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x3a4c50,h0x3a1c60,p0x39fa80,a0x3a3120 c9=b0x1f18000,h0x1f18000,p0x1f24000,a0x1f48000
+[13:23:49.269] Pin: waves=1 · warmup=0 · arm=mini · qualified=yes · marker=0x1670 (planned) · cost=6960B (expected 6960B) · window: canary=contained (start+702µs, slack+3978µs) · bottleneck=unmeasured · state=0x198000 · c9=0x1f48000
+[13:23:49.284] Pin qualified before the candidate storage.
+[13:23:49.301] Preparing candidate storage...
+[13:23:49.334] DRAIN: mode=held · opens=0 · depth=unavailable · slabs=0 · state=unavailable→unavailable · verdict=skipped
+[13:23:49.371] CANDIDATE STORAGE IS READY
+[13:23:49.386] Candidate storage: verified · allocation=+0x1b30
+[13:23:49.402] OPEN: label=candidate · c3=-0x18000 · c5=-0x1b30 · pages=-24p · state=0x17c000→0x164000
+[13:23:49.418] OPEN: label=readback-baselines · c3=-0x8000 · c5=+0x0 · pages=-8p · state=0x164000→0x15c000
+[13:23:49.435] ======== ATTEMPT 1 DIRECT ALIAS ========
+[13:23:49.453] Heap before memory alias: counter5=0x3a17b0; delta-vs-attempt-start=-0x6cc0; state=0x15c000; c4=0x0; c9=0x1f48000
+[13:23:49.468] Installing the memory alias...
+[13:23:49.654] OPEN: label=copy-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x15c000→0x15c000
+[13:23:49.675] WAVE STATE: step=1/7 wave=1 gate=accepted pre=0x6c0 changed=- canary=1/0x0 trigger=0x2eec02 dose=4/4(8ch) c3=b0x15c000,h0x15c000,p0x15c000,a0x15c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x3a15f0,h0x39e600,p0x39df40,a0x3a15f0 c9=b0x1f18000,h0x1f18000,p0x1f14000,a0x1f48000
+[13:23:49.702] Memory alias step 1/7 accepted after 1 waves · margin=993/300µs · cache=0x6c0 · trigger=0x2eec02 · state=0x15c000.
+[13:23:49.890] WAVE STATE: step=2/7 wave=1 gate=accepted pre=0x700 changed=- canary=1/0x0 trigger=0x2eec02 dose=4/4(8ch) c3=b0x15c000,h0x15c000,p0x15c000,a0x15c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x3a15f0,h0x39e600,p0x39df00,a0x3a15f0 c9=b0x1f18000,h0x1f18000,p0x1f14000,a0x1f48000
+[13:23:49.919] Memory alias step 2/7 accepted after 1 waves · margin=971/300µs · cache=0x700 · trigger=0x2eec02 · state=0x15c000.
+[13:23:50.104] WAVE STATE: step=3/7 wave=1 gate=accepted pre=0x650 changed=- canary=1/0x0 trigger=0x2eec02 dose=4/4(8ch) c3=b0x15c000,h0x15c000,p0x15c000,a0x15c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x3a15f0,h0x39e600,p0x39dfb0,a0x3a15f0 c9=b0x1f18000,h0x1f18000,p0x1f14000,a0x1f48000
+[13:23:50.135] Memory alias step 3/7 accepted after 1 waves · margin=1256/300µs · cache=0x650 · trigger=0x2eec02 · state=0x15c000.
+[13:23:50.324] WAVE STATE: step=4/7 wave=1 gate=accepted pre=0x6c0 changed=- canary=1/0x0 trigger=0x2eec02 dose=4/4(8ch) c3=b0x15c000,h0x15c000,p0x15c000,a0x15c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x3a15f0,h0x39e600,p0x39df40,a0x3a15f0 c9=b0x1f18000,h0x1f18000,p0x1f14000,a0x1f48000
+[13:23:50.353] Memory alias step 4/7 accepted after 1 waves · margin=1063/300µs · cache=0x6c0 · trigger=0x2eec02 · state=0x15c000.
+[13:23:50.542] WAVE STATE: step=5/7 wave=1 gate=accepted pre=0x6c0 changed=- canary=1/0x0 trigger=0x2eec02 dose=4/4(8ch) c3=b0x15c000,h0x15c000,p0x15c000,a0x15c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x3a15f0,h0x39e600,p0x39df40,a0x3a15f0 c9=b0x1f18000,h0x1f18000,p0x1f14000,a0x1f48000
+[13:23:50.585] Memory alias step 5/7 accepted after 1 waves · margin=834/300µs · cache=0x6c0 · trigger=0x2eec02 · state=0x15c000.
+[13:23:50.783] WAVE STATE: step=6/7 wave=1 gate=accepted pre=0x650 changed=- canary=1/0x0 trigger=0x2eec02 dose=4/4(8ch) c3=b0x15c000,h0x15c000,p0x15c000,a0x15c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x3a15f0,h0x39e600,p0x39dfb0,a0x3a15f0 c9=b0x1f18000,h0x1f18000,p0x1f14000,a0x1f48000
+[13:23:50.818] Memory alias step 6/7 accepted after 1 waves · margin=1317/300µs · cache=0x650 · trigger=0x2eec02 · state=0x15c000.
+[13:23:51.013] WAVE STATE: step=7/7 wave=1 gate=accepted pre=0x650 changed=- canary=1/0x0 trigger=0x2eec02 dose=4/4(8ch) c3=b0x15c000,h0x15c000,p0x15c000,a0x15c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x3a15f0,h0x39e600,p0x39dfb0,a0x3a15f0 c9=b0x1f18000,h0x1f18000,p0x1f14000,a0x1f48000
+[13:23:51.071] Memory alias step 7/7 accepted after 1 waves · margin=1239/300µs · cache=0x650 · trigger=0x2eec02 · state=0x15c000.
+[13:23:51.080] MEMORY ALIAS INSTALLED
+[13:23:51.109] Cache alias installed · 7/7 steps · 7 total copy waves. (elapsed 1.6s)
+[13:23:51.141] Cache alias readback=aliased · bytes=5000000000000000d046552801000000 · miss=hit · slots=1/1 intact
+[13:23:51.169] Preparing memory search...
+[13:23:51.445] Memory search is ready.
+[13:23:51.474] 6/8 storages prepared (attempted=7; stopped=storage-open-failed-at-7).
+[13:23:51.504] Capturing a memory snapshot...
+[13:23:51.573] Memory snapshot captured.
+[13:23:51.603] Alias probe: after-copy=aliased · after-storages=aliased · after-capture=aliased.
+[13:23:51.632] Searching memory for candidates...
+[13:23:51.706] WINDOW SCORE: sampled=0x40000 of 0x200000 · words=15360 · caps=0 · tables=0 · ptrs=330 · blockPtrs=132
+[13:23:51.776] DISCOVERY ROUND: release=0/6 neighbor=extra0 delivered=0x200000 changed=0 candidates=0
+[13:23:51.855] DISCOVERY ROUND: release=1/6 neighbor=extra1 delivered=0x200000 changed=1 candidates=1
+[13:23:51.925] DISCOVERY ROUND: release=2/6 neighbor=extra2 delivered=0x200000 changed=0 candidates=0
+[13:23:51.995] DISCOVERY ROUND: release=3/6 neighbor=extra3 delivered=0x200000 changed=0 candidates=0
+[13:23:52.064] DISCOVERY ROUND: release=4/6 neighbor=extra4 delivered=0x200000 changed=0 candidates=0
+[13:23:52.135] DISCOVERY ROUND: release=5/6 neighbor=extra5 delivered=0x200000 changed=0 candidates=0
+[13:23:52.166] Alias probe after sweep: aliased.
+[13:23:52.195] Memory candidates found.
+[13:23:52.224] 1 candidates found across 6 rounds (changed links=1).
+[13:23:52.254] Verifying the memory address...
+[13:23:52.440] cache-period-prefix step 1/1 accepted after 1 waves · margin=1167/300µs · cache=0x6c0 · commits=0x00000000.
+[13:23:52.617] cache-period-zero step 1/1 accepted after 1 waves · margin=1229/300µs · cache=0x6c0 · commits=0x00000000.
+[13:23:52.798] cache-address-1 step 1/1 accepted after 1 waves · margin=1412/300µs · cache=0x650 · commits=0x00000000.
+[13:23:52.840] Address read passed for metadata candidate 1/1; scanning metadata.
+[13:23:52.933] Metadata candidate 1/1: 1 anchor(s) from 7 link checks.
+[13:23:53.116] cache-metadata-page-1 step 1/1 accepted after 1 waves · margin=1289/300µs · cache=0x6c0 · commits=0x00000000.
+[13:23:53.185] Metadata page passed; checking FSP root identity.
+[13:23:53.934] 16/31 chunks; wrappers=0; cache arrays/owners=1/5.
+[13:23:54.714] Root scan: cache arrays=1 owners=5 pairs=1 · capture=0x5e222ee000..0x5e227c6000 · anchor=0x5e227ee000.
+[13:23:54.752] Root scan: array[0]=0x5e2235f000.
+[13:23:54.792] Root scan: array at 0x5e22315a60 matched the plan header but its tail guard refused it · tail=00000800000000000000080000000000c05a31225e000000ffffffffffffffff000000000000000098c18a215e000000805a31225e000000dcf87f8ab885c8d7dfa598e082d934de21c6b4eb164d7ccda05a31225e00000010e4ac215e000000.
+[13:23:54.833] Root scan: array at 0x5e22315a68 matched the plan header but its tail guard refused it · tail=0000080000000000c05a31225e000000ffffffffffffffff000000000000000098c18a215e000000805a31225e000000dcf87f8ab885c8d7dfa598e082d934de21c6b4eb164d7ccda05a31225e00000010e4ac215e00000018b934225e000000.
+[13:23:54.877] Root scan: plan key=010142620103c2817e7e7e7e7e7e7e7e010101014141414141414141414141410161c2805f03c281.
+[13:23:54.936] MEMORY ADDRESS VERIFIED
+[13:23:54.979] Address: passed · candidates=1 · valid plans=1 · alias=passed · bucket period=passed · 0.5s
+[13:23:55.021] Metadata: anchors=7 · pages=1 · probes=1 · 0.3s
+[13:23:55.065] FSP root: verified · candidates=1 · PID=read · scan=1.7s · split clear=0.0s read=0.0s scan=1.4s lookup=0.3s · chunks=31 · reads=634787 · total=2.7s
+[13:23:55.108] Checking access to user storage...
+[13:23:55.389] cache-retained-array step 1/1 accepted after 1 waves · margin=1437/300µs · cache=0x6c0 · commits=0x00000000.
+[13:23:55.458] USER STORAGE ACCESS VERIFIED
+[13:23:55.502] PID fields verified; User filesystem opened; root listing read(2 entries); restore=retained
+[13:23:55.545] Cleaning up...
+[13:23:55.610] Cleanup complete (handlesClosed=17/17).
+[13:23:55.654] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[13:23:55.696] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[13:23:55.737] Temporary handles closed.
+[13:23:55.738] fspSrv and candidate storage remain open.
+[13:23:55.780] ATTEMPT STATE: attempt=1 warmup=0 marker=0x1670 trigger=0µs start=0x1c0000 before-alias=0x15c000 end=0x15c000 alias=aliased miss=hit canary=0/7 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=7 waves=8 shot=run3/4g/0x1670
+[13:23:55.823] REGIME: start=0x1c0000 before=0x15c000 end=0x15c000 pin=0x198000 · pages: candidate=-24p slots=-8p · carve=both · alias=aliased miss=hit
+[13:23:55.866] IPC PROTOCOL: attempts=292 · replies=292 · sfco=292 · missing=0 · transport=0
+[13:23:55.919] You just Civ Sevened your machine in 7.3 s, congrats!
+[13:23:55.935] Cleanup verified: the god fsp-srv handle and its storage remain.
+[13:23:55.968] Executed successfully

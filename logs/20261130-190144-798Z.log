@@ -1,0 +1,143 @@
+[20:01:45.992] Executing payload...
+[20:01:45.994] ==========================
+[20:01:45.994] CivSwitchFS (no RPC) by Nerisma
+[20:01:45.994] Thanks to Slapah, Pepsipu, Kurumuz and Alula
+[20:01:45.994] ==========================
+[20:01:45.994] Verbose logging is on (controller Y toggles the mode).
+[20:01:45.994] Run: fresh state, full run, verbose state chain for the grooming solver
+[20:01:45.994] Settings: mode=canary campaign · stops after=PID 1 promotion · offset=0x2340 · ladder=1 candidate(s) · warmup=6,0,0 · pin=wave
+[20:01:45.994] Using the built-in race timing schedule.
+[20:01:45.994] ======== ATTEMPT 1 ========
+[20:01:46.008] Preparing file-system access and save data...
+[20:01:46.034] Heap baseline: counter5=0x3a15c0 · state=0xdc000 · c4=0x0 · c9=0x1f48000
+[20:01:46.043] Heap baseline counters: 16ec000,0,0,dc000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[20:01:46.299] File-system access and save data are ready.
+[20:01:46.301] Preparing workers...
+[20:01:46.331] Workers are ready.
+[20:01:46.338] Checking the canary window...
+[20:01:46.607] ======== ATTEMPT 1 WAVE DETAILS ========
+[20:01:46.607] Wave 01 [abort-control] PASS · expected abort · canary=file · pin=not qualified · margin=-4140/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:46.607]        ipc-µs: C=8109 B=11464 F0=8220 F1=8193 F2=8142 F3=8089 Y=6940 R=70 G0=95 G1=72 T=40
+[20:01:46.607]        vec: w=1 p=abort-control win=0 flip=0 obs=0 shape=0/8 m=-4140 w9=1700us trg=0x2eea02/-1 selected=0 canaryRes=0x0 canaryType=1 abort=1 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=- reject=shape,margin>=300,no-abort,pin-window,pin-1st,pre-release guards=c:1,h:1,s:1 heapDelta=0x1b30 missing=commit,frag0,frag1,frag2,frag3,canary,guard0,guard1 rtt=13719,73,24 ipc=8109,11464,8220,8193,8142,8089,6940,70,95,72,40 rel=C:-16341/-8232,B:-16018/-4554,F0:-15967/-7747,F1:-15866/-7673,F2:-15764/-7622,F3:-15663/-7574,Y:-15312/-8372,R:-794/-724,G0:-567/-472,G1:-414/-342,T:0/40 cnt.btw=16ec000,0,0,dc000,0,39df50,5af610,0,0,1f28000,0,0,0,0,0,0 cnt.held=16ec000,0,0,dc000,0,39adb0,5af610,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16ec000,0,0,c0000,0,399280,5af410,0,0,1f48000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:46.811] Wave 02 [abort-control] PASS · expected abort · canary=file · pin=OK · margin=-5744/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:46.811]        ipc-µs: C=9005 B=3243 F0=8749 F1=8821 F2=8865 F3=8826 Y=7930 R=147 G0=113 G1=112 T=57
+[20:01:46.811]        vec: w=2 p=abort-control win=0 flip=0 obs=0 shape=0/8 m=-5744 w9=1700us trg=0x2eea02/-1 selected=0 canaryRes=0x0 canaryType=1 abort=1 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=- reject=shape,margin>=300,no-abort,pre-release guards=c:1,h:1,s:1 heapDelta=0x21b0 missing=commit,frag0,frag1,frag2,frag3,canary,guard0,guard1 rtt=6945,160,18 ipc=9005,3243,8749,8821,8865,8826,7930,147,113,112,57 rel=C:-9714/-709,B:-9400/-6157,F0:-9349/-599,F1:-9247/-426,F2:-9146/-281,F3:-9045/-219,Y:-8693/-763,R:-870/-723,G0:-566/-453,G1:-413/-301,T:0/57 cnt.btw=16ec000,0,0,c0000,0,39df60,5af610,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,39adb0,5af610,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16dc000,0,0,c0000,0,398c00,5af410,0,0,1f44000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:46.971] Wave 03 [abort-hole-control] PASS · expected abort · canary=file · margin=1702/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:46.971]        ipc-µs: C=5829 B=3601 F0=5564 F1=5517 F2=5477 F3=5428 Y=4721 R=103 G0=3716 G1=3591 T=38
+[20:01:46.971]        vec: w=3 p=abort-hole-control win=0 flip=0 obs=0 shape=8/8 m=1702 w9=1700us trg=0x2eea02/-1 selected=0 canaryRes=0x0 canaryType=1 abort=1 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=- reject=no-abort,pre-release guards=c:0,h:1,s:1 heapDelta=0x690 rtt=44,17,16 ipc=5829,3601,5564,5517,5477,5428,4721,103,3716,3591,38 rel=C:-3923/1906,B:-3605/-4,F0:-3554/2010,F1:-3453/2064,F2:-3351/2126,F3:-3250/2177,Y:-2899/1822,R:-2121/-2018,G0:-1860/1856,G1:-1707/1885,T:0/38 cnt.btw=16ec000,0,0,c0000,0,39c430,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,399280,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16d7000,0,0,c0000,0,398bf0,5af410,0,0,1f24000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:47.220] Wave 04 [extent-absent] REFERENCE · window=OK · trigger=0x202 · canary=file · margin=1149/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:47.220]        ipc-µs: C=5918 B=3084 F0=5667 F1=5627 F2=5574 F3=5534 Y=4774 R=130 G0=3735 G1=3609 T=2491
+[20:01:47.220]        vec: w=4 p=extent-absent win=1 flip=0 obs=0 shape=8/8 m=1149 w9=1700us trg=0x202/-1 selected=0 canaryRes=0x0 canaryType=1 abort=0 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=- reject=- guards=c:0,h:0,s:0 heapDelta=0x4690 rtt=50,17,23 ipc=5918,3084,5667,5627,5574,5534,4774,130,3735,3609,2491 rel=C:-3403/2514,B:-3088/-4,F0:-3037/2630,F1:-2936/2691,F2:-2835/2740,F3:-2734/2800,Y:-2383/2391,R:-1591/-1462,G0:-1306/2430,G1:-1154/2456,T:0/2491 cnt.btw=16ec000,0,0,c0000,0,39c430,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,399280,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16db000,0,0,c0000,0,394bf0,5af410,0,0,1f1c000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:47.425] Wave 05 [extent-present] PASS · marker found · canary=file · margin=774/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:47.425]        ipc-µs: C=6024 B=3166 F0=5761 F1=5720 F2=5669 F3=5617 Y=4884 R=561 G0=3389 G1=3264 T=2512
+[20:01:47.425]        vec: w=5 p=extent-present win=1 flip=0 obs=0 shape=8/8 m=774 w9=1700us trg=0x0/1 selected=1 canaryRes=0x0 canaryType=1 abort=0 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=- reject=- guards=c:0,h:0,s:0 heapDelta=0x4690 rtt=64,35,15 ipc=6024,3166,5761,5720,5669,5617,4884,561,3389,3264,2512 rel=C:-3485/2539,B:-3171/-4,F0:-3119/2642,F1:-3017/2703,F2:-2917/2752,F3:-2815/2802,Y:-2464/2420,R:-1648/-1087,G0:-930/2459,G1:-778/2486,T:0/2512 cnt.btw=16ec000,0,0,c0000,0,39c430,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,399280,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16db000,0,0,c0000,0,394bf0,5af410,0,0,1f20000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:47.630] Wave 06 [negative] PASS · expected error · canary=file · margin=1185/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:47.630]        ipc-µs: C=5895 B=3379 F0=5652 F1=5608 F2=5714 F3=5687 Y=4795 R=385 G0=3495 G1=3369 T=207
+[20:01:47.630]        vec: w=6 p=negative win=1 flip=0 obs=0 shape=8/8 m=1185 w9=1700us trg=0x2eec02/-1 selected=0 canaryRes=0x0 canaryType=1 abort=0 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=- reject=- guards=c:0,h:0,s:0 heapDelta=0x4690 rtt=49,25,21 ipc=5895,3379,5652,5608,5714,5687,4795,385,3495,3369,207 rel=C:-3698/2197,B:-3384/-4,F0:-3333/2319,F1:-3232/2377,F2:-3131/2584,F3:-3029/2658,Y:-2678/2117,R:-1884/-1498,G0:-1342/2153,G1:-1189/2179,T:0/207 cnt.btw=16ec000,0,0,c0000,0,39c430,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,399280,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16db000,0,0,c0000,0,394bf0,5af410,0,0,1f20000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:47.835] Wave 07 [positive] FLIP OUTSIDE WINDOW · canary=DIR · margin=975/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok · cause: cache hold
+[20:01:47.835]        ipc-µs: C=5273 B=3098 F0=5013 F1=4964 F2=4911 F3=4858 Y=4169 R=85 G0=2942 G1=2818 T=166
+[20:01:47.835]        vec: w=7 p=positive win=0 flip=0 obs=1 shape=8/8 m=975 w9=1700us trg=0x2eec02/-1 selected=0 canaryRes=0x0 canaryType=0 abort=0 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=canary reject=pre-release guards=c:0,h:0,s:0 heapDelta=0x700 rtt=50,17,254 ipc=5273,3098,5013,4964,4911,4858,4169,85,2942,2818,166 rel=C:-3419/1854,B:-3103/-5,F0:-3051/1961,F1:-2950/2014,F2:-2849/2063,F3:-2748/2110,Y:-2396/1772,R:-1374/-1289,G0:-1132/1809,G1:-981/1837,T:0/166 cnt.btw=16ec000,0,0,c0000,0,39c430,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,399280,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16d3000,0,0,c0000,0,398b80,5af410,0,0,1f24000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:48.039] Wave 08 [positive] FLIP OUTSIDE WINDOW · canary=DIR · margin=827/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok · cause: cache hold
+[20:01:48.039]        ipc-µs: C=6495 B=3526 F0=6262 F1=6273 F2=6120 F3=6123 Y=5388 R=889 G0=3587 G1=3462 T=233
+[20:01:48.039]        vec: w=8 p=positive win=0 flip=0 obs=1 shape=8/8 m=827 w9=1700us trg=0x2eec02/-1 selected=0 canaryRes=0x0 canaryType=0 abort=0 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=canary reject=pre-release guards=c:0,h:0,s:0 heapDelta=0x690 rtt=59,17,17 ipc=6495,3526,6262,6273,6120,6123,5388,889,3587,3462,233 rel=C:-3846/2650,B:-3529/-3,F0:-3478/2785,F1:-3377/2896,F2:-3276/2844,F3:-3174/2948,Y:-2822/2566,R:-2028/-1139,G0:-982/2605,G1:-830/2632,T:0/233 cnt.btw=16ec000,0,0,c0000,0,39c430,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,399280,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16d3000,0,0,c0000,0,398bf0,5af410,0,0,1f34000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:48.084] Canary did not flip: the reservation release returned almost no cache churn, so the heap is depleted.
+[20:01:48.147] Canary not qualified (flip outside qualified window) · controls=passed · positive=2 waves, windows=0/2, qualified flips=0, outside-window flips=2 · workers=safe · stop=heap pressure exhausted; issue=pre-release cache hold was ~7992B below the 0x2600-byte minimum (2/2)
+[20:01:48.209] Cleaning up...
+[20:01:48.271] Stopping reason: Heap pressure exhausted: stopping before more dirty waves; reboot the console or start from a fresh save.
+[20:01:48.335] CLEANUP: cache invalidate /hole/commit_data result=0xee71fc02
+[20:01:48.417] Cleanup complete (handlesClosed=17/17).
+[20:01:48.480] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[20:01:48.542] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[20:01:48.626] STATE IS SAFE - continuing.
+[20:01:48.690] ATTEMPT STATE: attempt=1 warmup=0 start=0xdc000 before-alias=unavailable end=unavailable alias=none steps=0 waves=0
+[20:01:48.961] ======== ATTEMPT 2 ========
+[20:01:48.963] Preparing file-system access and save data...
+[20:01:48.990] Heap baseline: counter5=0x3a15c0 · state=0xd4000 · c4=0x0 · c9=0x1f48000
+[20:01:49.053] Heap baseline counters: 16ec000,0,0,d4000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[20:01:49.371] File-system access and save data are ready.
+[20:01:49.379] Preparing workers...
+[20:01:49.514] Workers are ready.
+[20:01:49.559] Checking the canary window...
+[20:01:49.883] ======== ATTEMPT 2 WAVE DETAILS ========
+[20:01:49.883] Wave 01 [abort-control] PASS · expected abort · canary=file · pin=not qualified · margin=-4156/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:49.883]        ipc-µs: C=7849 B=11733 F0=7977 F1=7937 F2=7902 F3=7852 Y=6672 R=68 G0=121 G1=70 T=38
+[20:01:49.883]        vec: w=1 p=abort-control win=0 flip=0 obs=0 shape=0/8 m=-4156 w9=1700us trg=0x2eea02/-1 selected=0 canaryRes=0x0 canaryType=1 abort=1 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=- reject=shape,margin>=300,no-abort,pin-window,pin-1st,pre-release guards=c:1,h:1,s:1 heapDelta=0x1b30 missing=commit,frag0,frag1,frag2,frag3,canary,guard0,guard1 rtt=14044,36,22 ipc=7849,11733,7977,7937,7902,7852,6672,68,121,70,38 rel=C:-16618/-8769,B:-16301/-4568,F0:-16250/-8273,F1:-16149/-8212,F2:-16048/-8145,F3:-15946/-8095,Y:-15595/-8923,R:-790/-722,G0:-566/-445,G1:-413/-342,T:0/38 cnt.btw=16ec000,0,0,d4000,0,39df60,5af610,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,d4000,0,39adb0,5af610,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16ec000,0,0,c0000,0,399280,5af410,0,0,1f48000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:50.088] Wave 02 [abort-control] PASS · expected abort · canary=file · pin=OK · margin=-6012/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:50.088]        ipc-µs: C=9262 B=3230 F0=8993 F1=9048 F2=9087 F3=9040 Y=8175 R=173 G0=91 G1=78 T=62
+[20:01:50.088]        vec: w=2 p=abort-control win=0 flip=0 obs=0 shape=0/8 m=-6012 w9=1700us trg=0x2eea02/-1 selected=0 canaryRes=0x0 canaryType=1 abort=1 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=- reject=shape,margin>=300,no-abort,pre-release guards=c:1,h:1,s:1 heapDelta=0x21b0 missing=commit,frag0,frag1,frag2,frag3,canary,guard0,guard1 rtt=7156,176,18 ipc=9262,3230,8993,9048,9087,9040,8175,173,91,78,62 rel=C:-9968/-706,B:-9652/-6422,F0:-9601/-608,F1:-9500/-451,F2:-9399/-311,F3:-9297/-257,Y:-8946/-771,R:-894/-721,G0:-565/-474,G1:-409/-331,T:0/62 cnt.btw=16ec000,0,0,c0000,0,39df60,5af610,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,39adb0,5af610,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16dc000,0,0,c0000,0,398c00,5af410,0,0,1f44000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:50.395] Wave 03 [abort-hole-control] PASS · expected abort · canary=file · margin=1253/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:50.395]        ipc-µs: C=6300 B=3266 F0=6056 F1=6013 F2=5963 F3=5924 Y=5179 R=92 G0=4080 G1=3957 T=49
+[20:01:50.395]        vec: w=3 p=abort-hole-control win=0 flip=0 obs=0 shape=8/8 m=1253 w9=1700us trg=0x2eea02/-1 selected=0 canaryRes=0x0 canaryType=1 abort=1 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=- reject=no-abort guards=c:0,h:1,s:1 heapDelta=0x8690 rtt=115,14,76 ipc=6300,3266,6056,6013,5963,5924,5179,92,4080,3957,49 rel=C:-3584/2716,B:-3269/-3,F0:-3218/2838,F1:-3117/2896,F2:-3016/2947,F3:-2915/3009,Y:-2564/2615,R:-1657/-1565,G0:-1409/2671,G1:-1257/2700,T:0/49 cnt.btw=16ec000,0,0,c0000,0,39c430,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,399280,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16db000,0,0,c0000,0,390bf0,5af410,0,0,1f1c000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:50.573] Wave 04 [extent-absent] REFERENCE · window=no · trigger=0x202 · canary=file · margin=1111/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:50.573]        ipc-µs: C=6472 B=3626 F0=6213 F1=6167 F2=6207 F3=6204 Y=5335 R=610 G0=3716 G1=3588 T=2509
+[20:01:50.573]        vec: w=4 p=extent-absent win=0 flip=0 obs=0 shape=8/8 m=1111 w9=1700us trg=0x202/-1 selected=0 canaryRes=0x0 canaryType=1 abort=0 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=- reject=pre-release guards=c:0,h:0,s:0 heapDelta=0x690 rtt=62,111,16 ipc=6472,3626,6213,6167,6207,6204,5335,610,3716,3588,2509 rel=C:-3946/2525,B:-3631/-5,F0:-3581/2633,F1:-3479/2688,F2:-3378/2829,F3:-3277/2927,Y:-2925/2411,R:-2035/-1426,G0:-1269/2447,G1:-1116/2472,T:0/2509 cnt.btw=16ec000,0,0,c0000,0,39c430,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,399280,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16d3000,0,0,c0000,0,398bf0,5af410,0,0,1f34000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:50.907] Wave 05 [extent-present] PASS · marker found · canary=file · margin=1113/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:50.907]        ipc-µs: C=5845 B=3301 F0=5648 F1=5613 F2=5564 F3=5511 Y=4716 R=244 G0=3426 G1=3299 T=2208
+[20:01:50.907]        vec: w=5 p=extent-present win=1 flip=0 obs=0 shape=8/8 m=1113 w9=1700us trg=0x0/1 selected=1 canaryRes=0x0 canaryType=1 abort=0 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=- reject=- guards=c:0,h:0,s:0 heapDelta=0x4690 rtt=192,17,14 ipc=5845,3301,5648,5613,5564,5511,4716,244,3426,3299,2208 rel=C:-3620/2225,B:-3305/-4,F0:-3250/2399,F1:-3149/2464,F2:-3047/2517,F3:-2947/2565,Y:-2595/2121,R:-1670/-1426,G0:-1269/2157,G1:-1117/2183,T:0/2208 cnt.btw=16ec000,0,0,c0000,0,39c430,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,399280,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16db000,0,0,bc000,0,394bf0,5af410,0,0,1f1c000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:51.113] Wave 06 [negative] PASS · expected error · canary=file · margin=980/300µs · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:51.113]        ipc-µs: C=6274 B=3514 F0=6025 F1=5982 F2=5933 F3=5880 Y=5165 R=644 G0=3526 G1=3401 T=225
+[20:01:51.113]        vec: w=6 p=negative win=1 flip=0 obs=0 shape=8/8 m=980 w9=1700us trg=0x2eec02/-1 selected=0 canaryRes=0x0 canaryType=1 abort=0 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=- reject=- guards=c:0,h:0,s:0 heapDelta=0x8690 rtt=122,20,33 ipc=6274,3514,6025,5982,5933,5880,5165,644,3526,3401,225 rel=C:-3834/2440,B:-3518/-4,F0:-3467/2557,F1:-3366/2616,F2:-3265/2668,F3:-3163/2716,Y:-2812/2353,R:-1937/-1293,G0:-1136/2390,G1:-984/2417,T:0/225 cnt.btw=16ec000,0,0,c0000,0,39c430,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,399280,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16dc000,0,0,c0000,0,390bf0,5af410,0,0,1f20000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:51.419] Wave 07 [positive] QUALIFIED FLIP · canary=DIR · margin=1393/300µs · post-check=OK · RenameFile=g0:0x202,g1:0x202 · path-inputs=src/16=0x35abe898>0x35abe898/ok>ok,dst/2032=0x864e4c9e>0x864e4c9e/ok>ok,guard0/769=0x1d563cd6>0x1d563cd6/ok>ok,guard1/769=0xd1514804>0xd1514804/ok>ok;xdesc=ok
+[20:01:51.419]        ipc-µs: C=5901 B=3341 F0=5658 F1=5613 F2=5584 F3=5535 Y=4790 R=154 G0=3746 G1=3622 T=230
+[20:01:51.419]        vec: w=7 p=positive win=1 flip=1 obs=1 shape=8/8 m=1393 w9=1700us trg=0x2eec02/-1 selected=0 canaryRes=0x0 canaryType=0 abort=0 postHealthy=1 postTransport=0 postRes=0x0 postType=1 changed=canary reject=- guards=c:0,h:0,s:0 heapDelta=0x4690 rtt=43,14,21 ipc=5901,3341,5658,5613,5584,5535,4790,154,3746,3622,230 rel=C:-3660/2242,B:-3345/-4,F0:-3294/2363,F1:-3193/2420,F2:-3092/2492,F3:-2991/2544,Y:-2640/2150,R:-1860/-1706,G0:-1550/2196,G1:-1397/2224,T:0/230 cnt.btw=16ec000,0,0,c0000,0,39c430,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.held=16ec000,0,0,c0000,0,399280,5af410,0,0,1f38000,0,0,0,0,0,0 cnt.pre=16db000,0,0,c0000,0,394bf0,5af410,0,0,1f1c000,0,0,0,0,0,0 cnt.post=16ec000,0,0,c0000,0,39c270,5af410,0,0,1f48000,0,0,0,0,0,0
+[20:01:51.499] CANARY FLIPPED
+[20:01:51.617] CANARY FLIPPED · positive=1 waves, windows=1/1, qualified flips=1
+[20:01:51.828] Preparing candidate storage...
+[20:01:51.884] CANDIDATE STORAGE IS READY
+[20:01:52.033] Candidate storage: verified
+[20:01:52.112] Heap before memory alias: counter5=0x39a900; delta-vs-attempt-start=-0x6cc0; state=0xa0000; c4=0x0; c9=0x1f48000
+[20:01:52.229] Installing the memory alias...
+[20:01:52.545] WAVE STATE: step=1/7 wave=1 gate=accepted c3=b0xa0000,h0xa0000,p0xa0000,a0xa0000 c5=b0x39a740,h0x397750,p0x3930c0,a0x39a740
+[20:01:52.640] Memory alias step 1/7 accepted after 1 waves · margin=1126/300µs · cache=0x4690 · trigger=0x2eec02 · state=0xa0000.
+[20:01:52.956] WAVE STATE: step=2/7 wave=1 gate=pre-release c3=b0xa0000,h0xa0000,p0xa0000,a0xa0000 c5=b0x39a740,h0x397750,p0x3970c0,a0x39a740
+[20:01:53.198] WAVE STATE: step=2/7 wave=2 gate=accepted c3=b0xa0000,h0xa0000,p0x9c000,a0xa0000 c5=b0x39a740,h0x397750,p0x3930c0,a0x39a740
+[20:01:53.364] Memory alias step 2/7 accepted after 2 waves · margin=1352/300µs · cache=0x4690 · trigger=0x2eec02 · state=0xa0000 · rejected=1: pre-release=1.
+[20:01:53.610] WAVE STATE: step=3/7 wave=1 gate=accepted c3=b0xa0000,h0xa0000,p0x9c000,a0xa0000 c5=b0x39a740,h0x397750,p0x3930c0,a0x39a740
+[20:01:53.775] Memory alias step 3/7 accepted after 1 waves · margin=1226/300µs · cache=0x4690 · trigger=0x2eec02 · state=0xa0000.
+[20:01:54.002] WAVE STATE: step=4/7 wave=1 gate=accepted c3=b0xa0000,h0xa0000,p0xa0000,a0xa0000 c5=b0x39a740,h0x397750,p0x3930c0,a0x39a740
+[20:01:54.123] Memory alias step 4/7 accepted after 1 waves · margin=1143/300µs · cache=0x4690 · trigger=0x2eec02 · state=0xa0000.
+[20:01:54.491] WAVE STATE: step=5/7 wave=1 gate=accepted c3=b0xa0000,h0xa0000,p0x9c000,a0xa0000 c5=b0x39a740,h0x397750,p0x3930c0,a0x39a740
+[20:01:54.539] Memory alias step 5/7 accepted after 1 waves · margin=1164/300µs · cache=0x4690 · trigger=0x2eec02 · state=0xa0000.
+[20:01:54.900] WAVE STATE: step=6/7 wave=1 gate=accepted c3=b0xa0000,h0xa0000,p0xa0000,a0xa0000 c5=b0x39a740,h0x397750,p0x38f0c0,a0x39a740
+[20:01:54.956] Memory alias step 6/7 accepted after 1 waves · margin=1111/300µs · cache=0x8690 · trigger=0x2eec02 · state=0xa0000.
+[20:01:55.310] WAVE STATE: step=7/7 wave=1 gate=accepted c3=b0xa0000,h0xa0000,p0x9c000,a0xa0000 c5=b0x39a740,h0x397750,p0x3930c0,a0x39a740
+[20:01:55.373] Memory alias step 7/7 accepted after 1 waves · margin=1200/300µs · cache=0x4690 · trigger=0x2eec02 · state=0xa0000.
+[20:01:55.515] MEMORY ALIAS INSTALLED
+[20:01:55.658] Cache alias installed · 7/7 steps · 8 total copy waves. (elapsed 3.1s)
+[20:01:55.740] Cache alias readback=aliased · bytes=5000000000000000d046552801000000
+[20:01:55.924] Preparing memory search...
+[20:01:56.216] Memory search is ready.
+[20:01:56.436] 6/8 storages prepared (attempted=7; stopped=storage-open-failed-at-7).
+[20:01:56.454] Capturing a memory snapshot...
+[20:01:56.641] Memory snapshot captured.
+[20:01:56.743] Searching memory for candidates...
+[20:01:57.256] Memory candidates found.
+[20:01:57.287] 4 candidates found across 6 rounds (changed links=8).
+[20:01:57.460] Verifying the memory address...
+[20:01:57.817] cache-period-prefix step 1/1 accepted after 2 waves · margin=1192/300µs · cache=0x4690.
+[20:01:58.178] cache-period-zero step 1/1 accepted after 1 waves · margin=1099/300µs · cache=0x4690.
+[20:01:58.383] cache-address-1 step 1/1 accepted after 1 waves · margin=816/300µs · cache=0x8690.
+[20:01:58.462] Address read passed for metadata candidate 1/4; scanning metadata.
+[20:01:58.689] Metadata candidate 1/4: 1 anchor(s) from 6 link checks.
+[20:01:59.201] cache-metadata-page-1 step 1/1 accepted after 3 waves · margin=1206/300µs · cache=0x4690.
+[20:01:59.289] Metadata page passed; checking FSP root identity.
+[20:02:00.123] FSP root identity scan is halfway complete.
+[20:02:00.942] MEMORY ADDRESS VERIFIED
+[20:02:01.029] Address: passed · candidates=1 · valid plans=4 · alias=passed · bucket period=passed · 0.9s
+[20:02:01.147] Metadata: anchors=6 · pages=1 · probes=1 · 0.6s
+[20:02:01.229] FSP root: verified · candidates=1 · PID=read · scan=1.5s · total=3.4s
+[20:02:01.325] Checking access to user storage...
+[20:02:01.659] cache-retained-array step 1/1 accepted after 1 waves · margin=1099/300µs · cache=0x8690.
+[20:02:01.748] USER STORAGE ACCESS VERIFIED
+[20:02:01.839] PID fields verified; User filesystem opened; root listing read(2 entries); restore=failed
+[20:02:01.928] Cleaning up...
+[20:02:02.015] CLEANUP: cache invalidate /hole/commit_data result=0x9f31fc02
+[20:02:02.171] Cleanup complete (handlesClosed=17/17).
+[20:02:02.205] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[20:02:02.281] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[20:02:02.360] Temporary handles closed.
+[20:02:02.360] fspSrv and candidate storage remain open.
+[20:02:02.434] ATTEMPT STATE: attempt=2 warmup=0 start=0xd4000 before-alias=0xa0000 end=0xa0000 alias=aliased steps=7 waves=15
+[20:02:02.522] You just Civ Sevened your machine, congrats
+[20:02:02.549] Cleanup verified: the god fsp-srv handle and its storage remain.
+[20:02:02.573] Executed successfully

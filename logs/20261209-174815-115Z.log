@@ -1,0 +1,50 @@
+[18:48:15.760] Executing payload...
+[18:48:15.762] ==============================
+[18:48:15.762] Solver probe: construction and one shot at the floor aim
+[18:48:15.762] ==============================
+[18:48:15.762] Scope: one descending sweep per boot; the copy writes 0x13 bytes into the array on a hit.
+[18:48:15.762] setup: reader session and packet 0x76d3e80000
+[18:48:15.762] arrival free=0x3a1400 c4=0x0 c7=0x0
+[18:48:15.762] oracle a: 0x16e6000 0x0 0x0 0x1c5c000 0x0 0x3a1400 0x5afa10 0x0 0x0 0x1f40000 0x0 0x0 0x0 0x0 0x0 0x0
+[18:48:15.762] arrival regime: c7=0x0 shallow-likely
+[18:48:15.762] threads: count=15 cores=0:2,1:4,2:5,3:1,4:1,5:2 self=0x3a1 SetThreadPriority=ok GetThreadId=ok SetThreadActivity=ok
+[18:48:15.762] threads[0]: 0x3381aa/p43/c2 0x3301ab/p43/c2 0x3281ac/p43/c1 0x3181ae/p43/c1 0x2d81b0/p44/c1 0x2a81b6/p59/c5 0x2a01b7/p28/c5 0x2981b8/p28/c4 0x1f81c4/p44/c0 0x1381db/p44/c2 0x1301dc/p44/c1 0x1281dd/p36/c2
+[18:48:15.762] threads[12]: 0x901ee/p44/c0 0x801f0/p59/c3 0x481f7/p28/c2
+[18:48:15.762] trough gate disabled: the operator's settle timing is the protocol; the drain is the level oracle
+[18:48:15.762] entry free=0x3a15c0 expected page charge=0x1000
+[18:48:15.762] settled state: c4=0x0 c7=0x0
+[18:48:15.762] oracle s: 0x16ec000 0x0 0x0 0x1c5c000 0x0 0x3a15c0 0x5afa10 0x0 0x0 0x1f48000 0x0 0x0 0x0 0x0 0x0 0x0
+[18:48:15.762] class baseline: 16ec000,0,0,1c5c000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[18:48:15.762] 0 recount free=0x3a15c0 arena root=0x173
+[18:48:15.762] pause: threads=15 paused=14 failures=1 self=0x3a1
+[18:48:15.762] pause-fail: handle=0x2a81b6 stage=pause rc=0xfa01 prio=59 core=5
+[18:48:16.579] 0b mix 62: delta=0x1e90 between
+[18:48:16.630] 0b mix 67: delta=0x60a0 front
+[18:48:16.646] 0b anchor: opened, the boundary's slab survives its close
+[18:48:16.647] 0b drain free=0x31f6e0 delta=0x0 lights=67 crossing=yes
+[18:48:16.783] wave armed: guards=2 drainers=4 signal=0x76d3353000 mountObjId=137 armCommit=0x0/2ms scheduling=28,28,28/core5 blocks=0
+[18:48:16.786] 4e plan: free=0x3258d0 keep=0x1e1000 hold=0x1448d0 bulk=190 fine=75
+[18:48:19.283] 4e hold free=0x1d5810 delta=0x-149ed0 bulk=190/190 fine=75/75 keep=0x1e1000 classes=c3-18ec000,c5-1cbdd0,c6-20800,c9-4c000
+[18:48:19.307] 5e apparatus held free=0x1d4810 delta=0x-14aed0 objects=128 classes=c5-1000
+[18:48:19.370] 5e page P free=0x1d47f0 delta=0x-14aef0 retired=127/127 permanent=0x166 classes=c5+fe0
+[18:48:19.384] 5e0 single free=0x1d57d0 delta=0x-149f10 cost=0x-fe0 classes=c5-20
+[18:48:19.384] 5e page filled free=0x1d47f0 delta=0x-14aef0 children=127 expected=0xfe0 exact classes=c5-fe0
+[18:48:23.030] PIPELINE: e1 mix stopped at the free floor, free=0x7fb90 floor=0x7e000
+[18:48:23.032] e1 window: the fine phase spent 193 lights without a front; the lights go back, settle and re-mini
+[18:48:24.156] PIPELINE: e2 mix stopped at the free floor, free=0x7fb90 floor=0x7e000
+[18:48:24.159] e2 window: the floor declines every open (the returns still in flight); settle continues, no attempt spent
+[18:48:27.741] PIPELINE: e3 mix stopped at the free floor, free=0x7fb90 floor=0x7e000
+[18:48:27.743] e3 window: the fine phase spent 193 lights without a front; the lights go back, settle and re-mini
+[18:48:28.765] PIPELINE: e4 mix stopped at the free floor, free=0x7fb90 floor=0x7e000
+[18:48:28.767] e4 window: the floor declines every open (the returns still in flight); settle continues, no attempt spent
+[18:48:30.198] e5 mix 27: delta=0x9c20 front
+[18:48:30.201] e5 anchor: opened, the boundary's slab survives its close
+[18:48:30.915] 6 victim: delta=0x2c40 recycled=check
+[18:48:30.920] e5 window: the recycle read delta=0x2c40 (the slab went back, not a recycle); the lights go back, settle and re-mini
+[18:48:30.920] 6b pin free=0x1d37f0 delta=0x35ad0 anchors=128 expected=0x1000 MISMATCH classes=c3+dfc000,c5-1000
+[18:48:30.920] PIPELINE: the early window produced no victim, the aim would hit dead space, the wave is skipped
+[18:48:30.920] resume: threads=14 failures=0
+[18:48:30.920] PIPELINE summary: entry=0x1d37f0 targets=0 permanent=0x166
+[18:48:31.120] PIPELINE cleanup: free=0x3a15c0 entry=0x3a15c0 recovered=yes/1 curve=0x1d37d0 drift=0x0
+[18:48:31.123] Cleanup complete.
+[18:48:31.137] Executed successfully

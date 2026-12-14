@@ -1,0 +1,37 @@
+{
+    "label": "n2-sd",
+    "ip": "<console-ip>",
+    "entry": "(default)",
+    "cleanMarker": "Cleanup complete|STATE IS SAFE TO RESTART",
+    "markers": "CLASS PAGE|Safe shot|ATTEMPT STATE|readback=|STATE IS SAFE",
+    "runsRequested": 1,
+    "runsCompleted": 1,
+    "outputPath": "logs/session-n2-sd-20261213-103210.out",
+    "runs": [
+        {
+            "index": 1,
+            "startedAt": "2026-12-13T10:32:10.429Z",
+            "durationMs": 39625,
+            "exitCode": 0,
+            "timedOut": "",
+            "logPath": "logs/20261213-103210-509Z.log",
+            "clean": true,
+            "verdict": "clean",
+            "markers": [
+                "Safe shot 1/2: run 2 · 4 guards (slots 7,8,10,11) · aim 0x670 · payload 0x1000 · 1 path pieces",
+                "Cache alias readback=aliased · bytes=5000000000000000d046552801000000 · miss=hit · slots=1/1 intact",
+                "BENCH WAVES: alias=8 copy=7 total=8; copy-steps=7; alias-readback=aliased slot=0.",
+                "STATE IS SAFE - continuing.",
+                "ATTEMPT STATE: attempt=1 warmup=0 marker=0x670 trigger=0µs start=0x14000 before-alias=0x4000 end=0x4000 alias=aliased miss=hit canary=0/7 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=7 waves=8 shot=run2/4g/0x670 burst=0",
+                "Safe shot hit on run 2 · 4 guards · aim 0x670: the rung is proven, so the run stops here instead of firing the remaining attempts at the same aim.",
+                "STATE IS SAFE TO RESTART (no dirty entry remains) - a normal shutdown is not forced to a hard reboot, but the hard reboot remains the lowest-risk exit and is advised before the next run.",
+                "DIRECT ALIAS SUMMARY: aliased=1 original=0 displaced=0 uncertain=0 no-readback=0 rate=100.0% (1/1 readbacks)."
+            ],
+            "tail": [
+                "WAVES: attempts=1 · setup=1 · copies=7 · total=8 · 8.0 per attempt",
+                "Log display done",
+                "Executed successfully"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,328 @@
+[11:28:22.040] Executing payload...
+[11:28:22.122] ==========================
+[11:28:22.122] CivSwitchFS (reworked) by Nerisma
+[11:28:22.122] Thanks to Slapah, Pepsipu, Kurumuz and Alula
+[11:28:22.122] ==========================
+[11:28:22.137] Waiting 2 seconds for the game to stabilize...
+[11:28:23.171] Patience is a vertue
+[11:28:24.204] Verbose logging is on (controller Y toggles the mode).
+[11:28:24.254] Tick frequency: measured 31.64 MHz over 10 ms, within 2% of the built-in 31.25 MHz; timing keeps the built-in.
+[11:28:24.291] Run: pre-pin cache conditioning: target before-alias 0x18000 (dead band) and 0x0, off as the control, bench stop after alias readback
+[11:28:24.291] Settings: mode=direct alias · stops after=alias readback · offset=0x2340 · alias=0x1400000 · warmup=0 · condition=off,0x18000,0x0 · trigger=0µs · pin=wave · guards=150µs,300µs · groom=0
+[11:28:24.291] Using the built-in race timing schedule.
+[11:28:24.304] ======== ATTEMPT 1 ========
+[11:28:24.321] Cache floors: window=0x600 · field=0x600
+[11:28:24.349] Trigger delay: 0µs after the guard signal.
+[11:28:24.355] Preparing file-system access and save data...
+[11:28:24.382] Heap baseline: counter5=0x3a15c0 · state=0xbc000 · c4=0x0 · c9=0x1f48000
+[11:28:24.388] Heap baseline counters: 16ec000,0,0,bc000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[11:28:24.611] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xcc000→0xcc000
+[11:28:24.620] File-system access and save data are ready.
+[11:28:24.626] Preparing workers...
+[11:28:24.681] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xcc000→0xcc000
+[11:28:24.705] Workers are ready.
+[11:28:24.714] Creating the pin before the candidate storage...
+[11:28:24.862] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0xc0000→0xc0000
+[11:28:24.902] WAVE STATE: step=pin wave=1 gate=shape,margin>=300,no-abort,pin-window,pin-1st pre=0x1b30 changed=- canary=1/0x0 trigger=0x2eea02 · pin-window=missed(start+702µs, slack+-4836µs) · w9=14016/36/23µs · span-missing=commit,frag0,frag1,frag2,frag3,canary,guard0 · margin=-3729µs c3=b0xc0000,h0xc0000,p0xa4000,a0xa4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39dda0,h0x39adb0,p0x399280,a0x39c270 c9=b0x1f28000,h0x1f28000,p0x1f48000,a0x1f48000
+[11:28:25.079] WAVE STATE: step=pin wave=2 gate=accepted pre=0x21b0 changed=- canary=1/0x0 trigger=0x2eea02 · pin-window=contained(start+701µs, slack+3034µs) · w9=7338/120/192µs · margin=-5642µs c3=b0xa4000,h0xa4000,p0xa4000,a0xa4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39dda0,h0x39adb0,p0x398c00,a0x39c270 c9=b0x1f28000,h0x1f28000,p0x1f2c000,a0x1f48000
+[11:28:25.107] Pin: waves=2 · warmup=0 · qualified=yes · marker=0x2340 (derived) · cost=6960B (expected 6960B) · window: canary=contained (start+701µs, slack+3034µs) · bottleneck=not-contained (start+1407µs, slack+-4901µs) · state=0xa4000 · c9=0x1f48000
+[11:28:25.121] Pin qualified before the candidate storage.
+[11:28:25.138] Preparing candidate storage...
+[11:28:25.197] CANDIDATE STORAGE IS READY
+[11:28:25.210] Candidate storage: verified · allocation=+0x1b30
+[11:28:25.224] OPEN: label=candidate · c3=-0x18000 · c5=-0x1b30 · pages=-24p · state=0x9c000→0x84000
+[11:28:25.238] OPEN: label=readback-baselines · c3=-0x28000 · c5=+0x0 · pages=-40p · state=0x84000→0x5c000
+[11:28:25.255] ======== ATTEMPT 1 DIRECT ALIAS ========
+[11:28:25.272] Heap before memory alias: counter5=0x39a900; delta-vs-attempt-start=-0x6cc0; state=0x5c000; c4=0x0; c9=0x1f48000
+[11:28:25.287] Installing the memory alias...
+[11:28:25.450] OPEN: label=copy-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x5c000→0x5c000
+[11:28:25.504] WAVE STATE: step=1/7 wave=1 gate=accepted pre=0x700 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x5c000,h0x5c000,p0x5c000,a0x5c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397050,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:25.539] Memory alias step 1/7 accepted after 1 waves · margin=1338/300µs · cache=0x700 · trigger=0x2eec02 · state=0x5c000.
+[11:28:25.732] WAVE STATE: step=2/7 wave=1 gate=accepted pre=0x690 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x5c000,h0x5c000,p0x5c000,a0x5c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970c0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:25.783] Memory alias step 2/7 accepted after 1 waves · margin=1237/300µs · cache=0x690 · trigger=0x2eec02 · state=0x5c000.
+[11:28:25.973] WAVE STATE: step=3/7 wave=1 gate=accepted pre=0x690 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x5c000,h0x5c000,p0x5c000,a0x5c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970c0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:26.021] Memory alias step 3/7 accepted after 1 waves · margin=1323/300µs · cache=0x690 · trigger=0x2eec02 · state=0x5c000.
+[11:28:26.226] WAVE STATE: step=4/7 wave=1 gate=accepted pre=0x690 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x5c000,h0x5c000,p0x5c000,a0x5c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970c0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:26.272] Memory alias step 4/7 accepted after 1 waves · margin=1142/300µs · cache=0x690 · trigger=0x2eec02 · state=0x5c000.
+[11:28:26.484] WAVE STATE: step=5/7 wave=1 gate=accepted pre=0x690 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x5c000,h0x5c000,p0x5c000,a0x5c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970c0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:26.538] Memory alias step 5/7 accepted after 1 waves · margin=1646/300µs · cache=0x690 · trigger=0x2eec02 · state=0x5c000.
+[11:28:26.754] WAVE STATE: step=6/7 wave=1 gate=accepted pre=0x700 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x5c000,h0x5c000,p0x5c000,a0x5c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397050,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:26.806] Memory alias step 6/7 accepted after 1 waves · margin=967/300µs · cache=0x700 · trigger=0x2eec02 · state=0x5c000.
+[11:28:27.027] WAVE STATE: step=7/7 wave=1 gate=accepted pre=0x700 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x5c000,h0x5c000,p0x5c000,a0x5c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397050,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:27.088] Memory alias step 7/7 accepted after 1 waves · margin=1032/300µs · cache=0x700 · trigger=0x2eec02 · state=0x5c000.
+[11:28:27.137] MEMORY ALIAS INSTALLED
+[11:28:27.187] Cache alias installed · 7/7 steps · 7 total copy waves. (elapsed 1.8s)
+[11:28:27.243] Cache alias readback=aliased · bytes=5000000000000000d046552801000000 · miss=hit · slots=9/9 intact
+[11:28:27.293] BENCH WAVES: alias=9 copy=7 total=9; copy-steps=7; alias-readback=aliased slot=0.
+[11:28:27.342] Cleaning up...
+[11:28:27.391] Stopping reason: Bench stop after the cache alias; skipping the memory search, address qualification and promotion.
+[11:28:27.443] CLEANUP: storage cache invalidate result=0x00000000 transport=0x00000000
+[11:28:27.524] CLEANUP: cache readback prefix=5000000000000000d046552801000000 · alias=61df639c95ac6da473d636d2c17b888d
+[11:28:27.571] Candidate cache readback passed on a fresh storage.
+[11:28:27.623] Candidate cache readback passed on a fresh storage; candidate storage closed.
+[11:28:27.690] Cleanup complete (handlesClosed=17/17).
+[11:28:27.740] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[11:28:27.791] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[11:28:27.865] STATE IS SAFE - continuing.
+[11:28:27.917] ATTEMPT STATE: attempt=1 warmup=0 marker=0x2340 trigger=0µs start=0xbc000 before-alias=0x5c000 end=0x5c000 alias=aliased miss=hit canary=0/7 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=7 waves=9
+[11:28:27.970] REGIME: start=0xbc000 before=0x5c000 end=0x5c000 pin=0xa4000 · pages: candidate=-24p slots=-40p · carve=both · alias=aliased miss=hit
+[11:28:28.023] IPC PROTOCOL: attempts=25 · replies=25 · sfco=25 · missing=0 · transport=0
+[11:28:28.187] ======== ATTEMPT 2 ========
+[11:28:28.239] Cache floors: window=0x600 · field=0x600
+[11:28:28.291] Trigger delay: 0µs after the guard signal.
+[11:28:28.343] Preparing file-system access and save data...
+[11:28:28.403] Heap baseline: counter5=0x3a15c0 · state=0xb4000 · c4=0x0 · c9=0x1f48000
+[11:28:28.455] Heap baseline counters: 16ec000,0,0,b4000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[11:28:28.710] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xc8000→0xc8000
+[11:28:28.768] File-system access and save data are ready.
+[11:28:28.820] Preparing workers...
+[11:28:28.913] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xc8000→0xc8000
+[11:28:28.981] Workers are ready.
+[11:28:29.078] PRE-PIN CACHE: 20 blocks held · state=0xc8000→0x64000 · target=0x18000 landing≈0x18000
+[11:28:29.132] Creating the pin before the candidate storage...
+[11:28:29.314] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x5c000→0x5c000
+[11:28:29.397] WAVE STATE: step=pin wave=1 gate=accepted pre=0x2260 changed=- canary=1/0x0 trigger=0x2eea02 · pin-window=contained(start+701µs, slack+2387µs) · w9=6005/110/23µs · margin=-7263µs c3=b0x5c000,h0x5c000,p0x54000,a0x54000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39dda0,h0x39adb0,p0x398b50,a0x39c270 c9=b0x1f2c000,h0x1f2c000,p0x1f2c000,a0x1f48000
+[11:28:29.472] Pin: waves=1 · warmup=0 · qualified=yes · marker=0x2340 (derived) · cost=6960B (expected 6960B) · window: canary=contained (start+701µs, slack+2387µs) · bottleneck=not-contained (start+1406µs, slack+-6600µs) · state=0x54000 · c9=0x1f48000
+[11:28:29.529] Pin qualified before the candidate storage.
+[11:28:29.586] Preparing candidate storage...
+[11:28:29.682] CANDIDATE STORAGE IS READY
+[11:28:29.739] Candidate storage: verified · allocation=+0x1b30
+[11:28:29.796] OPEN: label=candidate · c3=-0x18000 · c5=-0x1b30 · pages=-24p · state=0x4c000→0x34000
+[11:28:29.853] OPEN: label=readback-baselines · c3=-0x28000 · c5=+0x0 · pages=-40p · state=0x34000→0xc000
+[11:28:29.910] ======== ATTEMPT 2 DIRECT ALIAS ========
+[11:28:29.968] Heap before memory alias: counter5=0x39a900; delta-vs-attempt-start=-0x6cc0; state=0xc000; c4=0x0; c9=0x1f48000
+[11:28:30.025] Installing the memory alias...
+[11:28:30.223] OPEN: label=copy-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0xc000→0xc000
+[11:28:30.318] WAVE STATE: step=1/7 wave=1 gate=margin>=300,no-abort pre=0x680 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970d0,a0x39a740 c9=b0x1f2c000,h0x1f2c000,p0x1f28000,a0x1f48000
+[11:28:30.562] WAVE STATE: step=1/7 wave=2 gate=margin>=300,no-abort pre=0x6f0 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397060,a0x39a740 c9=b0x1f2c000,h0x1f2c000,p0x1f28000,a0x1f48000
+[11:28:30.814] WAVE STATE: step=1/7 wave=3 gate=margin>=300,no-abort pre=0x730 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397020,a0x39a740 c9=b0x1f2c000,h0x1f2c000,p0x1f28000,a0x1f48000
+[11:28:30.876] Memory alias progress: copy step 1/7 is still searching after 3/5 waves.
+[11:28:30.940] Memory alias diagnostics: copy step 1/7 after 3 waves · gate rejects: margin>=300=3, no-abort=3 · margin=-2004..-1219µs · rejects: window=3, cache=0, changed-path=0 · state=0xc000.
+[11:28:31.198] WAVE STATE: step=1/7 wave=4 gate=margin>=300,no-abort pre=0x6f0 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397060,a0x39a740 c9=b0x1f2c000,h0x1f2c000,p0x1f28000,a0x1f48000
+[11:28:31.445] WAVE STATE: step=1/7 wave=5 gate=margin>=300,no-abort pre=0x730 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397020,a0x39a740 c9=b0x1f2c000,h0x1f2c000,p0x1f28000,a0x1f48000
+[11:28:31.539] Memory alias step 1/7 rejected after 5 waves: window=5, cache=0, changed-path=0 · gate rejects: margin>=300=5, no-abort=5 · margin=-2004..-1219µs · state=0xc000.
+[11:28:31.614] Memory alias could not be installed.
+[11:28:31.692] Cache alias rejected · 0/7 steps · 5 total copy waves · workers=safe · most frequent rejection=window not qualified · frequent failures=window not qualified 5, copy attempts exhausted 1 · failed steps=1 (window not qualified, 5 tries). (elapsed 1.5s)
+[11:28:31.768] Cleaning up...
+[11:28:31.846] Stopping reason: Cache alias installation was incomplete; skipping memory search and address qualification.
+[11:28:31.925] CLEANUP: storage cache invalidate result=0x00000000 transport=0x00000000
+[11:28:32.030] CLEANUP: cache readback prefix=5000000000000000d046552801000000 · alias=61df639c95ac6da473d636d2c17b888d
+[11:28:32.107] Candidate cache readback passed on a fresh storage.
+[11:28:32.186] Candidate cache readback passed on a fresh storage; candidate storage closed.
+[11:28:32.279] Cleanup complete (handlesClosed=17/17).
+[11:28:32.354] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[11:28:32.431] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[11:28:32.529] STATE IS SAFE - continuing.
+[11:28:32.610] ATTEMPT STATE: attempt=2 warmup=0 marker=0x2340 trigger=0µs start=0xb4000 before-alias=0xc000 end=0xc000 alias=none miss=- canary=0/5 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=0 waves=6
+[11:28:32.686] REGIME: start=0xb4000 before=0xc000 end=0xc000 pin=0x54000 · pages: candidate=-24p slots=-40p · carve=both · alias=none miss=-
+[11:28:32.763] IPC PROTOCOL: attempts=35 · replies=35 · sfco=35 · missing=0 · transport=0
+[11:28:32.954] ======== ATTEMPT 3 ========
+[11:28:33.032] Cache floors: window=0x600 · field=0x600
+[11:28:33.110] Trigger delay: 0µs after the guard signal.
+[11:28:33.188] Preparing file-system access and save data...
+[11:28:33.274] Heap baseline: counter5=0x3a15c0 · state=0xb8000 · c4=0x0 · c9=0x1f48000
+[11:28:33.352] Heap baseline counters: 16ec000,0,0,b8000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[11:28:33.639] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xc8000→0xc8000
+[11:28:33.716] File-system access and save data are ready.
+[11:28:33.791] Preparing workers...
+[11:28:33.907] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xc8000→0xc8000
+[11:28:33.994] Workers are ready.
+[11:28:34.132] PRE-PIN CACHE: 26 blocks held · state=0xc8000→0x4c000 · target=0x0 landing≈0x0
+[11:28:34.199] Creating the pin before the candidate storage...
+[11:28:34.399] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x44000→0x44000
+[11:28:34.501] WAVE STATE: step=pin wave=1 gate=accepted pre=0x2260 changed=- canary=1/0x0 trigger=0x2eea02 · pin-window=contained(start+701µs, slack+2633µs) · w9=6061/229/25µs · margin=-7586µs c3=b0x44000,h0x44000,p0x3c000,a0x3c000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39dda0,h0x39adb0,p0x398b50,a0x39c270 c9=b0x1f2c000,h0x1f2c000,p0x1f30000,a0x1f48000
+[11:28:34.589] Pin: waves=1 · warmup=0 · qualified=yes · marker=0x2340 (derived) · cost=6960B (expected 6960B) · window: canary=contained (start+701µs, slack+2633µs) · bottleneck=not-contained (start+1406µs, slack+-6941µs) · state=0x3c000 · c9=0x1f48000
+[11:28:34.664] Pin qualified before the candidate storage.
+[11:28:34.740] Preparing candidate storage...
+[11:28:34.853] CANDIDATE STORAGE IS READY
+[11:28:34.928] Candidate storage: verified · allocation=+0x1b30
+[11:28:35.004] OPEN: label=candidate · c3=-0x18000 · c5=-0x1b30 · pages=-24p · state=0x38000→0x20000
+[11:28:35.076] OPEN: label=readback-baselines · c3=-0x20000 · c5=+0x0 · pages=-32p · state=0x20000→0x0
+[11:28:35.146] ======== ATTEMPT 3 DIRECT ALIAS ========
+[11:28:35.213] Heap before memory alias: counter5=0x39a900; delta-vs-attempt-start=-0x6cc0; state=0x0; c4=0x0; c9=0x1f48000
+[11:28:35.279] Installing the memory alias...
+[11:28:35.481] OPEN: label=copy-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x0→0x0
+[11:28:35.580] WAVE STATE: step=1/7 wave=1 gate=margin>=300,no-abort pre=0x680 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x0,h0x0,p0x0,a0x4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970d0,a0x39a740 c9=b0x1f2c000,h0x1f2c000,p0x1f24000,a0x1f48000
+[11:28:35.833] WAVE STATE: step=1/7 wave=2 gate=margin>=300,no-abort pre=0x6f0 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x4000,h0x4000,p0x4000,a0x4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397060,a0x39a740 c9=b0x1f2c000,h0x1f2c000,p0x1f24000,a0x1f48000
+[11:28:36.083] WAVE STATE: step=1/7 wave=3 gate=margin>=300,no-abort pre=0x6f0 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x4000,h0x4000,p0x4000,a0x4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397060,a0x39a740 c9=b0x1f2c000,h0x1f2c000,p0x1f28000,a0x1f48000
+[11:28:36.139] Memory alias progress: copy step 1/7 is still searching after 3/5 waves.
+[11:28:36.196] Memory alias diagnostics: copy step 1/7 after 3 waves · gate rejects: margin>=300=3, no-abort=3 · margin=-1866..-1670µs · rejects: window=3, cache=0, changed-path=0 · state=0x4000.
+[11:28:36.433] WAVE STATE: step=1/7 wave=4 gate=margin>=300,no-abort pre=0x6f0 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x4000,h0x4000,p0x4000,a0x4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397060,a0x39a740 c9=b0x1f2c000,h0x1f2c000,p0x1f28000,a0x1f48000
+[11:28:36.692] WAVE STATE: step=1/7 wave=5 gate=margin>=300,no-abort pre=0x6f0 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x4000,h0x4000,p0x4000,a0x4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397060,a0x39a740 c9=b0x1f2c000,h0x1f2c000,p0x1f28000,a0x1f48000
+[11:28:36.755] Memory alias step 1/7 rejected after 5 waves: window=5, cache=0, changed-path=0 · gate rejects: margin>=300=5, no-abort=5 · margin=-1960..-1670µs · state=0x4000.
+[11:28:36.807] Memory alias could not be installed.
+[11:28:36.859] Cache alias rejected · 0/7 steps · 5 total copy waves · workers=safe · most frequent rejection=window not qualified · frequent failures=window not qualified 5, copy attempts exhausted 1 · failed steps=1 (window not qualified, 5 tries). (elapsed 1.5s)
+[11:28:36.911] Cleaning up...
+[11:28:36.963] Stopping reason: Cache alias installation was incomplete; skipping memory search and address qualification.
+[11:28:37.018] CLEANUP: storage cache invalidate result=0x00000000 transport=0x00000000
+[11:28:37.098] CLEANUP: cache readback prefix=5000000000000000d046552801000000 · alias=61df639c95ac6da473d636d2c17b888d
+[11:28:37.150] Candidate cache readback passed on a fresh storage.
+[11:28:37.205] Candidate cache readback passed on a fresh storage; candidate storage closed.
+[11:28:37.275] Cleanup complete (handlesClosed=17/17).
+[11:28:37.328] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[11:28:37.381] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[11:28:37.457] STATE IS SAFE - continuing.
+[11:28:37.512] ATTEMPT STATE: attempt=3 warmup=0 marker=0x2340 trigger=0µs start=0xb8000 before-alias=0x0 end=0x4000 alias=none miss=- canary=0/5 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=0 waves=6
+[11:28:37.566] REGIME: start=0xb8000 before=0x0 end=0x4000 pin=0x3c000 · pages: candidate=-24p slots=-32p · carve=both · alias=none miss=-
+[11:28:37.620] IPC PROTOCOL: attempts=41 · replies=41 · sfco=41 · missing=0 · transport=0
+[11:28:37.787] ======== ATTEMPT 4 ========
+[11:28:37.839] Cache floors: window=0x600 · field=0x600
+[11:28:37.892] Trigger delay: 0µs after the guard signal.
+[11:28:37.944] Preparing file-system access and save data...
+[11:28:38.005] Heap baseline: counter5=0x3a15c0 · state=0xc4000 · c4=0x0 · c9=0x1f48000
+[11:28:38.058] Heap baseline counters: 16ec000,0,0,c4000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[11:28:38.310] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xd4000→0xd4000
+[11:28:38.368] File-system access and save data are ready.
+[11:28:38.421] Preparing workers...
+[11:28:38.515] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xd4000→0xd4000
+[11:28:38.582] Workers are ready.
+[11:28:38.638] Creating the pin before the candidate storage...
+[11:28:38.816] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0xc0000→0xc0000
+[11:28:38.906] WAVE STATE: step=pin wave=1 gate=shape,margin>=300,no-abort,pin-window,pin-1st pre=0x1b30 changed=- canary=1/0x0 trigger=0x2eea02 · pin-window=missed(start+701µs, slack+-5352µs) · w9=13941/34/37µs · span-missing=commit,frag0,frag1,frag2,frag3,canary,guard0 · margin=-3572µs c3=b0xc0000,h0xc0000,p0xac000,a0xac000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39dda0,h0x39adb0,p0x399280,a0x39c270 c9=b0x1f28000,h0x1f28000,p0x1f48000,a0x1f48000
+[11:28:39.132] WAVE STATE: step=pin wave=2 gate=accepted pre=0x21b0 changed=- canary=1/0x0 trigger=0x2eea02 · pin-window=contained(start+702µs, slack+3183µs) · w9=7065/213/138µs · margin=-5967µs c3=b0xac000,h0xac000,p0xac000,a0xac000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39dda0,h0x39adb0,p0x398c00,a0x39c270 c9=b0x1f28000,h0x1f28000,p0x1f2c000,a0x1f48000
+[11:28:39.206] Pin: waves=2 · warmup=0 · qualified=yes · marker=0x2340 (derived) · cost=6960B (expected 6960B) · window: canary=contained (start+702µs, slack+3183µs) · bottleneck=not-contained (start+1407µs, slack+-5188µs) · state=0xac000 · c9=0x1f48000
+[11:28:39.265] Pin qualified before the candidate storage.
+[11:28:39.322] Preparing candidate storage...
+[11:28:39.419] CANDIDATE STORAGE IS READY
+[11:28:39.474] Candidate storage: verified · allocation=+0x1b30
+[11:28:39.530] OPEN: label=candidate · c3=-0x18000 · c5=-0x1b30 · pages=-24p · state=0xa4000→0x8c000
+[11:28:39.586] OPEN: label=readback-baselines · c3=-0x28000 · c5=+0x0 · pages=-40p · state=0x8c000→0x64000
+[11:28:39.641] ======== ATTEMPT 4 DIRECT ALIAS ========
+[11:28:39.698] Heap before memory alias: counter5=0x39a900; delta-vs-attempt-start=-0x6cc0; state=0x64000; c4=0x0; c9=0x1f48000
+[11:28:39.753] Installing the memory alias...
+[11:28:39.950] OPEN: label=copy-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x64000→0x64000
+[11:28:40.046] WAVE STATE: step=1/7 wave=1 gate=accepted pre=0x690 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x64000,h0x64000,p0x64000,a0x64000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970c0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:40.121] Memory alias step 1/7 accepted after 1 waves · margin=981/300µs · cache=0x690 · trigger=0x2eec02 · state=0x64000.
+[11:28:40.357] WAVE STATE: step=2/7 wave=1 gate=accepted pre=0x700 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x64000,h0x64000,p0x64000,a0x64000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397050,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:40.421] Memory alias step 2/7 accepted after 1 waves · margin=1258/300µs · cache=0x700 · trigger=0x2eec02 · state=0x64000.
+[11:28:40.657] WAVE STATE: step=3/7 wave=1 gate=accepted pre=0x690 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x64000,h0x64000,p0x64000,a0x64000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970c0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:40.721] Memory alias step 3/7 accepted after 1 waves · margin=1250/300µs · cache=0x690 · trigger=0x2eec02 · state=0x64000.
+[11:28:40.958] WAVE STATE: step=4/7 wave=1 gate=accepted pre=0x690 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x64000,h0x64000,p0x64000,a0x64000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970c0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:41.022] Memory alias step 4/7 accepted after 1 waves · margin=1504/300µs · cache=0x690 · trigger=0x2eec02 · state=0x64000.
+[11:28:41.256] WAVE STATE: step=5/7 wave=1 gate=accepted pre=0x700 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x64000,h0x64000,p0x64000,a0x64000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397050,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:41.321] Memory alias step 5/7 accepted after 1 waves · margin=1287/300µs · cache=0x700 · trigger=0x2eec02 · state=0x64000.
+[11:28:41.579] WAVE STATE: step=6/7 wave=1 gate=accepted pre=0x690 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x60000,h0x60000,p0x60000,a0x60000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970c0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:41.638] Memory alias step 6/7 accepted after 1 waves · margin=1269/300µs · cache=0x690 · trigger=0x2eec02 · state=0x60000.
+[11:28:41.872] WAVE STATE: step=7/7 wave=1 gate=accepted pre=0x690 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0x60000,h0x60000,p0x60000,a0x60000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970c0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:41.938] Memory alias step 7/7 accepted after 1 waves · margin=1269/300µs · cache=0x690 · trigger=0x2eec02 · state=0x60000.
+[11:28:41.992] MEMORY ALIAS INSTALLED
+[11:28:42.047] Cache alias installed · 7/7 steps · 7 total copy waves. (elapsed 2.2s)
+[11:28:42.108] Cache alias readback=aliased · bytes=5000000000000000d046552801000000 · miss=hit · slots=9/9 intact
+[11:28:42.167] BENCH WAVES: alias=9 copy=7 total=9; copy-steps=7; alias-readback=aliased slot=0.
+[11:28:42.217] Cleaning up...
+[11:28:42.272] Stopping reason: Bench stop after the cache alias; skipping the memory search, address qualification and promotion.
+[11:28:42.327] CLEANUP: storage cache invalidate result=0x00000000 transport=0x00000000
+[11:28:42.414] CLEANUP: cache readback prefix=5000000000000000d046552801000000 · alias=61df639c95ac6da473d636d2c17b888d
+[11:28:42.471] Candidate cache readback passed on a fresh storage.
+[11:28:42.514] Candidate cache readback passed on a fresh storage; candidate storage closed.
+[11:28:42.585] Cleanup complete (handlesClosed=17/17).
+[11:28:42.638] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[11:28:42.691] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[11:28:42.780] STATE IS SAFE - continuing.
+[11:28:42.821] ATTEMPT STATE: attempt=4 warmup=0 marker=0x2340 trigger=0µs start=0xc4000 before-alias=0x64000 end=0x60000 alias=aliased miss=hit canary=0/7 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=7 waves=9
+[11:28:42.884] REGIME: start=0xc4000 before=0x64000 end=0x60000 pin=0xac000 · pages: candidate=-24p slots=-40p · carve=both · alias=aliased miss=hit
+[11:28:42.931] IPC PROTOCOL: attempts=25 · replies=25 · sfco=25 · missing=0 · transport=0
+[11:28:43.088] ======== ATTEMPT 5 ========
+[11:28:43.144] Cache floors: window=0x600 · field=0x600
+[11:28:43.195] Trigger delay: 0µs after the guard signal.
+[11:28:43.250] Preparing file-system access and save data...
+[11:28:43.313] Heap baseline: counter5=0x3a15c0 · state=0xbc000 · c4=0x0 · c9=0x1f48000
+[11:28:43.368] Heap baseline counters: 16ec000,0,0,bc000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[11:28:43.623] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xd0000→0xd0000
+[11:28:43.682] File-system access and save data are ready.
+[11:28:43.737] Preparing workers...
+[11:28:43.831] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xd0000→0xd0000
+[11:28:43.907] Workers are ready.
+[11:28:44.009] PRE-PIN CACHE: 22 blocks held · state=0xd0000→0x64000 · target=0x18000 landing≈0x18000
+[11:28:44.049] Creating the pin before the candidate storage...
+[11:28:44.228] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x58000→0x58000
+[11:28:44.317] WAVE STATE: step=pin wave=1 gate=accepted pre=0x2260 changed=- canary=1/0x0 trigger=0x2eea02 · pin-window=contained(start+701µs, slack+2278µs) · w9=6164/194/276µs · margin=-7908µs c3=b0x58000,h0x58000,p0x50000,a0x50000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39dda0,h0x39adb0,p0x398b50,a0x39c270 c9=b0x1f28000,h0x1f28000,p0x1f30000,a0x1f48000
+[11:28:44.373] Pin: waves=1 · warmup=0 · qualified=yes · marker=0x2340 (derived) · cost=6960B (expected 6960B) · window: canary=contained (start+701µs, slack+2278µs) · bottleneck=not-contained (start+1406µs, slack+-7015µs) · state=0x50000 · c9=0x1f48000
+[11:28:44.427] Pin qualified before the candidate storage.
+[11:28:44.481] Preparing candidate storage...
+[11:28:44.578] CANDIDATE STORAGE IS READY
+[11:28:44.630] Candidate storage: verified · allocation=+0x1b30
+[11:28:44.687] OPEN: label=candidate · c3=-0x18000 · c5=-0x1b30 · pages=-24p · state=0x4c000→0x34000
+[11:28:44.739] OPEN: label=readback-baselines · c3=-0x28000 · c5=+0x0 · pages=-40p · state=0x34000→0xc000
+[11:28:44.790] ======== ATTEMPT 5 DIRECT ALIAS ========
+[11:28:44.841] Heap before memory alias: counter5=0x39a900; delta-vs-attempt-start=-0x6cc0; state=0xc000; c4=0x0; c9=0x1f48000
+[11:28:44.900] Installing the memory alias...
+[11:28:45.079] OPEN: label=copy-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0xc000→0xc000
+[11:28:45.165] WAVE STATE: step=1/7 wave=1 gate=margin>=300,no-abort pre=0x680 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970d0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f20000,a0x1f48000
+[11:28:45.397] WAVE STATE: step=1/7 wave=2 gate=margin>=300,no-abort pre=0x680 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970d0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f20000,a0x1f48000
+[11:28:45.630] WAVE STATE: step=1/7 wave=3 gate=margin>=300,no-abort pre=0x730 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397020,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f20000,a0x1f48000
+[11:28:45.679] Memory alias progress: copy step 1/7 is still searching after 3/5 waves.
+[11:28:45.729] Memory alias diagnostics: copy step 1/7 after 3 waves · gate rejects: margin>=300=3, no-abort=3 · margin=-1777..-1302µs · rejects: window=3, cache=0, changed-path=0 · state=0xc000.
+[11:28:45.965] WAVE STATE: step=1/7 wave=4 gate=margin>=300,no-abort pre=0x730 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397020,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f20000,a0x1f48000
+[11:28:46.196] WAVE STATE: step=1/7 wave=5 gate=margin>=300,no-abort pre=0x730 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397020,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:46.262] Memory alias step 1/7 rejected after 5 waves: window=5, cache=0, changed-path=0 · gate rejects: margin>=300=5, no-abort=5 · margin=-1801..-1302µs · state=0xc000.
+[11:28:46.308] Memory alias could not be installed.
+[11:28:46.364] Cache alias rejected · 0/7 steps · 5 total copy waves · workers=safe · most frequent rejection=window not qualified · frequent failures=window not qualified 5, copy attempts exhausted 1 · failed steps=1 (window not qualified, 5 tries). (elapsed 1.4s)
+[11:28:46.417] Cleaning up...
+[11:28:46.471] Stopping reason: Cache alias installation was incomplete; skipping memory search and address qualification.
+[11:28:46.527] CLEANUP: storage cache invalidate result=0x00000000 transport=0x00000000
+[11:28:46.611] CLEANUP: cache readback prefix=5000000000000000d046552801000000 · alias=61df639c95ac6da473d636d2c17b888d
+[11:28:46.672] Candidate cache readback passed on a fresh storage.
+[11:28:46.716] Candidate cache readback passed on a fresh storage; candidate storage closed.
+[11:28:46.787] Cleanup complete (handlesClosed=17/17).
+[11:28:46.840] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[11:28:46.893] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[11:28:46.980] STATE IS SAFE - continuing.
+[11:28:47.024] ATTEMPT STATE: attempt=5 warmup=0 marker=0x2340 trigger=0µs start=0xbc000 before-alias=0xc000 end=0xc000 alias=none miss=- canary=0/5 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=0 waves=6
+[11:28:47.082] REGIME: start=0xbc000 before=0xc000 end=0xc000 pin=0x50000 · pages: candidate=-24p slots=-40p · carve=both · alias=none miss=-
+[11:28:47.134] IPC PROTOCOL: attempts=37 · replies=37 · sfco=37 · missing=0 · transport=0
+[11:28:47.310] ======== ATTEMPT 6 ========
+[11:28:47.359] Cache floors: window=0x600 · field=0x600
+[11:28:47.413] Trigger delay: 0µs after the guard signal.
+[11:28:47.467] Preparing file-system access and save data...
+[11:28:47.530] Heap baseline: counter5=0x3a15c0 · state=0xbc000 · c4=0x0 · c9=0x1f48000
+[11:28:47.594] Heap baseline counters: 16ec000,0,0,bc000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[11:28:47.841] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xd0000→0xd0000
+[11:28:47.903] File-system access and save data are ready.
+[11:28:47.953] Preparing workers...
+[11:28:48.045] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xd0000→0xd0000
+[11:28:48.111] Workers are ready.
+[11:28:48.212] PRE-PIN CACHE: 28 blocks held · state=0xd0000→0x4c000 · target=0x0 landing≈0x0
+[11:28:48.264] Creating the pin before the candidate storage...
+[11:28:48.442] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x38000→0x38000
+[11:28:48.521] WAVE STATE: step=pin wave=1 gate=accepted pre=0x2260 changed=- canary=1/0x0 trigger=0x2eea02 · pin-window=contained(start+702µs, slack+2570µs) · w9=6083/59/22µs · margin=-7870µs c3=b0x38000,h0x38000,p0x38000,a0x38000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39dda0,h0x39adb0,p0x398b50,a0x39c270 c9=b0x1f28000,h0x1f28000,p0x1f2c000,a0x1f48000
+[11:28:48.590] Pin: waves=1 · warmup=0 · qualified=yes · marker=0x2340 (derived) · cost=6960B (expected 6960B) · window: canary=contained (start+702µs, slack+2570µs) · bottleneck=not-contained (start+1407µs, slack+-7110µs) · state=0x38000 · c9=0x1f48000
+[11:28:48.641] Pin qualified before the candidate storage.
+[11:28:48.693] Preparing candidate storage...
+[11:28:48.784] CANDIDATE STORAGE IS READY
+[11:28:48.836] Candidate storage: verified · allocation=+0x1b30
+[11:28:48.888] OPEN: label=candidate · c3=-0x18000 · c5=-0x1b30 · pages=-24p · state=0x34000→0x1c000
+[11:28:48.938] OPEN: label=readback-baselines · c3=-0x1c000 · c5=+0x0 · pages=-28p · state=0x1c000→0x0
+[11:28:48.989] ======== ATTEMPT 6 DIRECT ALIAS ========
+[11:28:49.038] Heap before memory alias: counter5=0x39a900; delta-vs-attempt-start=-0x6cc0; state=0x0; c4=0x0; c9=0x1f48000
+[11:28:49.087] Installing the memory alias...
+[11:28:49.274] OPEN: label=copy-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x0→0x0
+[11:28:49.360] WAVE STATE: step=1/7 wave=1 gate=margin>=300,no-abort pre=0x6f0 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x0,h0x0,p0x0,a0x4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397060,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f24000,a0x1f48000
+[11:28:49.596] WAVE STATE: step=1/7 wave=2 gate=margin>=300,no-abort pre=0x680 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x4000,h0x4000,p0x4000,a0x4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970d0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f1c000,a0x1f48000
+[11:28:49.831] WAVE STATE: step=1/7 wave=3 gate=margin>=300,no-abort pre=0x680 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x4000,h0x4000,p0x4000,a0x4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x3970d0,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f20000,a0x1f48000
+[11:28:49.880] Memory alias progress: copy step 1/7 is still searching after 3/5 waves.
+[11:28:49.931] Memory alias diagnostics: copy step 1/7 after 3 waves · gate rejects: margin>=300=3, no-abort=3 · margin=-1720..-1509µs · rejects: window=3, cache=0, changed-path=0 · state=0x4000.
+[11:28:50.161] WAVE STATE: step=1/7 wave=4 gate=margin>=300,no-abort pre=0x730 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x4000,h0x4000,p0x4000,a0x4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397020,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f20000,a0x1f48000
+[11:28:50.405] WAVE STATE: step=1/7 wave=5 gate=margin>=300,no-abort pre=0x6f0 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x4000,h0x4000,p0x4000,a0x4000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a740,h0x397750,p0x397060,a0x39a740 c9=b0x1f28000,h0x1f28000,p0x1f28000,a0x1f48000
+[11:28:50.472] Memory alias step 1/7 rejected after 5 waves: window=5, cache=0, changed-path=0 · gate rejects: margin>=300=5, no-abort=5 · margin=-1720..-1475µs · state=0x4000.
+[11:28:50.523] Memory alias could not be installed.
+[11:28:50.576] Cache alias rejected · 0/7 steps · 5 total copy waves · workers=safe · most frequent rejection=window not qualified · frequent failures=window not qualified 5, copy attempts exhausted 1 · failed steps=1 (window not qualified, 5 tries). (elapsed 1.4s)
+[11:28:50.628] Cleaning up...
+[11:28:50.680] Stopping reason: Cache alias installation was incomplete; skipping memory search and address qualification.
+[11:28:50.735] CLEANUP: storage cache invalidate result=0x00000000 transport=0x00000000
+[11:28:50.816] CLEANUP: cache readback prefix=5000000000000000d046552801000000 · alias=61df639c95ac6da473d636d2c17b888d
+[11:28:50.872] Candidate cache readback passed on a fresh storage.
+[11:28:50.921] Candidate cache readback passed on a fresh storage; candidate storage closed.
+[11:28:50.993] Cleanup complete (handlesClosed=17/17).
+[11:28:51.046] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[11:28:51.099] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[11:28:51.177] STATE IS SAFE - continuing.
+[11:28:51.233] ATTEMPT STATE: attempt=6 warmup=0 marker=0x2340 trigger=0µs start=0xbc000 before-alias=0x0 end=0x4000 alias=none miss=- canary=0/5 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=0 waves=6
+[11:28:51.285] REGIME: start=0xbc000 before=0x0 end=0x4000 pin=0x38000 · pages: candidate=-24p slots=-28p · carve=both · alias=none miss=-
+[11:28:51.338] IPC PROTOCOL: attempts=43 · replies=43 · sfco=43 · missing=0 · transport=0
+[11:28:51.391] Stopped after 6 attempts; user storage access was not verified.
+[11:28:51.444] STATE IS SAFE TO RESTART - Relaunch the game normally; no hard reboot needed.
+[11:28:51.506] DIRECT ALIAS SUMMARY: aliased=2 original=0 displaced=0 uncertain=0 no-readback=4 rate=100.0% (2/2 readbacks).
+[11:28:51.506] WAVES: attempts=6 · setup=8 · copies=34 · total=42 · 7.0 per attempt
+[11:28:51.557] Log display done
+[11:28:51.611] Executed successfully

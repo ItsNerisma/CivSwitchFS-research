@@ -1,0 +1,52 @@
+{
+    "label": "blind-replay",
+    "ip": "<console-ip>",
+    "entry": "(default)",
+    "cleanMarker": "Cleanup complete|STATE IS SAFE TO RESTART",
+    "markers": "Cache alias readback|No memory candidates|Memory candidates found|re-sweeping|address stage was not qualified|ATTEMPT STATE|Stopping reason|You just",
+    "runsRequested": 3,
+    "runsCompleted": 1,
+    "outputPath": "logs/session-blind-replay-20261214-134236.out",
+    "runs": [
+        {
+            "index": 1,
+            "startedAt": "2026-12-14T13:42:36.190Z",
+            "durationMs": 11042,
+            "exitCode": 0,
+            "timedOut": "",
+            "logPath": "logs/20261214-134236-270Z.log",
+            "clean": true,
+            "verdict": "clean",
+            "markers": [
+                "Cache alias readback=original · bytes=61df639c95ac6da473d636d2c17b888d · miss=total · slots=1/1 intact",
+                "Stopping reason: Cache copy waves completed, but candidate readback did not confirm the alias.",
+                "ATTEMPT STATE: attempt=1 warmup=0 marker=0x670 trigger=0µs start=0x8000 before-alias=0x4000 end=0x4000 alias=original miss=total canary=0/7 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=7 waves=9 shot=run2/4g/0x670 burst=0",
+                "Cache alias readback=aliased · bytes=5000000000000000d046552801000000 · miss=hit · slots=1/1 intact",
+                "Memory candidates found.",
+                "ATTEMPT STATE: attempt=2 warmup=0 marker=0x670 trigger=0µs start=0x40000 before-alias=0x4000 end=0x4000 alias=aliased miss=hit canary=0/8 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=7 waves=10 shot=run2/4g/0x670 burst=1",
+                "You just Civ Sevened your machine in 7.0 s (1 burst), congrats!"
+            ],
+            "tail": [
+                "You just Civ Sevened your machine in 7.0 s (1 burst), congrats!",
+                "Cleanup verified: the god fsp-srv handle and its storage remain.",
+                "Executed successfully"
+            ]
+        },
+        {
+            "index": 2,
+            "startedAt": "2026-12-14T13:42:47.233Z",
+            "durationMs": 9056,
+            "exitCode": 0,
+            "timedOut": "",
+            "logPath": "logs/20261214-134247-344Z.log",
+            "clean": false,
+            "verdict": "no clean marker",
+            "markers": [],
+            "tail": [
+                "REGIME GATE: teardown commit=0.",
+                "The drain's parked files were returned to the save.",
+                "Executed successfully"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+[17:55:58.501] Executing payload...
+[17:55:58.515] ==============================
+[17:55:58.516] Solver probe: construction and one shot at the floor aim
+[17:55:58.516] ==============================
+[17:55:58.516] Scope: one descending sweep per boot; the copy writes 0x13 bytes into the array on a hit.
+[17:55:58.519] setup: reader session and packet 0x401f791000
+[17:55:58.520] arrival free=0x3994e0 c4=0x0 c7=0x6
+[17:55:58.522] oracle a: 0x14d8000 0x0 0x0 0x12c0000 0x0 0x3994e0 0x572a10 0x6 0x0 0x1f00000 0x255e0 0x0 0x0 0x0 0x0 0x0
+[17:55:58.522] arrival regime: c7=0x6 shallow-likely
+[17:55:58.526] threads: count=15 cores=0:2,1:4,2:5,3:1,4:1,5:2 self=0x414 SetThreadPriority=ok GetThreadId=ok SetThreadActivity=ok
+[17:55:58.528] threads[0]: 0x3381ac/p43/c2 0x3301ad/p43/c2 0x3281ae/p43/c1 0x3181b0/p43/c1 0x2d81b2/p44/c1 0x2a81b6/p59/c5 0x2a01b7/p28/c5 0x2981b8/p28/c4 0x1f81c4/p44/c0 0x1381db/p44/c2 0x1301dc/p44/c1 0x1281dd/p36/c2
+[17:55:58.528] threads[12]: 0x901ee/p44/c0 0x801f0/p59/c3 0x481f7/p28/c2
+[17:55:58.529] trough gate disabled: the operator's settle timing is the protocol; the drain is the level oracle
+[17:55:58.529] entry free=0x3a8470 expected page charge=0x1000
+[17:55:58.529] settled state: c4=0x0 c7=0x0
+[17:55:58.531] oracle s: 0x16ec000 0x0 0x0 0x12cc000 0x0 0x3a8470 0x5afa10 0x0 0x0 0x1f48000 0x0 0x0 0x0 0x0 0x0 0x0
+[17:55:58.534] class baseline: 16ec000,0,0,12cc000,0,3a8470,5afa10,0,0,1f48000,0,0,0,0,0,0
+[17:55:58.536] 0 recount free=0x3a8470 arena root=0xec
+[17:55:58.543] pause: threads=15 paused=14 failures=1 self=0x414
+[17:55:58.544] pause-fail: handle=0x2a81b6 stage=pause rc=0xfa01 prio=59 core=5
+[17:56:00.035] 0b mix 105: delta=0x9b00 front
+[17:56:00.050] 0b anchor: opened, the boundary's slab survives its close
+[17:56:00.054] 0b drain free=0x2eb3d0 delta=0x0 lights=105 crossing=yes
+[17:56:00.172] wave armed: guards=2 drainers=4 signal=0x401eb29000 mountObjId=137 armCommit=0x0/1ms scheduling=28,28,28/core5 blocks=0
+[17:56:00.174] 4e plan: free=0x2e9600 keep=0x1e1000 hold=0x108600 bulk=155 fine=11
+[17:56:02.299] 4e hold free=0x1d7a00 delta=0x-1139d0 bulk=155/155 fine=11/11 keep=0x1e1000 classes=c3-12cc000,c5-1d0a90,c6-20e00,c9-4c000
+[17:56:02.330] 5e apparatus held free=0x1d6a00 delta=0x-1149d0 objects=128 classes=c5-1000
+[17:56:02.356] 5e page P free=0x1d69e0 delta=0x-1149f0 retired=127/127 permanent=0x268 classes=c5+fe0
+[17:56:02.357] 5e0 single free=0x1d79c0 delta=0x-113a10 cost=0x-fe0 classes=c5-20
+[17:56:02.388] 5e page filled free=0x1d69e0 delta=0x-1149f0 children=127 expected=0xfe0 exact classes=c5-fe0
+[17:56:05.658] e1 window: the fine phase spent 160 lights without a front, the cap; the lights go back, settle and re-mini
+[17:56:08.946] e2 window: the fine phase spent 160 lights without a front, the cap; the lights go back, settle and re-mini
+[17:56:11.084] e3 mix 71: delta=0x9b00 front
+[17:56:11.086] e3 anchor: opened, the boundary's slab survives its close
+[17:56:11.663] 6 victim: delta=0x140 recycled=yes
+[17:56:11.664] e3 VICTIM RECYCLED: the boundary's chunk 0 at P+0x1000 is hers
+[17:56:11.666] EARLY: the victim rode the mini's front, recycle at P+0x1000 (recycled at the fine front)
+[17:56:11.697] 6b pin free=0x151430 delta=0x-fe0 anchors=128 expected=0x1000 MISMATCH classes=c3+76c000,c5-855b0,c6-9600
+[17:56:11.714] 7 readback: victim=5000000000000000d046552801000000/61df639c95ac6da473d636d2c17b888d drains=74
+[17:56:11.740] 7 release apply: applied=yes opens=4 back=0xfa0
+[17:56:11.744] 7 wave: guards=2 drainers=4 after-fill=0x151410 wait=0x151410 churn=0x0 base=0x152390 release=0xfa0 kick=-0x20 clones=0x20
+[17:56:11.782] 7 sweep: fTry=6 attempt=0 drainers=3/0 guards=2/0 parked=0/5 readback=original action=retry charges=0x1f40,0x30 holdUs=15400 doneUs=d0:2742,d1:2720,d2:2690,g0:2788,g1:2764 w1=0x0 wN=0x0 send=0x0 hold=786800t/25178us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:56:11.822] 7 sweep: fTry=6 attempt=0 drainers=3/3 guards=2/2 parked=5/5 readback=original action=descend charges=0x29a0,-0x80 holdUs=16600 doneUs=d0:3038,d1:3016,d2:2993,g0:3057,g1:3078 w1=0x0 wN=0x0 send=0x0 hold=867379t/27756us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:56:11.858] 7 sweep: fTry=5 attempt=0 drainers=3/0 guards=2/0 parked=0/5 readback=original action=descend charges=0xf90,-0x80 holdUs=6200 doneUs=d0:2555,d1:2533,d2:2503,g0:15322,g1:15295 w1=0x0 wN=0x0 send=0x0 hold=753151t/24101us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:56:11.896] 7 sweep: fTry=4 attempt=0 drainers=2/2 guards=2/2 parked=4/4 readback=original action=descend charges=0x25a0,-0x80 holdUs=15600 doneUs=d0:3331,d1:3285,g0:3309,g1:3244 w1=0x0 wN=0x0 send=0x0 hold=810909t/25949us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:56:11.929] 7 sweep: fTry=3 attempt=0 drainers=2/0 guards=2/0 parked=0/4 readback=original action=descend charges=0xc20,-0x80 holdUs=7000 doneUs=d0:2290,d1:2426,g0:14245,g1:14217 w1=0x0 wN=0x0 send=0x0 hold=762778t/24409us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:56:11.964] 7 sweep: fTry=2 attempt=0 drainers=1/0 guards=2/0 parked=0/3 readback=original action=descend charges=0x15b0,-0x80 holdUs=14800 doneUs=d0:2447,g0:2714,g1:2473 w1=0x0 wN=0x0 send=0x0 hold=772109t/24707us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:56:11.998] 7 sweep: fTry=1 attempt=0 drainers=1/0 guards=2/2 parked=2/3 readback=original action=descend charges=0x1c10,-0x80 holdUs=7200 doneUs=d0:2946,g0:13924,g1:13898 w1=0x0 wN=0x0 send=0x0 hold=755549t/24178us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0

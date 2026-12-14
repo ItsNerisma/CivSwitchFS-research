@@ -1,0 +1,24 @@
+[14:24:59.616] -- waiting for the loader on <console-ip>:9026 (up to 900 s) --
+[14:25:02.069] -- the loader answers, sending --
+[14:25:02.414] Executing payload...
+[14:25:02.424] ==========================
+[14:25:02.431] Bulk-read probe (root scan)
+[14:25:02.448] ==========================
+[14:25:02.465] Chunk=0x28000 × 31 · production reads=634787 words. Read-only: one content storage, offset 0.
+[14:25:02.483] PRIMITIVES: get_backing_store=function · read_buffer=function · write_buffer=function · addrof=function · cage_base=bigint · main_base=bigint · sdk_base=bigint · malloc=function
+[14:25:02.498] ANCHORS: main_base=0x7c83a06000 · sdk_base=0x7c9a0a4000 · cage_base=0x200000000.
+[14:25:02.515] ADDROF: addrof=function · addrof_compressed=function · addrof_unstable=function · cage_base=bigint
+[14:25:02.532] ADDROF offset0: object=0x20027ec20 · external=0x189f499008 · baseLow=0x0 · baseHigh=0x23b4 · data=0x189f499008.
+[14:25:02.548] ADDROF offset100: object=0x200042360 · external=0x189f499108 · baseLow=0x0 · baseHigh=0x23b4 · data=0x189f499108.
+[14:25:02.565] ADDROF: delta=0x100 (want 0x100) · usable=true · the fast path is available in this mode.
+[14:25:02.599] NATIVE SAMPLE: 0x4000 at 0x189e91a000 · offset 0 of the content storage.
+[14:25:02.609] REPOINT: view object=0x200098f3c · external=0x189e944008 · base=0x23b400000000 · target=0x189e91a000.
+[14:25:02.620] REPOINT: 64 qwords compared · mismatches=none · verified=true.
+[14:25:03.090] SCAN SPEED: u32 20480 qwords in 3.55ms (28 canonical) · 0.1733us/word · full capture 110ms.
+[14:25:03.093] SCAN SPEED: read64 2048 qwords in 3ms (28 canonical) · 1.4648us/word · full capture 930ms.
+[14:25:03.093] SCAN SPEED: the repointed view is 8.5x cheaper per word on this boot.
+[14:25:03.093] REPOINT: pointer restored, the array owns its own buffer again.
+[14:25:03.093] VERDICT: the payload points its own Uint32Array at the capture buffer and scans it. No copy, no loader patch, no IPC buffer, same predicates and same order.
+[14:25:03.093] Allocations released: 6/6.
+[14:25:03.098] PROBE BULK READ DONE
+[14:25:03.114] Executed successfully

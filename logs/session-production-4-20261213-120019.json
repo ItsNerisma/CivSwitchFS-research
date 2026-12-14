@@ -1,0 +1,51 @@
+{
+    "label": "production-4",
+    "ip": "<console-ip>",
+    "entry": "(default)",
+    "cleanMarker": "Cleanup complete|STATE IS SAFE TO RESTART",
+    "markers": "ATTEMPT STATE|Safe shot|Cache alias|CACHE PERIOD|bucket|Address:|candidates found|USER STORAGE|STATE IS|Stopping",
+    "runsRequested": 1,
+    "runsCompleted": 1,
+    "outputPath": "logs/session-production-4-20261213-120019.out",
+    "runs": [
+        {
+            "index": 1,
+            "startedAt": "2026-12-13T12:00:19.671Z",
+            "durationMs": 29019,
+            "exitCode": 0,
+            "timedOut": "",
+            "logPath": "logs/20261213-120019-744Z.log",
+            "clean": true,
+            "verdict": "clean",
+            "markers": [
+                "Run: production: full chain, bucket-period readback instrumented",
+                "Safe shot 1/2: run 2 · 4 guards (slots 7,8,10,11) · aim 0x670 · payload 0x1000 · 1 path pieces",
+                "Cache alias installed · 7/7 steps · 7 total copy waves. (elapsed 1.0s)",
+                "Cache alias readback=original · bytes=61df639c95ac6da473d636d2c17b888d · miss=total · slots=1/1 intact",
+                "Cache alias readback is original; memory search is skipped.",
+                "Stopping reason: Cache copy waves completed, but candidate readback did not confirm the alias.",
+                "STATE IS SAFE - continuing.",
+                "ATTEMPT STATE: attempt=1 warmup=0 marker=0x670 trigger=0µs start=0x14000 before-alias=0x4000 end=0x4000 alias=original miss=total canary=0/7 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=7 waves=8 shot=run2/4g/0x670 burst=0",
+                "Safe shot read back short on run 2 · 4 guards · aim 0x670 (1/5 confirmations): the rung stays until the short repeats, because one attempt is one measurement and the layout can move between them.",
+                "Safe shot 1/2: run 2 · 4 guards (slots 7,8,10,11) · aim 0x670 · payload 0x1000 · 1 path pieces",
+                "Cache alias installed · 7/7 steps · 7 total copy waves. (elapsed 1.3s)",
+                "Cache alias readback=aliased · bytes=5000000000000000d046552801000000 · miss=hit · slots=1/1 intact",
+                "Memory candidates found.",
+                "3 candidates found across 6 rounds (changed links=3).",
+                "CACHE PERIOD: refused · read@0x28000=42fcc888103f3622c44f8c08f1532342 · prime=5000000000000000d046552801000000 · prefix=ok · zero=ok",
+                "Memory address not ready for promotion: cache bucket period unqualified; missing=address read, root identity, identity targets, address plan, domain session.",
+                "Address: rejected · candidates=0 · valid plans=3 · alias=passed · bucket period=failed · 0.3s; reason=cache bucket period unqualified",
+                "Stopping reason: Address or root identity was not fully verified; PID promotion was skipped.",
+                "STATE IS SAFE - continuing.",
+                "ATTEMPT STATE: attempt=2 warmup=0 marker=0x670 trigger=0µs start=0x40000 before-alias=0x4000 end=0x4000 alias=aliased miss=hit canary=0/7 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=7 waves=8 shot=run2/4g/0x670 burst=1",
+                "Safe shot hit on run 2 · 4 guards · aim 0x670: the rung is proven, so the run stops here instead of firing the remaining attempts at the same aim.",
+                "STATE IS SAFE TO RESTART (no dirty entry remains) - a normal shutdown is not forced to a hard reboot, but the hard reboot remains the lowest-risk exit and is advised before the next run."
+            ],
+            "tail": [
+                "Safe shot hit on run 2 · 4 guards · aim 0x670: the rung is proven, so the run stops here instead of firing the remaining attempts at the same aim.",
+                "STATE IS SAFE TO RESTART (no dirty entry remains) - a normal shutdown is not forced to a hard reboot, but the hard reboot remains the lowest-risk exit and is advised before the next run.",
+                "Executed successfully"
+            ]
+        }
+    ]
+}

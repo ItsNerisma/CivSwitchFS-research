@@ -1,0 +1,17 @@
+[13:26:03.057] Executing payload...
+[13:26:03.067] ==========================
+[13:26:03.071] Bulk-read probe (root scan)
+[13:26:03.082] ==========================
+[13:26:03.099] Chunk=0x28000 × 31 · production reads=634787 words. Read-only: one content storage, offset 0.
+[13:26:03.116] PRIMITIVES: get_backing_store=function · read_buffer=function · write_buffer=function · main_base=bigint · sdk_base=bigint
+[13:26:03.150] BACKING STORE: value=0x24012872c008 · 8-aligned=true · shape=va-high · main_base=0x1273c06000 sdk_base=0x128a2a4000 · NOT dereferenced yet.
+[13:26:03.157] BACKING STORE: aligned=+0xff8 · chunk-fits=true · target=0x24012872d000.
+[13:26:03.183] IPC-TO-JS MINI: kernel writes 8 bytes into 0x24012872d000 · expected 0x50.
+[13:26:03.191] IPC-TO-JS MINI: REFUSED · error=0xd401 · the kernel will not take this buffer as a destination.
+[13:26:03.646] SCAN SPEED: u32 20480 qwords in 4.25ms (0 canonical) · 0.2075us/word · full capture 132ms.
+[13:26:03.656] SCAN SPEED: read64 2048 qwords in 3ms (28 canonical) · 1.4648us/word · full capture 930ms.
+[13:26:03.665] SCAN SPEED: JS is 7.1x cheaper per word on this boot.
+[13:26:03.682] VERDICT: the kernel refused this buffer as a read destination. The remaining route is a native memcpy through call_rop, which needs memcpy's address.
+[13:26:03.699] Allocations released: 7/7.
+[13:26:03.715] PROBE BULK READ DONE
+[13:26:03.732] Executed successfully

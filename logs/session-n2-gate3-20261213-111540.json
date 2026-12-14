@@ -1,0 +1,35 @@
+{
+    "label": "n2-gate3",
+    "ip": "<console-ip>",
+    "entry": "(default)",
+    "cleanMarker": "Cleanup complete|STATE IS SAFE TO RESTART",
+    "markers": "REGIME: [0-9]|Stopping reason|ATTEMPT STATE|STATE IS SAFE",
+    "runsRequested": 1,
+    "runsCompleted": 1,
+    "outputPath": "logs/session-n2-gate3-20261213-111540.out",
+    "runs": [
+        {
+            "index": 1,
+            "startedAt": "2026-12-13T11:15:40.690Z",
+            "durationMs": 3815,
+            "exitCode": 0,
+            "timedOut": "",
+            "logPath": "logs/20261213-111540-767Z.log",
+            "clean": true,
+            "verdict": "clean",
+            "markers": [
+                "REGIME: 37 free blocks at the alias entry, above the 2 this aim can land on. Refusing the copy phase instead of firing waves into a layout the aim was never calibrated on.",
+                "Stopping reason: Cache alias installation was incomplete; skipping memory search and address qualification.",
+                "STATE IS SAFE - continuing.",
+                "ATTEMPT STATE: attempt=1 warmup=0 marker=0x670 trigger=0µs start=0xd0000 before-alias=0x94000 end=unavailable alias=none miss=- canary=0/0 type=0 readfail=0 pinCost=6960 group=- steps=0 waves=1 shot=run2/4g/0x670 burst=0",
+                "Stopping reason: the page heap is wide open, which is the state a sleep and wake cycle leaves behind. Relaunch the game, or reboot the console, and run again; the aim needs the footprint a fresh session has.",
+                "STATE IS SAFE TO RESTART (no dirty entry remains) - a normal shutdown is not forced to a hard reboot, but the hard reboot remains the lowest-risk exit and is advised before the next run."
+            ],
+            "tail": [
+                "WAVES: attempts=1 · setup=1 · copies=0 · total=1 · 1.0 per attempt",
+                "Log display done",
+                "Executed successfully"
+            ]
+        }
+    ]
+}

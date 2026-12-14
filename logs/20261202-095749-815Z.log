@@ -1,0 +1,242 @@
+[10:57:50.875] Executing payload...
+[10:57:50.897] ==========================
+[10:57:50.897] CivSwitchFS (no RPC) by Nerisma
+[10:57:50.897] Thanks to Slapah, Pepsipu, Kurumuz and Alula
+[10:57:50.897] ==========================
+[10:57:50.912] Verbose logging is on (controller Y toggles the mode).
+[10:57:50.929] Run: open footprint trace and miss attribution, alias only
+[10:57:50.945] Settings: mode=direct alias · stops after=alias readback · offset=0x2340 · alias=0x1400000 · warmup=2,2,2 · drain=on · pin=wave · groom=0
+[10:57:50.962] Using the built-in race timing schedule.
+[10:57:50.979] ======== ATTEMPT 1 ========
+[10:57:50.995] Cache floors: window=0x600 · field=0x600
+[10:57:51.014] Preparing file-system access and save data...
+[10:57:51.039] Heap baseline: counter5=0x3a15c0 · state=0x8000 · c4=0x0 · c9=0x1f48000
+[10:57:51.047] Heap baseline counters: 16ec000,0,0,8000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[10:57:51.355] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:51.357] File-system access and save data are ready.
+[10:57:51.357] Preparing workers...
+[10:57:51.357] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:51.376] Workers are ready.
+[10:57:51.383] Creating the pin before the candidate storage...
+[10:57:51.560] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x8000→0x8000
+[10:57:51.562] WAVE STATE: step=pin wave=1 gate=shape,margin>=300,no-abort pre=0x1b30 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x8000,h0x8000,p0x0,a0x0 c5=b0x39dda0,h0x39adb0,p0x399280,a0x39c270
+[10:57:51.764] WAVE STATE: step=pin wave=2 gate=accepted pre=0x2260 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x0,h0x0,p0x4000,a0x4000 c5=b0x39dda0,h0x39adb0,p0x398b50,a0x39c270
+[10:57:51.888] WAVE STATE: step=warmup wave=1 gate=accepted pre=0x690 changed=canary canary=-1/0xe32eea02 trigger=0x2eec02 c3=b0x4000,h0x4000,p0x4000,a0x4000 c5=b0x39c270,h0x399280,p0x398bf0,a0x39c270
+[10:57:52.055] WAVE STATE: step=warmup wave=2 gate=accepted pre=0x690 changed=canary canary=-1/0xe56eea02 trigger=0x2eec02 c3=b0x4000,h0x4000,p0x4000,a0x4000 c5=b0x39c270,h0x399280,p0x398bf0,a0x39c270
+[10:57:52.079] WARMUP: waves=2 · c3 0x4000→0x4000 · c5 0x39c270→0x39c270 · pages=none
+[10:57:52.096] Pin: waves=2 · warmup=2 · qualified=yes · cost=6960B (expected 6960) · window: start+701µs, slack+3405µs · state=0x4000 · c9=0x1f48000
+[10:57:52.111] Pin qualified before the candidate storage.
+[10:57:52.129] Preparing candidate storage...
+[10:57:52.159] OPEN: label=drain-1 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:52.176] OPEN: label=drain-2 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:52.193] OPEN: label=drain-3 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:52.209] OPEN: label=drain-4 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:52.226] OPEN: label=drain-5 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:52.242] OPEN: label=drain-6 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:52.259] OPEN: label=drain-7 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:52.269] OPEN: label=drain-8 · c3=? · c5=? · pages=none
+[10:57:52.280] DRAIN: opens=8 · depth=unavailable · slabs=0 · state=0x4000→0x4000 · verdict=storage-open-failed · candidate-chunk=- · deltas=+0x0
+[10:57:52.295] Candidate storage is unavailable.
+[10:57:52.312] Candidate storage: drain-storage-open-failed · allocation=unavailable
+[10:57:52.329] Cleaning up...
+[10:57:52.345] Stopping reason: Candidate storage is not fully qualified; skipping cache alias and later phases.
+[10:57:52.383] Cleanup complete (handlesClosed=24/24).
+[10:57:52.395] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[10:57:52.413] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[10:57:52.449] STATE IS SAFE - continuing.
+[10:57:52.461] ATTEMPT STATE: attempt=1 warmup=2 start=0x8000 before-alias=unavailable end=unavailable alias=none miss=- pinCost=6960 group=- steps=0 waves=0
+[10:57:52.597] ======== ATTEMPT 2 ========
+[10:57:52.612] Cache floors: window=0x600 · field=0x600
+[10:57:52.629] Preparing file-system access and save data...
+[10:57:52.654] Heap baseline: counter5=0x3a15c0 · state=0x20000 · c4=0x0 · c9=0x1f48000
+[10:57:52.666] Heap baseline counters: 16ec000,0,0,20000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[10:57:52.893] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x28000→0x28000
+[10:57:52.897] File-system access and save data are ready.
+[10:57:52.908] Preparing workers...
+[10:57:52.961] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x28000→0x28000
+[10:57:52.989] Workers are ready.
+[10:57:53.006] Creating the pin before the candidate storage...
+[10:57:53.198] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x20000→0x20000
+[10:57:53.201] WAVE STATE: step=pin wave=1 gate=shape,margin>=300,no-abort pre=0x1b50 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x20000,h0x20000,p0xc000,a0xc000 c5=b0x39dda0,h0x39adb0,p0x399260,a0x39c270
+[10:57:53.403] WAVE STATE: step=pin wave=2 gate=accepted pre=0x2260 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c5=b0x39dda0,h0x39adb0,p0x398b50,a0x39c270
+[10:57:53.608] WAVE STATE: step=warmup wave=1 gate=accepted pre=0x690 changed=canary canary=-1/0xec2eea02 trigger=0x2eec02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c5=b0x39c270,h0x399280,p0x398bf0,a0x39c270
+[10:57:53.683] WAVE STATE: step=warmup wave=2 gate=accepted pre=0x690 changed=canary canary=-1/0xee6eea02 trigger=0x2eec02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c5=b0x39c270,h0x399280,p0x398bf0,a0x39c270
+[10:57:53.712] WARMUP: waves=2 · c3 0xc000→0xc000 · c5 0x39c270→0x39c270 · pages=none
+[10:57:53.730] Pin: waves=2 · warmup=2 · qualified=yes · cost=6960B (expected 6960) · window: start+701µs, slack+2641µs · state=0xc000 · c9=0x1f48000
+[10:57:53.748] Pin qualified before the candidate storage.
+[10:57:53.766] Preparing candidate storage...
+[10:57:53.796] OPEN: label=drain-1 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:53.826] OPEN: label=drain-2 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:53.848] OPEN: label=drain-3 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:53.874] OPEN: label=drain-4 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:53.900] OPEN: label=drain-5 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:53.928] OPEN: label=drain-6 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:53.951] OPEN: label=drain-7 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:53.971] OPEN: label=drain-8 · c3=? · c5=? · pages=none
+[10:57:53.990] DRAIN: opens=8 · depth=unavailable · slabs=0 · state=0x4000→0x4000 · verdict=storage-open-failed · candidate-chunk=- · deltas=+0x0
+[10:57:54.009] Candidate storage is unavailable.
+[10:57:54.031] Candidate storage: drain-storage-open-failed · allocation=unavailable
+[10:57:54.046] Cleaning up...
+[10:57:54.065] Stopping reason: Candidate storage is not fully qualified; skipping cache alias and later phases.
+[10:57:54.103] Cleanup complete (handlesClosed=24/24).
+[10:57:54.122] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[10:57:54.142] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[10:57:54.181] STATE IS SAFE - continuing.
+[10:57:54.202] ATTEMPT STATE: attempt=2 warmup=2 start=0x20000 before-alias=unavailable end=unavailable alias=none miss=- pinCost=6960 group=- steps=0 waves=0
+[10:57:54.427] ======== ATTEMPT 3 ========
+[10:57:54.430] Cache floors: window=0x600 · field=0x600
+[10:57:54.430] Preparing file-system access and save data...
+[10:57:54.430] Heap baseline: counter5=0x3a15c0 · state=0x20000 · c4=0x0 · c9=0x1f48000
+[10:57:54.430] Heap baseline counters: 16ec000,0,0,20000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[10:57:54.734] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x28000→0x28000
+[10:57:54.737] File-system access and save data are ready.
+[10:57:54.737] Preparing workers...
+[10:57:54.749] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x28000→0x28000
+[10:57:54.786] Workers are ready.
+[10:57:54.810] Creating the pin before the candidate storage...
+[10:57:55.041] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x20000→0x20000
+[10:57:55.043] WAVE STATE: step=pin wave=1 gate=shape,margin>=300,no-abort pre=0x1b30 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x20000,h0x20000,p0xc000,a0xc000 c5=b0x39dda0,h0x39adb0,p0x399280,a0x39c270
+[10:57:55.247] WAVE STATE: step=pin wave=2 gate=accepted pre=0x2260 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c5=b0x39dda0,h0x39adb0,p0x398b50,a0x39c270
+[10:57:55.451] WAVE STATE: step=warmup wave=1 gate=accepted pre=0x690 changed=canary canary=-1/0xf52eea02 trigger=0x2eec02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c5=b0x39c270,h0x399280,p0x398bf0,a0x39c270
+[10:57:55.656] WAVE STATE: step=warmup wave=2 gate=accepted pre=0x690 changed=canary canary=-1/0xf76eea02 trigger=0x2eec02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c5=b0x39c270,h0x399280,p0x398bf0,a0x39c270
+[10:57:55.658] WARMUP: waves=2 · c3 0xc000→0xc000 · c5 0x39c270→0x39c270 · pages=none
+[10:57:55.658] Pin: waves=2 · warmup=2 · qualified=yes · cost=6960B (expected 6960) · window: start+701µs, slack+2438µs · state=0xc000 · c9=0x1f48000
+[10:57:55.665] Pin qualified before the candidate storage.
+[10:57:55.699] Preparing candidate storage...
+[10:57:55.747] OPEN: label=drain-1 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:55.789] OPEN: label=drain-2 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:55.830] OPEN: label=drain-3 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:55.874] OPEN: label=drain-4 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:55.915] OPEN: label=drain-5 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:55.957] OPEN: label=drain-6 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:55.998] OPEN: label=drain-7 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x4000→0x4000
+[10:57:56.034] OPEN: label=drain-8 · c3=? · c5=? · pages=none
+[10:57:56.069] DRAIN: opens=8 · depth=unavailable · slabs=0 · state=0x4000→0x4000 · verdict=storage-open-failed · candidate-chunk=- · deltas=+0x0
+[10:57:56.104] Candidate storage is unavailable.
+[10:57:56.138] Candidate storage: drain-storage-open-failed · allocation=unavailable
+[10:57:56.173] Cleaning up...
+[10:57:56.207] Stopping reason: Candidate storage is not fully qualified; skipping cache alias and later phases.
+[10:57:56.262] Cleanup complete (handlesClosed=24/24).
+[10:57:56.297] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[10:57:56.332] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[10:57:56.386] STATE IS SAFE - continuing.
+[10:57:56.421] ATTEMPT STATE: attempt=3 warmup=2 start=0x20000 before-alias=unavailable end=unavailable alias=none miss=- pinCost=6960 group=- steps=0 waves=0
+[10:57:56.578] ======== ATTEMPT 4 ========
+[10:57:56.595] Cache floors: window=0x600 · field=0x600
+[10:57:56.627] Preparing file-system access and save data...
+[10:57:56.667] Heap baseline: counter5=0x3a15c0 · state=0x20000 · c4=0x0 · c9=0x1f48000
+[10:57:56.699] Heap baseline counters: 16ec000,0,0,20000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[10:57:56.987] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x28000→0x28000
+[10:57:56.990] File-system access and save data are ready.
+[10:57:56.995] Preparing workers...
+[10:57:57.069] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0x28000→0x28000
+[10:57:57.115] Workers are ready.
+[10:57:57.148] Creating the pin before the candidate storage...
+[10:57:57.397] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0x20000→0x20000
+[10:57:57.399] WAVE STATE: step=pin wave=1 gate=shape,margin>=300,no-abort pre=0x1b30 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0x20000,h0x20000,p0xc000,a0xc000 c5=b0x39dda0,h0x39adb0,p0x399280,a0x39c270
+[10:57:57.601] WAVE STATE: step=pin wave=2 gate=accepted pre=0x2260 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c5=b0x39dda0,h0x39adb0,p0x398b50,a0x39c270
+[10:57:57.806] WAVE STATE: step=warmup wave=1 gate=accepted pre=0x690 changed=canary canary=-1/0xfe2eea02 trigger=0x2eec02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c5=b0x39c270,h0x399280,p0x398bf0,a0x39c270
+[10:57:58.011] WAVE STATE: step=warmup wave=2 gate=accepted pre=0x690 changed=canary canary=-1/0x80aeea02 trigger=0x2eec02 c3=b0xc000,h0xc000,p0xc000,a0xc000 c5=b0x39c270,h0x399280,p0x398bf0,a0x39c270
+[10:57:58.013] WARMUP: waves=2 · c3 0xc000→0xc000 · c5 0x39c270→0x39c270 · pages=none
+[10:57:58.015] Pin: waves=2 · warmup=2 · qualified=yes · cost=6960B (expected 6960) · window: start+701µs, slack+3550µs · state=0xc000 · c9=0x1f48000
+[10:57:58.052] Pin qualified before the candidate storage.
+[10:57:58.087] Preparing candidate storage...
+[10:57:58.136] OPEN: label=drain-1 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:57:58.180] OPEN: label=drain-2 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:57:58.222] OPEN: label=drain-3 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:57:58.265] OPEN: label=drain-4 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:57:58.306] OPEN: label=drain-5 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:57:58.348] OPEN: label=drain-6 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:57:58.390] OPEN: label=drain-7 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:57:58.426] OPEN: label=drain-8 · c3=? · c5=? · pages=none
+[10:57:58.460] DRAIN: opens=8 · depth=unavailable · slabs=0 · state=0xb4000→0xb4000 · verdict=storage-open-failed · candidate-chunk=- · deltas=+0x0
+[10:57:58.495] Candidate storage is unavailable.
+[10:57:58.529] Candidate storage: drain-storage-open-failed · allocation=unavailable
+[10:57:58.563] Cleaning up...
+[10:57:58.597] Stopping reason: Candidate storage is not fully qualified; skipping cache alias and later phases.
+[10:57:58.652] Cleanup complete (handlesClosed=24/24).
+[10:57:58.686] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[10:57:58.721] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[10:57:58.775] STATE IS SAFE - continuing.
+[10:57:58.810] ATTEMPT STATE: attempt=4 warmup=2 start=0x20000 before-alias=unavailable end=unavailable alias=none miss=- pinCost=6960 group=- steps=0 waves=0
+[10:57:59.035] ======== ATTEMPT 5 ========
+[10:57:59.039] Cache floors: window=0x600 · field=0x600
+[10:57:59.039] Preparing file-system access and save data...
+[10:57:59.049] Heap baseline: counter5=0x3a15c0 · state=0xd0000 · c4=0x0 · c9=0x1f48000
+[10:57:59.081] Heap baseline counters: 16ec000,0,0,d0000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[10:57:59.344] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xd8000→0xd8000
+[10:57:59.346] File-system access and save data are ready.
+[10:57:59.378] Preparing workers...
+[10:57:59.451] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xd8000→0xd8000
+[10:57:59.501] Workers are ready.
+[10:57:59.532] Creating the pin before the candidate storage...
+[10:57:59.752] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0xd0000→0xd0000
+[10:57:59.760] WAVE STATE: step=pin wave=1 gate=shape,margin>=300,no-abort pre=0x1b30 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xd0000,h0xd0000,p0xbc000,a0xbc000 c5=b0x39dda0,h0x39adb0,p0x399280,a0x39c270
+[10:58:00.059] WAVE STATE: step=pin wave=2 gate=accepted pre=0x2260 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xbc000,h0xbc000,p0xbc000,a0xbc000 c5=b0x39dda0,h0x39adb0,p0x398b50,a0x39c270
+[10:58:00.141] WAVE STATE: step=warmup wave=1 gate=accepted pre=0x690 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0xbc000,h0xbc000,p0xbc000,a0xbc000 c5=b0x39c270,h0x399280,p0x398bf0,a0x39c270
+[10:58:00.366] WAVE STATE: step=warmup wave=2 gate=accepted pre=0x700 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0xbc000,h0xbc000,p0xbc000,a0xbc000 c5=b0x39c270,h0x399280,p0x398b80,a0x39c270
+[10:58:00.379] WARMUP: waves=2 · c3 0xbc000→0xbc000 · c5 0x39c270→0x39c270 · pages=none
+[10:58:00.415] Pin: waves=2 · warmup=2 · qualified=yes · cost=6960B (expected 6960) · window: start+702µs, slack+1375µs · state=0xbc000 · c9=0x1f48000
+[10:58:00.452] Pin qualified before the candidate storage.
+[10:58:00.488] Preparing candidate storage...
+[10:58:00.537] OPEN: label=drain-1 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:00.581] OPEN: label=drain-2 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:00.623] OPEN: label=drain-3 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:00.666] OPEN: label=drain-4 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:00.709] OPEN: label=drain-5 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:00.751] OPEN: label=drain-6 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:00.793] OPEN: label=drain-7 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:00.829] OPEN: label=drain-8 · c3=? · c5=? · pages=none
+[10:58:00.864] DRAIN: opens=8 · depth=unavailable · slabs=0 · state=0xb4000→0xb4000 · verdict=storage-open-failed · candidate-chunk=- · deltas=+0x0
+[10:58:00.898] Candidate storage is unavailable.
+[10:58:00.932] Candidate storage: drain-storage-open-failed · allocation=unavailable
+[10:58:00.967] Cleaning up...
+[10:58:01.001] Stopping reason: Candidate storage is not fully qualified; skipping cache alias and later phases.
+[10:58:01.056] Cleanup complete (handlesClosed=24/24).
+[10:58:01.091] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[10:58:01.126] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[10:58:01.181] STATE IS SAFE - continuing.
+[10:58:01.216] ATTEMPT STATE: attempt=5 warmup=2 start=0xd0000 before-alias=unavailable end=unavailable alias=none miss=- pinCost=6960 group=- steps=0 waves=0
+[10:58:01.390] ======== ATTEMPT 6 ========
+[10:58:01.395] Cache floors: window=0x600 · field=0x600
+[10:58:01.426] Preparing file-system access and save data...
+[10:58:01.466] Heap baseline: counter5=0x3a15c0 · state=0xd0000 · c4=0x0 · c9=0x1f48000
+[10:58:01.500] Heap baseline counters: 16ec000,0,0,d0000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[10:58:01.800] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xd8000→0xd8000
+[10:58:01.802] File-system access and save data are ready.
+[10:58:01.802] Preparing workers...
+[10:58:01.870] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xd8000→0xd8000
+[10:58:01.917] Workers are ready.
+[10:58:01.950] Creating the pin before the candidate storage...
+[10:58:02.209] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0xd0000→0xd0000
+[10:58:02.212] WAVE STATE: step=pin wave=1 gate=shape,margin>=300,no-abort pre=0x1b30 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xd0000,h0xd0000,p0xbc000,a0xbc000 c5=b0x39dda0,h0x39adb0,p0x399280,a0x39c270
+[10:58:02.414] WAVE STATE: step=pin wave=2 gate=accepted pre=0x2220 changed=- canary=1/0x0 trigger=0x2eea02 c3=b0xbc000,h0xbc000,p0xbc000,a0xbc000 c5=b0x39dda0,h0x39adb0,p0x398b90,a0x39c270
+[10:58:02.621] WAVE STATE: step=warmup wave=1 gate=accepted pre=0x690 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0xbc000,h0xbc000,p0xbc000,a0xbc000 c5=b0x39c270,h0x399280,p0x398bf0,a0x39c270
+[10:58:02.824] WAVE STATE: step=warmup wave=2 gate=accepted pre=0x690 changed=- canary=1/0x0 trigger=0x2eec02 c3=b0xbc000,h0xbc000,p0xbc000,a0xbc000 c5=b0x39c270,h0x399280,p0x398bf0,a0x39c270
+[10:58:02.826] WARMUP: waves=2 · c3 0xbc000→0xbc000 · c5 0x39c270→0x39c270 · pages=none
+[10:58:02.849] Pin: waves=2 · warmup=2 · qualified=yes · cost=6960B (expected 6960) · window: start+701µs, slack+2938µs · state=0xbc000 · c9=0x1f48000
+[10:58:02.886] Pin qualified before the candidate storage.
+[10:58:02.925] Preparing candidate storage...
+[10:58:02.972] OPEN: label=drain-1 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:03.016] OPEN: label=drain-2 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:03.059] OPEN: label=drain-3 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:03.102] OPEN: label=drain-4 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:03.143] OPEN: label=drain-5 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:03.186] OPEN: label=drain-6 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:03.228] OPEN: label=drain-7 · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xb4000→0xb4000
+[10:58:03.264] OPEN: label=drain-8 · c3=? · c5=? · pages=none
+[10:58:03.299] DRAIN: opens=8 · depth=unavailable · slabs=0 · state=0xb4000→0xb4000 · verdict=storage-open-failed · candidate-chunk=- · deltas=+0x0
+[10:58:03.335] Candidate storage is unavailable.
+[10:58:03.369] Candidate storage: drain-storage-open-failed · allocation=unavailable
+[10:58:03.404] Cleaning up...
+[10:58:03.439] Stopping reason: Candidate storage is not fully qualified; skipping cache alias and later phases.
+[10:58:03.496] Cleanup complete (handlesClosed=24/24).
+[10:58:03.531] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[10:58:03.566] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[10:58:03.622] STATE IS SAFE - continuing.
+[10:58:03.657] ATTEMPT STATE: attempt=6 warmup=2 start=0xd0000 before-alias=unavailable end=unavailable alias=none miss=- pinCost=6960 group=- steps=0 waves=0
+[10:58:03.692] Stopped after 6 attempts; user storage access was not verified.
+[10:58:03.725] STATE IS SAFE TO RESTART - Relaunch the game normally; no hard reboot needed.
+[10:58:03.762] DIRECT ALIAS SUMMARY: no alias attempt ran the copy waves.
+[10:58:03.795] Log display done
+[10:58:03.826] Executed successfully

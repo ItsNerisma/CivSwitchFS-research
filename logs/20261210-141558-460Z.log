@@ -1,0 +1,47 @@
+[15:15:58.467] -- the loader already answers, sending now --
+[15:15:59.152] Executing payload...
+[15:15:59.204] ==============================
+[15:15:59.256] Solver probe: construction and one shot at the floor aim
+[15:15:59.307] ==============================
+[15:15:59.358] Scope: one ascending sweep per boot; the copy writes 0x13 bytes into the array on a hit.
+[15:15:59.410] setup: reader session and packet 0x5ee0ec7000
+[15:15:59.412] arrival free=0x3a1500 c4=0x0 c7=0x1
+[15:15:59.415] oracle a: 0x166c000 0x0 0x0 0x1be4000 0x0 0x3a1500 0x5afa10 0x1 0x0 0x1f40000 0x0 0x0 0x0 0x0 0x0 0x0
+[15:15:59.415] arrival regime: c7=0x1 shallow-likely
+[15:15:59.415] trough gate disabled: the operator's settle timing is the protocol; the drain is the level oracle
+[15:15:59.417] entry free=0x3a15c0 expected page charge=0x1000
+[15:15:59.417] settled state: c4=0x0 c7=0x0
+[15:15:59.418] oracle s: 0x16ec000 0x0 0x0 0x1be4000 0x0 0x3a15c0 0x5afa10 0x0 0x0 0x1f48000 0x0 0x0 0x0 0x0 0x0 0x0
+[15:15:59.420] class baseline: 16ec000,0,0,1be4000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[15:15:59.422] Recounting the entry heap: free=0x3a15c0 arena root=0x2c1
+[15:15:59.424] Unfrozen comparison run: the game stays live through the pipeline
+[15:16:00.428] Draining the span arena: open 68 delta=0x1f20 -- more than a chunk, less than a page
+[15:16:01.042] Draining the span arena: open 114 delta=0x9a30 -- carved a fresh page
+[15:16:01.044] Draining the span arena: window start=0x3a13b0 lights=115 cached=113 between=1 front@114 end=0x2ce480
+[15:16:01.044] Draining the span arena: the anchor is open, the boundary's slab survives its close
+[15:16:01.044] Draining the span arena: free=0x2d46e0 delta=0x0 lights=114 crossing=yes
+[15:16:01.247] Arming the solver wave: guards=2 drainers=4 signal=0x5ee0b4b000 mountObjId=137 armCommit=0x0/1ms scheduling=28,28,28/core5 blocks=0
+[15:16:01.249] Holding below the keep: planning free=0x2d2590 keep=0x1e1000 hold=0xf1590 bulk=141 fine=119
+[15:16:03.091] Holding below the keep: free=0x1d8790 delta=0x-fbf50 bulk=141/141 fine=119/119 keep=0x1e1000 classes=c3-1884000,c5-1c8e50,c6-20400,c9-4c000
+[15:16:03.397] Carving page P: free=0x1d7770 delta=0x-fcf70 objects=128 settled=0x1000 exact [polls=4 moved=2 -> polls=3 moved=1] classes=c3-4000,c5-1000
+[15:16:03.477] Retiring page P's temporaries: free=0x1d8750 delta=0x-fbf90 retired=127/127 permanent=0x34c settled=0x-fe0 expected=0xfe0 MISMATCH [polls=2 moved=0 -> polls=3 moved=1] classes=c5+fe0
+[15:16:03.704] Probing page P's free slots: free=0x1d8730 delta=0x-fbfb0 settled=0x20 [polls=2 moved=0 -> polls=3 moved=1] classes=c5-20
+[15:16:03.910] Filling page P: free=0x1d7750 delta=0x-fcf90 children=127 settled=0xfe0 exact [polls=2 moved=0 -> polls=3 moved=1] classes=c5-fe0
+[15:16:04.319] Hunting the boundary (pass 1): starting from free=0x1d7690
+[15:16:06.981] Hunting the boundary (pass 1): stopping at the free floor, free=0x7f290 floor=0x7e000
+[15:16:06.984] Hunting the boundary (pass 1): window start=0x1d7750 lights=195 cached=195 between=0 no-front floor end=0x7f270
+[15:16:06.984] Hunting the boundary (pass 1): spent 195 lights without a front; the lights go back, settle and re-mini
+[15:16:06.984] Hunting the boundary (pass 1): tearing the window arena down whole, 195 lights on its table
+[15:16:08.210] Hunting the boundary (pass 1): landing curve vs 0x7f290 +0ms:0x0 +2ms:0x158680 +5ms:0x158680 +10ms:0x158680 +20ms:0x158680 +50ms:0x158680 +100ms:0x1585c0 +200ms:0x158680 +400ms:0x158680 +1000ms:0x1506a0
+[15:16:10.258] Hunting the boundary (pass 1): closed 195 lights whole=arena session=0x0 failed=0 accepted=0 refused=0 returned=0x1585c0 expected=0x158ad8 target=0x1d7750 toTarget=0x100 landed=poll 1/0 settle=3000ms -- chunks only
+[15:16:10.260] Hunting the boundary (pass 1): the arena is gone, pass 2 re-mines on a fresh one
+[15:16:10.668] Hunting the boundary (pass 2): starting from free=0x1d7850
+[15:16:13.330] Hunting the boundary (pass 2): stopping at the free floor, free=0x7f450 floor=0x7e000
+[15:16:13.332] Hunting the boundary (pass 2): window start=0x1d7910 lights=195 cached=195 between=0 no-front floor end=0x7f430
+[15:16:13.332] Hunting the boundary (pass 2): two floor passes without a front -- the supply outlasts the drill; bailing to keep the next entry's poison under its cap
+[15:16:13.410] Pinning the class-2 page: free=0x7e450 delta=0x-1000 anchors=128 settled=0x1000 page [polls=2 moved=0 -> polls=3 moved=1] classes=c3-35c000,c5-159300,c6-18600
+[15:16:13.467] PIPELINE: the early window produced no victim, the aim would hit dead space, the wave is skipped
+[15:16:13.469] Summarizing the run: entry=0x7e450 targets=0 permanent=0x34c
+[15:16:13.643] Recovering the heap: free=0x3a15c0 entry=0x3a15c0 recovered=yes/1 curve=0x78260 drift=0x0
+[15:16:13.712] Cleanup complete.
+[15:16:13.769] Executed successfully

@@ -1,0 +1,32 @@
+[12:52:05.296] Executing payload...
+[12:52:05.298] ORACLE array=0x1c75567000 · k=0 · slab=0x1c75567000 · reading that slab only
+[12:52:05.302] ORACLE class-51 slab=0x1c75567000 k=0 live=1/8 fingerprints=1 free-list=1>6>5>7>3>4>2 (stride=0x600)
+[12:52:05.325] ORACLE chunk 0 @0x1c75567000 <- array: live-array offset=0x0 length=0x4000 flags=1/1
+[12:52:05.350] ORACLE chunk 1 @0x1c75567600: free-node next=0x1c75569400 raw=009456751c000000000000000000000000000000000000000000000000000000
+[12:52:05.374] ORACLE chunk 2 @0x1c75567c00: free next=0x0 raw=0000000000000000000000000000000000000000000000000000000000000000
+[12:52:05.397] ORACLE chunk 3 @0x1c75568200: free-node next=0x1c75568800 raw=008856751c000000000000000000000000000000000000000000000000000000
+[12:52:05.422] ORACLE chunk 4 @0x1c75568800: free-node next=0x1c75567c00 raw=007c56751c000000000000000000000000000000000000000000000000000000
+[12:52:05.446] ORACLE chunk 5 @0x1c75568e00: free-node next=0x1c75569a00 raw=009a56751c000000000000000000000000000000000000000000000000000000
+[12:52:05.471] ORACLE chunk 6 @0x1c75569400: free-node next=0x1c75568e00 raw=008e56751c000000000000000000000000000000000000000000000000000000
+[12:52:05.495] ORACLE chunk 7 @0x1c75569a00: free-node next=0x1c75568200 raw=008256751c000000000000000000000000000000000000000000000000000000
+[12:52:05.520] ORACLE verdict: 1 live array from chunk 0 · 0 other chunks carry a 0x4000 cache descriptor (read then released) · free list of 7 chunks · s needs a before/after pair around one open.
+[12:52:05.562] ORACLE chain 1>? 6>? 5>? 7>? 3>? 4>? 2>null · ended=null · slab-local=true · window=[0x1c75567000, 0x1c75569fff]
+[12:52:05.617] ORACLE session #1 opened at step 1 (0 storage(s) still held).
+[12:52:05.808] ORACLE step open 3: · live +0 · fingerprints +0 · free-list 1>6>5>7>3>4>2 => 6>5>7>3>4>2 · chunks 1 free-node->free · popped 1 · head-first=yes
+[12:52:05.810] ORACLE step open 4: · live +0 · fingerprints +0 · free-list 6>5>7>3>4>2 => 5>7>3>4>2 · chunks 6 free-node->free · popped 1 · head-first=yes
+[12:52:05.830] ORACLE session #2 opened at step 5 (4 storage(s) still held).
+[12:52:05.890] ORACLE step open 5: · live +0 · fingerprints +0 · free-list 5>7>3>4>2 => 7>3>4>2 · chunks 5 free-node->free · popped 1 · head-first=yes
+[12:52:05.948] ORACLE step open 6: · live +0 · fingerprints +0 · free-list 7>3>4>2 => 3>4>2 · chunks 7 free-node->free · popped 1 · head-first=yes
+[12:52:06.007] ORACLE step open 7: · live +0 · fingerprints +0 · free-list 3>4>2 => 4>2 · chunks 3 free-node->free · popped 1 · head-first=yes
+[12:52:06.066] ORACLE step open 8: · live +0 · fingerprints +0 · free-list 4>2 =>  · chunks 4 free-node->free · popped 2 · head-first=yes
+[12:52:06.091] ORACLE slab is full after 8 held opens: every chunk is out of the free list.
+[12:52:06.143] ORACLE close one: · live +0 · fingerprints +0 · free-list  => 4>2 · chunks 4 free->free-node
+[12:52:06.202] ORACLE reopen one: · live +0 · fingerprints +0 · free-list 4>2 =>  · chunks 4 free-node->free
+[12:52:06.227] ORACLE session #3 opened at step 9 (8 storage(s) still held).
+[12:52:06.286] ORACLE beyond-full open 9: the slab did not move · free list 0 chunks
+[12:52:06.312] ORACLE drain: first pop at open 3 · upstream=2 · poppedHere=7 · f_51=9 chunks · slabFull=true · sessions=3 · head-first=6/6 · beyond-full=held · free list left 0 · M1 needs 9 auxiliaries, then the candidate carves a fresh slab at k=0.
+[12:52:06.366] ORACLE post-close restore: · live +0 · fingerprints +0 · free-list 1>6>5>7>3>4>2 => 1>6>5>7>3>4>2 · no chunk changed
+[12:52:06.391] ORACLE restore: chain identical (1>6>5>7>3>4>2 -> 1>6>5>7>3>4>2) · live identical · fingerprints 1->1 (same)
+[12:52:06.416] ORACLE map rootVptr=0x1c74ab1420 low=0x420 aligned=0x1c74ab1000 · manager=0x1c758d90e8 · object=0x1c7554bfc0 · domain=0x1c7590f658 · table=0x1c7590fba8 · array-manager=0x?
+[12:52:06.440] ORACLE descriptor parked at 0x1c75567000.
+[12:52:06.472] Executed successfully

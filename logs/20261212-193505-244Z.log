@@ -1,0 +1,54 @@
+[20:35:05.346] -- the loader already answers, sending now --
+[20:35:06.602] Executing payload...
+[20:35:06.650] ==========================
+[20:35:06.650] CivSwitchFS (reworked) by Nerisma
+[20:35:06.650] Thanks to Slapah, Pepsipu, Kurumuz and Alula
+[20:35:06.650] ==========================
+[20:35:06.659] Waiting 1 second for the game to stabilize...
+[20:35:07.781] Verbose logging is on (controller Y toggles the mode).
+[20:35:07.784] Tick frequency: measured 31.66 MHz over 10 ms, within 2% of the built-in 31.25 MHz; timing keeps the built-in.
+[20:35:07.784] Run: production: mini pin, dynamic path roles, ladder aim, promotion
+[20:35:07.784] Settings: mode=direct alias · stops after=alias readback · offset=0x2340 · alias=0x1400000 · attempt-limit=1 · readback-abort=off · warmup=0 · trigger=0µs · drain=off · pin=wave · pin-arm=mini · path-spares=dynamic · shot=ladder · confirm-shorts=2 · rung climbs on a proven short · guards=100µs,200µs,300µs · groom=0
+[20:35:07.784] Using the built-in race timing schedule.
+[20:35:07.784] ======== ATTEMPT 1 ========
+[20:35:07.800] Cache floors: window=0x600 · field=0x600
+[20:35:07.819] Safe shot 2/3: run 3 · 4 guards (slots 7,8,10,11) · aim 0x1670 · payload 0x1800 · 2 path pieces
+[20:35:07.833] Trigger delay: 0µs after the guard signal.
+[20:35:07.850] Preparing file-system access and save data...
+[20:35:07.877] Heap baseline: counter5=0x3a10f0 · state=0xbc000 · c4=0x0 · c9=0x1f48000
+[20:35:07.884] Heap baseline counters: 16ec000,0,0,bc000,0,3a10f0,5af810,0,0,1f48000,0,0,0,0,0,0
+[20:35:08.191] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xc0000→0xc0000
+[20:35:08.193] File-system access and save data are ready.
+[20:35:08.193] Preparing workers...
+[20:35:08.193] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xc0000→0xc0000
+[20:35:08.237] Workers are ready.
+[20:35:08.246] Creating the pin before the candidate storage...
+[20:35:08.359] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0xbc000→0xbc000
+[20:35:08.395] WAVE STATE: step=pin wave=1 gate=accepted pre=0x2130 changed=filler0,filler1,guard0,guard1 canary=1/0x0 trigger=0x3fffff · pin-window=contained(start+701µs, slack+289µs) · w9=5670/178/19µs dose=0/4(0ch) nospan=filler0,filler1,guard0,guard1 c3=b0xbc000,h0xbc000,p0xbc000,a0xbc000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39d8d0,h0x39a8e0,p0x3987b0,a0x39bda0 c9=b0x1f38000,h0x1f38000,p0x1f44000,a0x1f48000
+[20:35:08.417] Pin: waves=1 · warmup=0 · arm=mini · qualified=yes · marker=0x1670 (planned) · cost=6960B (expected 6960B) · window: canary=contained (start+701µs, slack+289µs) · bottleneck=unmeasured · state=0xbc000 · c9=0x1f48000
+[20:35:08.432] Pin qualified before the candidate storage.
+[20:35:08.450] Preparing candidate storage...
+[20:35:08.501] CANDIDATE STORAGE IS READY
+[20:35:08.512] Candidate storage: verified · allocation=+0x1b30
+[20:35:08.523] OPEN: label=candidate · c3=-0x18000 · c5=-0x1b30 · pages=-24p · state=0xa0000→0x88000
+[20:35:08.534] OPEN: label=readback-baselines · c3=-0x8000 · c5=+0x0 · pages=-8p · state=0x88000→0x80000
+[20:35:08.550] ======== ATTEMPT 1 DIRECT ALIAS ========
+[20:35:08.567] Heap before memory alias: counter5=0x39a430; delta-vs-attempt-start=-0x6cc0; state=0x80000; c4=0x0; c9=0x1f48000
+[20:35:08.582] Installing the memory alias...
+[20:35:09.010] Cleaning up...
+[20:35:09.013] Stopping reason: Workflow exited before its planned cleanup; attempting guarded cleanup.
+[20:35:09.013] Endpoint retirement or close failed (reason=candidate-close-skipped-unsafe-state; close=n/a).
+[20:35:09.017] Cleanup skipped (worker state unsafe; reason=worker state unsafe; handlesClosed=0/0).
+[20:35:09.033] Attempt failed: TypeError: Cannot read properties of undefined (reading 'liveCount'); checking cleanup.
+[20:35:09.050] Attempt error: TypeError: Cannot read properties of undefined (reading 'liveCount')
+[20:35:09.067] Candidate cache retirement is unverified. Skipped /hole cleanup; hard reboot required.
+[20:35:09.083] HOLE FALLBACK: skipped before filesystem IPC; the fallback save handle is left untouched until reboot.
+[20:35:09.100] STATE IS UNKNOWN - hard reboot now (hold Power for 15 seconds).
+[20:35:09.117] ATTEMPT STATE: attempt=1 warmup=0 marker=0x1670 trigger=0µs start=0xbc000 before-alias=0x80000 end=unavailable alias=none miss=- canary=- pinCost=6960 group=- steps=0 waves=0 shot=run3/4g/0x1670
+[20:35:09.134] REGIME: start=0xbc000 before=0x80000 end=unavailable pin=0xbc000 · pages: candidate=-24p slots=-8p · carve=both · alias=none miss=-
+[20:35:09.150] IPC PROTOCOL: attempts=4 · replies=4 · sfco=4 · missing=0 · transport=0
+[20:35:09.166] Attempt ended after an error; retry checks are incomplete.
+[20:35:09.201] DIRECT ALIAS SUMMARY: aliased=0 original=0 displaced=0 uncertain=0 no-readback=1 rate=n/a (0/0 readbacks).
+[20:35:09.201] WAVES: attempts=1 · setup=1 · copies=0 · total=1 · 1.0 per attempt
+[20:35:09.216] Log display done
+[20:35:09.233] Executed successfully

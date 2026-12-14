@@ -1,0 +1,67 @@
+[17:58:49.909] Executing payload...
+[17:58:49.912] ==============================
+[17:58:49.912] Solver probe: construction and one shot at the floor aim
+[17:58:49.912] ==============================
+[17:58:49.912] Scope: one descending sweep per boot; the copy writes 0x13 bytes into the array on a hit.
+[17:58:49.912] setup: reader session and packet 0x49e004000
+[17:58:49.912] arrival free=0x110700 c4=0x0 c7=0x1
+[17:58:49.912] oracle a: 0x166c000 0x0 0x0 0x0 0x0 0x110700 0x581210 0x1 0x0 0x1f18000 0x0 0x0 0x0 0x0 0x0 0x0
+[17:58:49.912] arrival regime: c7=0x1 shallow-likely
+[17:58:49.912] threads: count=15 cores=0:2,1:4,2:5,3:1,4:1,5:2 self=0x3f7 SetThreadPriority=ok GetThreadId=ok SetThreadActivity=ok
+[17:58:49.912] threads[0]: 0x3381ac/p43/c2 0x3301ad/p43/c2 0x3281ae/p43/c1 0x3181b0/p43/c1 0x2d81b2/p44/c1 0x2a81b6/p59/c5 0x2a01b7/p28/c5 0x2981b8/p28/c4 0x1f81c4/p44/c0 0x1381db/p44/c2 0x1301dc/p44/c1 0x1281dd/p36/c2
+[17:58:49.912] threads[12]: 0x901ee/p44/c0 0x801f0/p59/c3 0x481f7/p28/c2
+[17:58:49.913] trough gate disabled: the operator's settle timing is the protocol; the drain is the level oracle
+[17:58:49.913] entry free=0x3a15c0 expected page charge=0x1000
+[17:58:49.913] settled state: c4=0x0 c7=0x0
+[17:58:49.913] oracle s: 0x16ec000 0x0 0x0 0x1ca4000 0x0 0x3a15c0 0x5afa10 0x0 0x0 0x1f48000 0x0 0x0 0x0 0x0 0x0 0x0
+[17:58:49.913] class baseline: 16ec000,0,0,1ca4000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[17:58:49.913] 0 recount free=0x3a15c0 arena root=0x171
+[17:58:49.913] pause: threads=15 paused=14 failures=1 self=0x3f7
+[17:58:49.913] pause-fail: handle=0x2a81b6 stage=pause rc=0xfa01 prio=59 core=5
+[17:58:51.957] 0b mix 145: delta=0x9b00 front
+[17:58:51.959] 0b anchor: opened, the boundary's slab survives its close
+[17:58:51.959] 0b drain free=0x29db20 delta=0x0 lights=145 crossing=yes
+[17:58:52.003] wave armed: guards=2 drainers=4 signal=0x49d386000 mountObjId=137 armCommit=0x0/1ms scheduling=28,28,28/core5 blocks=0
+[17:58:52.005] 4e plan: free=0x29bd50 keep=0x1e1000 hold=0xbad50 bulk=109 fine=125
+[17:58:53.493] 4e hold free=0x1da690 delta=0x-c3490 bulk=109/109 fine=125/125 keep=0x1e1000 classes=c3-1880000,c5-1c6f50,c6-20200,c9-4c000
+[17:58:53.503] 5e apparatus held free=0x1d9690 delta=0x-c4490 objects=128 classes=c5-1000
+[17:58:53.525] 5e page P free=0x1d9670 delta=0x-c44b0 retired=127/127 permanent=0xe4 classes=c5+fe0
+[17:58:53.527] 5e0 single free=0x1da650 delta=0x-c34d0 cost=0x-fe0 classes=c5-20
+[17:58:53.555] 5e page filled free=0x1d9670 delta=0x-c44b0 children=127 expected=0xfe0 exact classes=c5-fe0
+[17:58:56.752] e1 window: the fine phase spent 160 lights without a front, the cap; the lights go back, settle and re-mini
+[17:59:00.046] e2 window: the fine phase spent 160 lights without a front, the cap; the lights go back, settle and re-mini
+[17:59:02.094] e3 mix 77: delta=0x1f90 between
+[17:59:02.096] e3 mix 78: delta=0x8000 front
+[17:59:02.104] e3 anchor: opened, the boundary's slab survives its close
+[17:59:02.811] 6 victim: delta=0x140 recycled=yes
+[17:59:02.813] e3 VICTIM RECYCLED: the boundary's chunk 0 at P+0x1000 is hers
+[17:59:02.813] EARLY: the victim rode the mini's front, recycle at P+0x1000 (recycled at the fine front)
+[17:59:02.813] 6b pin free=0x147b00 delta=0x-fe0 anchors=128 expected=0x1000 MISMATCH classes=c3+2a0000,c5-91b70,c6-a400
+[17:59:02.813] 7 readback: victim=5000000000000000d046552801000000/61df639c95ac6da473d636d2c17b888d drains=81
+[17:59:02.813] 7 release apply: applied=yes opens=4 back=0xfa0
+[17:59:02.813] 7 wave: guards=2 drainers=4 after-fill=0x147ae0 wait=0x147ae0 churn=0x0 base=0x148a60 release=0xfa0 kick=-0x20 clones=0x20
+[17:59:02.847] 7 sweep: fTry=6 attempt=0 drainers=3/2 guards=2/2 parked=4/5 readback=original action=retry charges=0x2930,-0x80 holdUs=14400 doneUs=d0:3074,d1:2968,d2:3053,g0:3091,g1:3112 w1=0x0 wN=0x0 send=0x0 hold=727493t/23280us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:59:02.885] 7 sweep: fTry=6 attempt=0 drainers=3/0 guards=2/0 parked=0/5 readback=original action=descend charges=0x1280,-0x80 holdUs=17200 doneUs=d0:2580,d1:2497,d2:2373,g0:2542,g1:2561 w1=0x0 wN=0x0 send=0x0 hold=847732t/27127us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:59:02.919] 7 sweep: fTry=5 attempt=0 drainers=3/0 guards=2/2 parked=2/5 readback=original action=descend charges=0x1c10,-0x80 holdUs=7000 doneUs=d0:2616,d1:2589,d2:2636,g0:14461,g1:14437 w1=0x0 wN=0x0 send=0x0 hold=732245t/23432us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:59:02.953] 7 sweep: fTry=4 attempt=0 drainers=2/1 guards=2/2 parked=3/4 readback=original action=descend charges=0x28d0,-0x80 holdUs=14400 doneUs=d0:2879,d1:2727,g0:2940,g1:2919 w1=0x0 wN=0x0 send=0x0 hold=744869t/23836us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:59:02.987] 7 sweep: fTry=3 attempt=0 drainers=2/0 guards=2/0 parked=0/4 readback=original action=descend charges=0xf50,-0x80 holdUs=7600 doneUs=d0:2311,d1:2370,g0:13536,g1:13483 w1=0x0 wN=0x0 send=0x0 hold=746815t/23898us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:59:03.019] 7 sweep: fTry=2 attempt=0 drainers=1/1 guards=2/2 parked=3/3 readback=original action=descend charges=0x2270,-0x80 holdUs=14400 doneUs=d0:2932,g0:2976,g1:2956 w1=0x0 wN=0x0 send=0x0 hold=729341t/23339us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:59:03.052] 7 sweep: fTry=1 attempt=0 drainers=1/0 guards=2/0 parked=0/3 readback=original action=descend charges=0x15b0,-0x80 holdUs=7200 doneUs=d0:2440,g0:13823,g1:13687 w1=0x0 wN=0x0 send=0x0 hold=748254t/23944us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:59:03.086] 7 sweep: fTry=0 attempt=0 drainers=0/0 guards=2/0 parked=0/2 readback=original action=descend charges=0x15b0,-0x80 holdUs=16200 doneUs=,g0:2505,g1:2338 w1=0x0 wN=0x0 send=0x0 hold=779966t/24959us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[17:59:03.088] 7 stage: trigger done=3 guards=1/1 drainers= trigger=1
+[17:59:03.088] 7 sweep result: fTry=0 action=descend reason=parking came short and no retry is budgeted
+[17:59:03.089] 7 wave release: close=0xfa0 kick=-0x20 chunks=128 closes=0/128 kick-open=1/1
+[17:59:03.089] 7 packets: result=0x0 start=0x20 c0=0x16d7000 c5=0x1474b0 | result=0x0 start=0x20 c0=0x16ec000 c5=0x148ae0
+[17:59:03.090] 7 parked: 0/2 guards=1,1 drainers=0,0,0,0
+[17:59:03.090] 7 shot: post=0x15b0 aim=0x340 path=0x353
+[17:59:03.090] 7 gate: fire=2/2@1 drainers=0/0@0 charges=0x15b0,-0x80 path=0x2f band=0x1500..0x2100
+[17:59:03.091] 7 wave: charge=0x15b0,-0x80 dose=in-band replies=0x202,0x202 waiting=3 joined=1/1/1/1
+[17:59:03.093] 7 commit: launched=1 started=1 done=1 tailSlices=81 tailUs=16200 reply=0xe1727202 head=0x0,0x8,0x0,0x0 send=0x0 hold=779966t/24959us armMs=1
+[17:59:03.093] 7 trigger: started=1 done=1 reply=0x2eec02 readback=original hit=-1 changed=0/1 control=5000000000000000d046552801000000 alias=61df639c95ac6da473d636d2c17b888d
+[17:59:03.095] 7 after: commit=0xe1b27202 ms=0
+[17:59:03.221] 8 head probe: before=0x148ae0 window=0x0 demand=0x0 after=0x148ae0 wrote=yes
+[17:59:03.222] resume: threads=14 failures=0
+[17:59:03.222] PIPELINE summary: entry=0x148a30 targets=1 permanent=0xe4
+[17:59:03.528] PIPELINE cleanup: free=0x3a1500 entry=0x3a15c0 recovered=yes/1 curve=0x148ae0 drift=0x-c0
+[17:59:03.530] Cleanup complete.
+[17:59:04.040] Executed successfully

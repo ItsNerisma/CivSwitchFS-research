@@ -1,0 +1,63 @@
+[20:33:23.869] -- the loader already answers, sending now --
+[20:33:25.183] Executing payload...
+[20:33:25.236] ==========================
+[20:33:25.236] CivSwitchFS (reworked) by Nerisma
+[20:33:25.236] Thanks to Slapah, Pepsipu, Kurumuz and Alula
+[20:33:25.236] ==========================
+[20:33:25.240] Waiting 1 second for the game to stabilize...
+[20:33:26.303] Verbose logging is on (controller Y toggles the mode).
+[20:33:26.315] Tick frequency: measured 31.66 MHz over 10 ms, within 2% of the built-in 31.25 MHz; timing keeps the built-in.
+[20:33:26.319] Run: production: mini pin, dynamic path roles, ladder aim, promotion
+[20:33:26.335] Settings: mode=direct alias · stops after=alias readback · offset=0x2340 · alias=0x1400000 · attempt-limit=1 · readback-abort=off · warmup=0 · trigger=0µs · drain=off · pin=wave · pin-arm=mini · path-spares=dynamic · shot=ladder · confirm-shorts=2 · rung climbs on a proven short · guards=100µs,200µs,300µs · groom=0
+[20:33:26.354] Using the built-in race timing schedule.
+[20:33:26.366] ======== ATTEMPT 1 ========
+[20:33:26.384] Cache floors: window=0x600 · field=0x600
+[20:33:26.403] Safe shot 2/3: run 3 · 4 guards (slots 7,8,10,11) · aim 0x1670 · payload 0x1800 · 2 path pieces
+[20:33:26.417] Trigger delay: 0µs after the guard signal.
+[20:33:26.435] Preparing file-system access and save data...
+[20:33:26.461] Heap baseline: counter5=0x3a10f0 · state=0xbc000 · c4=0x0 · c9=0x1f48000
+[20:33:26.467] Heap baseline counters: 16ec000,0,0,bc000,0,3a10f0,5af810,0,0,1f48000,0,0,0,0,0,0
+[20:33:26.690] OPEN: label=storage · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xc0000→0xc0000
+[20:33:26.702] File-system access and save data are ready.
+[20:33:26.710] Preparing workers...
+[20:33:26.772] OPEN: label=auxiliary · c3=+0x0 · c5=-0x1b30 · pages=none · state=0xc0000→0xc0000
+[20:33:26.821] Workers are ready.
+[20:33:26.830] Creating the pin before the candidate storage...
+[20:33:27.018] OPEN: label=pin-group · c3=+0x0 · c5=-0x2ff0 · pages=none · state=0xc4000→0xc4000
+[20:33:27.020] WAVE STATE: step=pin wave=1 gate=accepted pre=0x2130 changed=filler0,filler1,guard0,guard1 canary=1/0x0 trigger=0x3fffff · pin-window=contained(start+702µs, slack+263µs) · w9=5642/158/18µs dose=0/4(0ch) nospan=filler0,filler1,guard0,guard1 c3=b0xc4000,h0xc4000,p0xbc000,a0xbc000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39d8d0,h0x39a8e0,p0x3987b0,a0x39bda0 c9=b0x1f38000,h0x1f38000,p0x1f44000,a0x1f48000
+[20:33:27.020] Pin: waves=1 · warmup=0 · arm=mini · qualified=yes · marker=0x1670 (planned) · cost=6960B (expected 6960B) · window: canary=contained (start+702µs, slack+263µs) · bottleneck=unmeasured · state=0xbc000 · c9=0x1f48000
+[20:33:27.021] Pin qualified before the candidate storage.
+[20:33:27.034] Preparing candidate storage...
+[20:33:27.085] CANDIDATE STORAGE IS READY
+[20:33:27.101] Candidate storage: verified · allocation=+0x1b30
+[20:33:27.107] OPEN: label=candidate · c3=-0x18000 · c5=-0x1b30 · pages=-24p · state=0xa0000→0x88000
+[20:33:27.120] OPEN: label=readback-baselines · c3=-0x8000 · c5=+0x0 · pages=-8p · state=0x88000→0x80000
+[20:33:27.134] ======== ATTEMPT 1 DIRECT ALIAS ========
+[20:33:27.152] Heap before memory alias: counter5=0x39a430; delta-vs-attempt-start=-0x6cc0; state=0x80000; c4=0x0; c9=0x1f48000
+[20:33:27.168] Installing the memory alias...
+[20:33:27.633] Copy replies: w2=0x0,0x0,0x0,0x0,0x0,0x0,0x0 · w3=0x0,0x0,0x0,0x0,0x0,0x0,0x0 · w12=0x0,0x0,0x0,0x0,0x0,0x0,0x0
+[20:33:27.637] Packet copy w2 : 00000000 00000008 00000000 00000000 4f434653 00000000 f4b20002 7df34ed2 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[20:33:27.637] Packet shipped   : 00010006 00000008 08008040 c5177000 49434653 00000001 000003ea 00000003 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[20:33:27.637] WAVE STATE: step=7 wave=1 gate=margin>=300,no-abort,tails pre=0x4650 changed=- canary=1/0x0 trigger=0x7 dose=4/4(8ch) c3=b0x80000,h0x80000,p0x7c000,a0x80000 c4=b0x0,h0x0,p0x0,a0x0 c5=b0x39a270,h0x397280,p0x392c30,a0x39a270 c9=b0x1f38000,h0x1f38000,p0x1f1c000,a0x1f48000
+[20:33:27.637] Memory alias: 7 steps in one wave rejected after 1 waves: window=1, cache=0, changed-path=0 · gate rejects: margin>=300=1, no-abort=1, tails=1 · margin=778093362..778093362µs.
+[20:33:27.655] Memory alias could not be installed.
+[20:33:27.678] Cache alias rejected · 0/7 steps · 1 total copy waves · workers=safe · most frequent rejection=window not qualified · frequent failures=window not qualified 1 · failed steps=1 (window not qualified, 1 tries). (elapsed 0.5s)
+[20:33:27.698] Cleaning up...
+[20:33:27.719] Stopping reason: Cache alias installation was incomplete; skipping memory search and address qualification.
+[20:33:27.743] CLEANUP: storage cache invalidate result=0x00000000 transport=0x00000000
+[20:33:27.794] CLEANUP: cache readback prefix=5000000000000000d046552801000000 · alias=61df639c95ac6da473d636d2c17b888d
+[20:33:27.816] Candidate cache readback passed on a fresh storage.
+[20:33:27.842] Candidate cache readback passed on a fresh storage; candidate storage closed.
+[20:33:27.890] Cleanup complete (handlesClosed=17/17).
+[20:33:27.903] HOLE FALLBACK: checking /hole on the reserved temporary save handle.
+[20:33:27.926] HOLE FALLBACK: initial=primary-cleanup-verified; delete=not-needed; commit=primary-verified; fallbackIpc=skipped; absent=verified; handleClose=0x00000000.
+[20:33:27.975] STATE IS SAFE - continuing.
+[20:33:27.999] ATTEMPT STATE: attempt=1 warmup=0 marker=0x1670 trigger=0µs start=0xbc000 before-alias=0x80000 end=0x80000 alias=none miss=- canary=0/1 type=0 readfail=0 pinCost=6960 group=- steps=0 waves=2 shot=run3/4g/0x1670
+[20:33:28.024] REGIME: start=0xbc000 before=0x80000 end=0x80000 pin=0xbc000 · pages: candidate=-24p slots=-8p · carve=both · alias=none miss=-
+[20:33:28.048] IPC PROTOCOL: attempts=7 · replies=7 · sfco=7 · missing=0 · transport=0
+[20:33:28.073] Stopped after 1 attempts; user storage access was not verified.
+[20:33:28.098] STATE IS SAFE TO RESTART (no dirty entry remains) - a normal shutdown is not forced to a hard reboot, but the hard reboot remains the lowest-risk exit and is advised before the next run.
+[20:33:28.135] DIRECT ALIAS SUMMARY: aliased=0 original=0 displaced=0 uncertain=0 no-readback=1 rate=n/a (0/0 readbacks).
+[20:33:28.135] WAVES: attempts=1 · setup=1 · copies=1 · total=2 · 2.0 per attempt
+[20:33:28.161] Log display done
+[20:33:28.186] Executed successfully

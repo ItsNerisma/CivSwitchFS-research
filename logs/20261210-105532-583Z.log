@@ -1,0 +1,24 @@
+[11:55:33.081] Executing payload...
+[11:55:33.083] ==============================
+[11:55:33.083] A1 probe v2: same-core vs split-core parallel cmd-2 lights
+[11:55:33.083] ==============================
+[11:55:33.083] scheduling: priority=28 core=5
+[11:55:33.083] pin svc: 0x4b6420cb9c
+[11:55:33.083] session 0: handle=0x5101a4 root=0x151
+[11:55:33.083] session 1: handle=0x5181a3 root=0x150
+[11:55:33.083] session 2: handle=0x5201a8 root=0x14f
+[11:55:33.083] session 3: handle=0x5281a7 root=0x14e
+[11:55:33.083] session 4: handle=0x5301a6 root=0x14d
+[11:55:33.083] session 5: handle=0x5381a5 root=0x14c
+[11:55:33.083] baseline free=0x24db40
+[11:55:33.490] A: 419ms, opened=32/32, delta=0x38820, per-light=0x1c41 pins=0x0
+[11:55:34.310] B: 797ms, opened=64/64, delta=0x71020, per-light=0x1c41 pins=0x0,0x0
+[11:55:35.129] C: 797ms, opened=64/64, delta=0x71020, per-light=0x1c41 pins=0x0,0x0
+[11:55:35.538] A': 416ms, opened=32/32, delta=0x38820, per-light=0x1c41 pins=0x0
+[11:55:35.548] ---- VERDICT ----
+[11:55:35.548] single=419ms (A 419 / A' 416)
+[11:55:35.548] B same core: 797ms for 2 x 32 -> ratio 1.91 (speedup ~1.05x)
+[11:55:35.548] C split core: 797ms for 2 x 32 -> ratio 1.91 (speedup ~1.05x)
+[11:55:35.548] per-light: A=0x1c41 B=0x1c41 C=0x1c41 A'=0x1c41
+[11:55:35.548] VERDICT: SERVER-SERIALIZED even across cores — the shared internal file_io session is the wall; A1 is dead, A3 only.
+[11:55:35.548] Executed successfully

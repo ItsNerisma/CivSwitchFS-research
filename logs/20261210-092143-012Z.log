@@ -1,0 +1,77 @@
+[10:21:43.667] Executing payload...
+[10:21:43.669] ==============================
+[10:21:43.669] Solver probe: construction and one shot at the floor aim
+[10:21:43.669] ==============================
+[10:21:43.669] Scope: one descending sweep per boot; the copy writes 0x13 bytes into the array on a hit.
+[10:21:43.687] setup: reader session and packet 0x58b0c97000
+[10:21:43.691] arrival free=0x3965a0 c4=0x355 c7=0x5
+[10:21:43.691] oracle a: 0x14d2000 0x0 0x0 0x0 0x355 0x3965a0 0x572a10 0x5 0x0 0x1eec000 0xb7900 0x0 0x0 0x0 0x0 0x0
+[10:21:43.691] arrival regime: c7=0x5 shallow-likely
+[10:21:43.696] threads: count=15 cores=0:2,1:4,2:5,3:1,4:1,5:2 self=0x3a1 SetThreadPriority=ok GetThreadId=ok SetThreadActivity=ok
+[10:21:43.697] threads[0]: 0x3381aa/p43/c2 0x3301ab/p43/c2 0x3281ac/p43/c1 0x3181ae/p43/c1 0x2d81b0/p44/c1 0x2a81b6/p59/c5 0x2a01b7/p28/c5 0x2981b8/p28/c4 0x1f81c4/p44/c0 0x1381db/p44/c2 0x1301dc/p44/c1 0x1281dd/p36/c2
+[10:21:43.700] threads[12]: 0x901ee/p44/c0 0x801f0/p59/c3 0x481f7/p28/c2
+[10:21:43.704] trough gate disabled: the operator's settle timing is the protocol; the drain is the level oracle
+[10:21:43.704] entry free=0x3a15c0 expected page charge=0x1000
+[10:21:43.704] settled state: c4=0x0 c7=0x0
+[10:21:43.704] oracle s: 0x16ec000 0x0 0x0 0x14000 0x0 0x3a15c0 0x5afa10 0x0 0x0 0x1f48000 0x0 0x0 0x0 0x0 0x0 0x0
+[10:21:43.707] class baseline: 16ec000,0,0,14000,0,3a15c0,5afa10,0,0,1f48000,0,0,0,0,0,0
+[10:21:43.709] Recounting the entry heap: free=0x3a15c0 arena root=0x8c
+[10:21:43.716] Pausing the game: threads=15 paused=14 failures=1 self=0x3a1
+[10:21:43.717] Pausing the game: handle=0x2a81b6 stage=pause rc=0xfa01 prio=59 core=5
+[10:21:47.149] Draining the span arena: open 245 delta=0x1f20 -- more than a chunk, less than a page
+[10:21:49.811] Draining the span arena: stopping at the free floor, free=0x94d80 floor=0x94000
+[10:21:49.873] Retrying the drain (cycle 1): the threads come back, the poll waits for the landing
+[10:21:50.426] Retrying the drain (cycle 1): the recycled budget landed at 0x3a1340 after 500 ms of poll
+[10:21:53.402] Retrying the drain (cycle 1): the game's catch-up storm ate the landed stock for 3 s
+[10:21:53.408] Retrying the drain (cycle 1): freezing the game again, threads=15 paused=14 failures=1
+[10:21:55.136] Retrying the drain (cycle 1): open 125 delta=0x9a40 -- carved a fresh page
+[10:21:55.138] Retrying the drain (cycle 1): the anchor is open, the boundary's slab survives its close
+[10:21:55.138] Draining the span arena: free=0x2c1020 delta=0x0 lights=125 crossing=yes
+[10:21:55.255] Arming the solver wave: guards=2 drainers=4 signal=0x58b029c000 mountObjId=137 armCommit=0x0/2ms scheduling=28,28,28/core5 blocks=0
+[10:21:55.258] Holding below the keep: planning free=0x2bf250 keep=0x1e1000 hold=0xde250 bulk=130 fine=62
+[10:21:56.998] Holding below the keep: free=0x1d9230 delta=0x-e7df0 bulk=130/130 fine=62/62 keep=0x1e1000 classes=c3+1f8000,c5-1c83b0,c6-20400,c9-4c000
+[10:21:57.035] Carving page P: free=0x1d8230 delta=0x-e8df0 objects=128 classes=c5-1000
+[10:21:57.065] Retiring page P's temporaries: free=0x1d8210 delta=0x-e8e10 retired=127/127 permanent=0xc7 classes=c5+fe0
+[10:21:57.074] Probing page P's free slots: free=0x1d91f0 delta=0x-e7e30 cost=0x-fe0 classes=c5-20
+[10:21:57.113] Filling page P: free=0x1d8210 delta=0x-e8e10 children=127 expected=0xfe0 exact classes=c5-fe0
+[10:21:57.535] Hunting the boundary (pass 1): starting from free=0x1d81f0
+[10:22:00.223] Hunting the boundary (pass 1): stopping at the free floor, free=0x7e0f0 floor=0x7e000
+[10:22:00.225] Hunting the boundary (pass 1): spent 196 lights without a front; the lights go back, settle and re-mini
+[10:22:00.669] Hunting the boundary (pass 2): the batch pass has not landed yet, no attempt spent
+[10:22:01.178] Hunting the boundary (pass 3): starting from free=0x1d81f0
+[10:22:02.217] Hunting the boundary (pass 3): open 82 delta=0x9ad0 -- carved a fresh page
+[10:22:02.233] Hunting the boundary (pass 3): the anchor is open, the boundary's slab survives its close
+[10:22:02.919] Taking the victim back: the boundary's close answered transport=0xb08c6000
+[10:22:02.922] Taking the victim back: take 1 delta=0x7fe0 recycled=check
+[10:22:02.922] Taking the victim back: take 2 delta=0x10 recycled=yes
+[10:22:02.922] Hunting the boundary (pass 3): VICTIM RECYCLED, the boundary's chunk 0 at P+0x1000 is hers
+[10:22:02.922] Victim placed: the early chain recycled chunk 0 at P+0x1000 (recycled at the fine front)
+[10:22:02.933] Pinning the class-2 page: free=0x13f5a0 delta=0x-fe0 anchors=128 expected=0x1000 MISMATCH classes=c3+814000,c5-98c70,c6-ac00
+[10:22:02.958] Reading the victim before the wave: victim=5000000000000000d046552801000000/61df639c95ac6da473d636d2c17b888d drains=85
+[10:22:02.983] Applying the release: applied=yes opens=4 back=0xfa0
+[10:22:02.988] Launching the wave: guards=2 drainers=4 after-fill=0x13f580 wait=0x13f580 churn=0x0 base=0x140500 release=0xfa0 kick=-0x20 clones=0x20
+[10:22:03.027] Sweeping f=6 attempt=0 drainers=3/3 guards=2/2 parked=5/5 readback=original action=descend charges=0x29a0,-0x80 holdUs=15200 doneUs=d0:3143,d1:3124,d2:3105,g0:3084,g1:3061 w1=0x0 wN=0x0 send=0x0 hold=801464t/25647us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[10:22:03.065] Sweeping f=5 attempt=0 drainers=3/0 guards=2/2 parked=2/5 readback=original action=retry charges=0x1c10,0xcf0 holdUs=7800 doneUs=d0:2745,d1:2716,d2:2765,g0:16259,g1:16233 w1=0x0 wN=0x0 send=0x0 hold=831106t/26595us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[10:22:03.100] Sweeping f=5 attempt=0 drainers=3/0 guards=2/2 parked=2/5 readback=original action=descend charges=0x1c10,-0x80 holdUs=5800 doneUs=d0:2425,d1:2398,d2:2443,g0:15063,g1:15037 w1=0x0 wN=0x0 send=0x0 hold=723713t/23159us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[10:22:03.135] Sweeping f=4 attempt=0 drainers=2/0 guards=2/0 parked=0/4 readback=original action=descend charges=0x1280,-0x80 holdUs=14600 doneUs=d0:2455,d1:2336,g0:2475,g1:2494 w1=0x0 wN=0x0 send=0x0 hold=741005t/23712us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[10:22:03.168] Sweeping f=3 attempt=0 drainers=2/0 guards=2/0 parked=0/4 readback=original action=descend charges=0xf50,-0x80 holdUs=5200 doneUs=d0:2625,d1:2650,g0:15593,g1:15569 w1=0x0 wN=0x0 send=0x0 hold=721940t/23102us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[10:22:03.202] Sweeping f=2 attempt=0 drainers=1/0 guards=2/2 parked=2/3 readback=original action=descend charges=0x1c10,-0x80 holdUs=14200 doneUs=d0:2439,g0:2904,g1:2928 w1=0x0 wN=0x0 send=0x0 hold=721495t/23088us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[10:22:03.235] Sweeping f=1 attempt=0 drainers=1/0 guards=2/0 parked=0/3 readback=original action=descend charges=0xf50,-0x80 holdUs=6200 doneUs=d0:2441,g0:13836,g1:13810 w1=0x0 wN=0x0 send=0x0 hold=737357t/23595us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[10:22:03.268] Sweeping f=0 attempt=0 drainers=0/0 guards=2/0 parked=0/2 readback=original action=descend charges=0xf50,-0x80 holdUs=14800 doneUs=,g0:2375,g1:2348 w1=0x0 wN=0x0 send=0x0 hold=712706t/22807us trig=0x0,0x0,0x0,0x0,0x0,0x0,0x0 acct=0x0,0x0
+[10:22:03.269] Checking the wave's stage: trigger done=3 guards=1/1 drainers= trigger=1
+[10:22:03.271] Sweep verdict: f=0 action=descend reason=parking came short and no retry is budgeted
+[10:22:03.271] Releasing the wave's page: close=0xfa0 kick=-0x20 chunks=128 closes=0/128 kick-open=1/1
+[10:22:03.273] Reading the wave's packets: result=0x0 start=0x20 c0=0x16d7000 c5=0x13f5b0 | result=0x0 start=0x20 c0=0x16ec000 c5=0x140580
+[10:22:03.273] Counting the parked requests: 0/2 guards=1,1 drainers=0,0,0,0
+[10:22:03.275] Measuring the shot: post=0xf50 aim=0x340 path=0x353
+[10:22:03.275] Passing the fire gate: fire=2/2@1 drainers=0/0@0 charges=0xf50,-0x80 path=0x2f band=0x1500..0x2100
+[10:22:03.276] Checking the dose: charge=0xf50,-0x80 dose=off-band replies=0x202,0x202 waiting=3 joined=1/1/1/1
+[10:22:03.279] Committing the dirty file: launched=1 started=1 done=1 tailSlices=74 tailUs=14800 reply=0xde727202 head=0x0,0x8,0x0,0x0 send=0x0 hold=712706t/22807us armMs=2
+[10:22:03.280] Triggering the copy: started=1 done=1 reply=0x2eec02 readback=original hit=-1 changed=0/1 control=5000000000000000d046552801000000 alias=61df639c95ac6da473d636d2c17b888d
+[10:22:03.307] Committing again after the wave: commit=0xdeb27202 ms=0
+[10:22:03.402] Probing the head after the wave: before=0x140580 window=0x0 demand=0x0 after=0x140580 wrote=yes
+[10:22:03.405] Resuming the game: threads=14 failures=0
+[10:22:03.406] Summarizing the run: entry=0x1404d0 targets=1 permanent=0xc7
+[10:22:03.635] Recovering the heap: free=0x3a15c0 entry=0x3a15c0 recovered=yes/1 curve=0x13a390 drift=0x0
+[10:22:03.638] Cleanup complete.
+[10:22:03.638] Executed successfully

@@ -1,0 +1,50 @@
+{
+    "label": "freeze-nosettle",
+    "ip": "<console-ip>",
+    "entry": "(default)",
+    "cleanMarker": "Cleanup complete|STATE IS SAFE TO RESTART",
+    "markers": "Run:|Waiting|Tick|FREEZE|THAW|REGIME: [0-9]|ATTEMPT STATE|Safe shot|readback=|STATE IS SAFE",
+    "runsRequested": 1,
+    "runsCompleted": 1,
+    "outputPath": "logs/session-freeze-nosettle-20261213-113647.out",
+    "runs": [
+        {
+            "index": 1,
+            "startedAt": "2026-12-13T11:36:47.352Z",
+            "durationMs": 42737,
+            "exitCode": 0,
+            "timedOut": "",
+            "logPath": "logs/20261213-113647-424Z.log",
+            "clean": true,
+            "verdict": "clean",
+            "markers": [
+                "Tick frequency: measured 31.65 MHz over 10 ms, within 2% of the built-in 31.25 MHz; timing keeps the built-in.",
+                "Run: freeze bench: no arrival settle, threads paused before any grooming, fresh boot",
+                "Safe shot 1/2: run 2 · 4 guards (slots 7,8,10,11) · aim 0x670 · payload 0x1000 · 1 path pieces",
+                "FREEZE: 14 of 16 game threads paused, 1 refused (1 busy: the caller and the refractory worker) · thaw after promotion.",
+                "FREEZE refusals: handle=0x2a81b6/prio=59/rc=0xfa01",
+                "Cache alias readback=original · bytes=61df639c95ac6da473d636d2c17b888d · miss=total · slots=1/1 intact",
+                "THAW: 14 of 14 game threads resumed after attempt cleanup.",
+                "STATE IS SAFE - continuing.",
+                "ATTEMPT STATE: attempt=1 warmup=0 marker=0x670 trigger=0µs start=0x14000 before-alias=0x4000 end=0x4000 alias=original miss=total canary=0/8 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=7 waves=10 shot=run2/4g/0x670 burst=0",
+                "Safe shot read back short on run 2 · 4 guards · aim 0x670 (1/5 confirmations): the rung stays until the short repeats, because one attempt is one measurement and the layout can move between them.",
+                "Safe shot 1/2: run 2 · 4 guards (slots 7,8,10,11) · aim 0x670 · payload 0x1000 · 1 path pieces",
+                "FREEZE: 14 of 16 game threads paused, 1 refused (1 busy: the caller and the refractory worker) · thaw after promotion.",
+                "FREEZE refusals: handle=0x2a81b6/prio=59/rc=0xfa01",
+                "Cache alias readback=aliased · bytes=5000000000000000d046552801000000 · miss=hit · slots=1/1 intact",
+                "BENCH WAVES: alias=8 copy=7 total=8; copy-steps=7; alias-readback=aliased slot=0.",
+                "THAW: 14 of 14 game threads resumed after attempt cleanup.",
+                "STATE IS SAFE - continuing.",
+                "ATTEMPT STATE: attempt=2 warmup=0 marker=0x670 trigger=0µs start=0x40000 before-alias=0x4000 end=0x4000 alias=aliased miss=hit canary=0/7 type=0 readfail=0 pinCost=6960 group=0x2ff0 steps=7 waves=8 shot=run2/4g/0x670 burst=1",
+                "Safe shot hit on run 2 · 4 guards · aim 0x670: the rung is proven, so the run stops here instead of firing the remaining attempts at the same aim.",
+                "STATE IS SAFE TO RESTART (no dirty entry remains) - a normal shutdown is not forced to a hard reboot, but the hard reboot remains the lowest-risk exit and is advised before the next run.",
+                "DIRECT ALIAS SUMMARY: aliased=1 original=1 displaced=0 uncertain=0 no-readback=0 rate=50.0% (1/2 readbacks)."
+            ],
+            "tail": [
+                "WAVES: attempts=2 · setup=3 · copies=15 · total=18 · 9.0 per attempt",
+                "Log display done",
+                "Executed successfully"
+            ]
+        }
+    ]
+}
